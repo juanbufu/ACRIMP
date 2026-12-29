@@ -1,0 +1,10 @@
+pc_mode,cmp_mode,queries,pc_B,cmp_B,delta_B
+delta,delta,83,35487,35487,0
+delta,local,2,638,467,171
+delta,purchase,1,149,5329,-5180
+local,local,1993,690955,651415,39540
+purchase,local,49,280221,14840,265381
+purchase,purchase,1,6649,6649,0
+unchanged,local,89,7921,19850,-11929
+unchanged,purchase,46,4094,265234,-261140
+unchanged,unchanged,18090,1610010,1610010,0

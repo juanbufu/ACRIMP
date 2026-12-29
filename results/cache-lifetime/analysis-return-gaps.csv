@@ -1,0 +1,15 @@
+category,elapsed_since_previous_query_by_same_caller,queries
+multi-transition,1d to <3d,6
+multi-transition,1h to <1d,26
+multi-transition,1m to <1h,49
+multi-transition,3d to <7d,2
+multi-transition,<1 minute,155
+multi-transition,>=7d,1
+repeat,1h to <1d,9
+repeat,1m to <1h,2585
+repeat,<1 minute,28015
+switch,1d to <3d,10
+switch,1h to <1d,300
+switch,1m to <1h,11189
+switch,3d to <7d,1
+switch,<1 minute,24154

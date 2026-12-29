@@ -1,0 +1,68 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# Logs, build output and scratch space
+*.log
+target/
+work/
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+/latex/
+
+# Local tool and system files
+.DS_Store
+.ai-bridge/
+.vscode/
+
+# Raw inputs. Approved metadata under data/raw/ is tracked explicitly.
+data/raw/
+results/raw/
+
+# Large evidence attachments are restored from the archive release or rebuilt from public sources.
+/results/uniswap-v2-router02/factory-events.json.gz
+/results/uniswap-v2-router02/window-calls.json.gz
+/results/uniswap-v2-router02/inputs.tsv.gz
+/results/compact-audit/earlier-farcaster-queries.csv.gz
+/results/cross-service/farcaster-reference.tsv.gz
+/results/farcaster-daily/per-query.csv
+/results/hybrid-4k/farcaster-0-queries.csv.gz
+/results/hybrid-4k/farcaster-1-queries.csv.gz
+/results/hybrid-4k/farcaster-2-queries.csv.gz
+/results/hybrid-policy/farcaster-0-queries.csv.gz
+/results/hybrid-policy/farcaster-1-queries.csv.gz
+/results/hybrid-policy/farcaster-2-queries.csv.gz
+/results/mixed-usdc/candidate-per-call.csv
+/results/mixed-usdc/candidate-q4-per-call.csv
+/results/mixed-usdc/requests.csv
+/results/native-jmt/inputs-farcaster.tsv
+/results/native-jmt/inputs-usdc.tsv
+/results/page4k/run-0-queries.csv.gz
+/results/page4k/run-1-queries.csv.gz
+/results/page4k/run-2-queries.csv.gz
+/results/performance-profile/external-binary-0-queries.csv.gz
+/results/performance-profile/external-binary-1-queries.csv.gz
+/results/performance-profile/external-binary-2-queries.csv.gz
+/results/performance-profile/external-paired-0-queries.csv.gz
+/results/performance-profile/external-paired-1-queries.csv.gz
+/results/performance-profile/external-paired-2-queries.csv.gz
+/results/performance-profile/timing-new72h-0.csv.gz
+/results/performance-profile/timing-new72h-1.csv.gz
+/results/performance-profile/timing-new72h-2.csv.gz
+/results/performance-profile/timing-original90d-0.csv.gz

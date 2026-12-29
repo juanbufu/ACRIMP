@@ -1,0 +1,215 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+
+% Strictly unified 3-color academic palette matching Figures 1--4
+% (Blue = Active Verification / Reconstruction, Green = Verified / Accepted,
+%  Slate = Structure / Empty, Muted Red = Fail-Closed Rejection only)
+\definecolor{pubBlue}{RGB}{29,78,216}
+\definecolor{pubFill}{RGB}{239,246,255}
+\definecolor{validGreen}{RGB}{21,128,61}
+\definecolor{validFill}{RGB}{236,253,245}
+\definecolor{staleGray}{RGB}{100,116,139}
+\definecolor{staleFill}{RGB}{241,245,249}
+\definecolor{untrustRed}{RGB}{153,27,27}
+\definecolor{untrustFill}{RGB}{254,242,242}
+\definecolor{inkDark}{RGB}{15,23,42}
+\definecolor{borderSlate}{RGB}{203,213,225}
+
+\begin{document}
+\begin{tikzpicture}[
+  font=\footnotesize\sffamily,
+  >=Stealth,
+  panelbox/.style={
+    draw=borderSlate,
+    fill=white,
+    rounded corners=4pt,
+    line width=0.9pt
+  },
+  arr/.style={->, line width=0.95pt, draw=pubBlue},
+  okarr/.style={->, line width=1.0pt, draw=validGreen},
+  failarr/.style={->, line width=0.95pt, draw=untrustRed!80},
+  pill/.style={
+    font=\scriptsize\sffamily,
+    rounded corners=2.5pt,
+    inner xsep=3.5pt,
+    inner ysep=2pt,
+    align=center
+  }
+]
+
+% =========================================================================
+% LEFT PANEL (a): Verification Paths & Root-Checked Acceptance Gate [0..10.75]
+% =========================================================================
+\draw[panelbox] (0, 0) rectangle (10.75, 7.35);
+\node[font=\small\bfseries\sffamily, text=inkDark] at (5.375, 7.03)
+  {(a) Verification Paths \& Root-Checked Acceptance Gate};
+
+% Incoming Reply Bar [0.22..8.06] (width 7.84 cm, center 4.14)
+\draw[draw=borderSlate, fill=staleFill!55, rounded corners=3pt, line width=0.8pt]
+  (0.22, 6.20) rectangle (8.06, 6.68);
+\node[font=\scriptsize\sffamily, text=inkDark] at (4.14, 6.44)
+  {\textbf{Incoming Reply:}\; answer $a_i$, proof payload, checkpoint $(d, v_i, r_{v_i})$};
+
+\draw[arr, draw=inkDark] (4.14, 6.20) -- (4.14, 5.76);
+
+% Step 1: Checkpoint Check [0.22..8.06]
+\draw[draw=pubBlue!70, fill=pubFill!50, rounded corners=3pt, line width=0.85pt]
+  (0.22, 5.10) rectangle (8.06, 5.76);
+\node[font=\scriptsize\bfseries\sffamily, text=pubBlue] at (4.14, 5.54)
+  {1.\; Checkpoint Authentication \& Request Binding};
+\node[font=\scriptsize\sffamily, text=inkDark] at (4.14, 5.27)
+  {Verify commitment $(d, v_i, r_{v_i})$ and match requested $(d, v_i)$};
+
+% Orthogonal Pass stem + 3-way distribution bus
+\draw[line width=0.95pt, draw=validGreen] (4.14, 5.10) -- (4.14, 4.74);
+\node[pill, fill=validFill, draw=validGreen!55, text=validGreen, font=\tiny\bfseries\sffamily, inner xsep=3pt, inner ysep=1pt]
+  at (3.56, 4.92) {Pass};
+\draw[line width=0.95pt, draw=pubBlue] (1.44, 4.74) -- (6.84, 4.74);
+\draw[okarr] (1.44, 4.74) -- (1.44, 4.32);
+\draw[arr]   (4.14, 4.74) -- (4.14, 4.32);
+\draw[arr]   (6.84, 4.74) -- (6.84, 4.32);
+
+% Three Verification Paths across [0.22..8.06] (each 2.44 cm wide, 0.26 cm gap)
+% Path A: [0.22, 2.66] center 1.44
+\draw[draw=validGreen!70, fill=validFill!45, rounded corners=3pt, line width=0.8pt]
+  (0.22, 2.60) rectangle (2.66, 4.32);
+\node[font=\scriptsize\bfseries\sffamily, text=validGreen] at (1.44, 4.06)
+  {Path A: Same Root};
+\node[font=\scriptsize\sffamily, text=inkDark, align=center] at (1.44, 3.26)
+  {$r_{v_i} = \texttt{last\_root}$\\all keys verified\\under $\texttt{last\_root}$\\[2pt]\color{validGreen}(skip point \& dir.)};
+
+% Path B: [2.92, 5.36] center 4.14
+\draw[draw=pubBlue!65, fill=pubFill!40, rounded corners=3pt, line width=0.8pt]
+  (2.92, 2.60) rectangle (5.36, 4.32);
+\node[font=\scriptsize\bfseries\sffamily, text=pubBlue] at (4.14, 4.06)
+  {Path B: Rebinding};
+\node[font=\scriptsize\sffamily, text=inkDark, align=center] at (4.14, 3.26)
+  {$r_{v_i} \neq \texttt{last\_root}$\\cached $a_i$ bound\\to valid shard root\\[2pt]\color{pubBlue}(skip point proof)};
+
+% Path C: [5.62, 8.06] center 6.84
+\draw[draw=pubBlue!65, fill=pubFill!40, rounded corners=3pt, line width=0.8pt]
+  (5.62, 2.60) rectangle (8.06, 4.32);
+\node[font=\scriptsize\bfseries\sffamily, text=pubBlue] at (6.84, 4.06)
+  {Path C: Fresh Proof};
+\node[font=\scriptsize\sffamily, text=inkDark, align=center] at (6.84, 3.26)
+  {Check page witness\\{\color{pubBlue}(see Panel b)}\\fold 16-page subtree\\[2pt]\color{pubBlue}to shard root};
+
+% Straight downward connectors from Paths B & C to Step 2 Root Gate
+\draw[arr] (4.14, 2.60) -- (4.14, 2.18);
+\draw[arr] (6.84, 2.60) -- (6.84, 2.18);
+
+% Step 2: Directory Reconstruction & Root Gate [2.92..8.06, y 1.24..2.18] (width 5.14 cm)
+\draw[draw=pubBlue!75, fill=pubFill!60, rounded corners=3pt, line width=0.85pt]
+  (2.92, 1.24) rectangle (8.06, 2.18);
+\node[font=\scriptsize\bfseries\sffamily, text=pubBlue] at (5.49, 1.96)
+  {2.\; Directory Reconstruction \& Root Gate};
+\node[font=\scriptsize\sffamily, text=inkDark, align=center] at (5.49, 1.54)
+  {Bind shard root(s); fold $(x, D_{v_i}[x])$ with $C_i$;\\check framing, IDs/bitmap, \& root $= r_{v_i}$};
+
+% Straight downward Match connector into Step 3 Accept Box
+\draw[okarr] (5.49, 1.24) -- (5.49, 0.82);
+\node[anchor=west, font=\tiny\bfseries\sffamily, text=validGreen] at (5.55, 1.03) {Match};
+
+% Path A direct vertical bypass down into Step 3 Accept Box
+\draw[okarr] (1.44, 2.60) -- (1.44, 0.82);
+\node[pill, fill=validFill, draw=validGreen!55, text=validGreen, font=\tiny\bfseries\sffamily, inner xsep=3pt, inner ysep=1.2pt]
+  at (1.44, 1.71) {Cached\\shortcut};
+
+% Step 3: Accept & Verified Cache Admission [0.22..8.06, y 0.20..0.82]
+\draw[draw=validGreen!80, fill=validFill!70, rounded corners=3pt, line width=0.9pt]
+  (0.22, 0.20) rectangle (8.06, 0.82);
+\node[font=\scriptsize\bfseries\sffamily, text=validGreen] at (4.14, 0.62)
+  {3.\; Accept Answer \& Verified Cache Admission};
+\node[font=\scriptsize\sffamily, text=inkDark] at (4.14, 0.36)
+  {Commit $a_i$ with shard root \& $r_{v_i}$; admit bound digests into $C_{i+1}$ ($\le B$)};
+
+% Unified Right Fail-Closed Rejection Rail [8.78..10.53, y 0.20..5.76]
+\draw[draw=untrustRed!70, fill=untrustFill!55, rounded corners=3pt, line width=0.85pt]
+  (8.78, 0.20) rectangle (10.53, 5.76);
+\node[font=\scriptsize\bfseries\sffamily, text=untrustRed, align=center] at (9.655, 3.70)
+  {Reject Reply};
+\node[font=\scriptsize\sffamily, text=inkDark, align=center] at (9.655, 2.65)
+  {Discard\\candidates;\\no acceptance\\[4pt]\color{staleGray}Outer wrapper\\cold-retries\\\& resets};
+
+% Two clean straight Fail horizontal arrows into Reject Rail (0.72 cm)
+\draw[failarr] (8.06, 5.43) -- (8.78, 5.43);
+\node[font=\tiny\bfseries\sffamily, text=untrustRed] at (8.42, 5.58) {Fail};
+\draw[failarr] (8.06, 1.71) -- (8.78, 1.71);
+\node[font=\tiny\bfseries\sffamily, text=untrustRed] at (8.42, 1.86) {Fail};
+
+% =========================================================================
+% RIGHT PANEL (b): Ordered-Page Witness Rules [11.00..18.90] (width 7.90 cm)
+% =========================================================================
+\draw[panelbox] (11.00, 0) rectangle (18.90, 7.35);
+\node[font=\small\bfseries\sffamily, text=inkDark] at (14.95, 7.03)
+  {(b) Ordered-Page Witness Rules};
+
+% Committed Page Key Strip [11.22..18.68] (width 7.46 cm)
+\draw[draw=borderSlate, fill=staleFill!40, rounded corners=3pt, line width=0.8pt]
+  (11.22, 5.42) rectangle (18.68, 6.68);
+\node[font=\scriptsize\bfseries\sffamily, text=inkDark] at (14.95, 6.47)
+  {Committed 4\,KiB Key-Routed Ordered Page ($N$ keys)};
+
+% 6 equal cells across [11.38..18.52] -> width 1.19 cm each
+\foreach \idx/\ktext/\poslabel/\cellfill in {
+  0/{$k_0$}/{$0$}/white,
+  1/{$\cdots$}/{}/white,
+  2/{$k_j$}/{$j$}/pubFill,
+  3/{$k_{j+1}$}/{$j\!+\!1$}/pubFill,
+  4/{$\cdots$}/{}/white,
+  5/{$k_{N-1}$}/{$N\!-\!1$}/white} {
+  \pgfmathsetmacro{\xleft}{11.38 + \idx * 1.19}
+  \pgfmathsetmacro{\xcen}{\xleft + 0.595}
+  \draw[draw=borderSlate, fill=\cellfill, line width=0.7pt]
+    (\xleft, 5.74) rectangle (\xleft + 1.19, 6.22);
+  \node[font=\scriptsize\bfseries\sffamily, text=inkDark] at (\xcen, 5.98) {\ktext};
+  \node[font=\tiny\sffamily, text=staleGray] at (\xcen, 5.57) {\poslabel};
+}
+
+% Four Stacked Witness Rule Cards [11.22..18.68] (width 7.46 cm)
+% Uniform badge at x=11.34 (width 2.12 -> right=13.46), Text starts at x=13.62 (4.92 cm clear width!)
+% Card 1: Membership [4.38..5.22]
+\draw[draw=validGreen!65, fill=validFill!35, rounded corners=3pt, line width=0.8pt]
+  (11.22, 4.38) rectangle (18.68, 5.22);
+\node[pill, draw=validGreen!70, fill=validFill, text=validGreen, minimum width=2.12cm, anchor=west]
+  at (11.34, 4.80) {\textbf{Membership}\\$a_i = \text{value}$};
+\node[font=\scriptsize\sffamily, text=inkDark, align=left, anchor=west]
+  at (13.62, 4.80) {Opened record matches $k_j = k$; check\\encoding, prefixes, \& sibling hashes.};
+
+% Card 2: Interior Absence [3.38..4.22]
+\draw[draw=pubBlue!55, fill=pubFill!35, rounded corners=3pt, line width=0.8pt]
+  (11.22, 3.38) rectangle (18.68, 4.22);
+\node[pill, draw=pubBlue!70, fill=pubFill, text=pubBlue, minimum width=2.12cm, anchor=west]
+  at (11.34, 3.80) {\textbf{Interior Absence}\\$a_i = \bot$};
+\node[font=\scriptsize\sffamily, text=inkDark, align=left, anchor=west]
+  at (13.62, 3.80) {Adjacent slots $(j, j\!+\!1)$ satisfy\\$k_j < k < k_{j+1}$ (gaps are rejected).};
+
+% Card 3: Boundary Absence [2.38..3.22]
+\draw[draw=pubBlue!55, fill=pubFill!35, rounded corners=3pt, line width=0.8pt]
+  (11.22, 2.38) rectangle (18.68, 3.22);
+\node[pill, draw=pubBlue!70, fill=pubFill, text=pubBlue, minimum width=2.12cm, anchor=west]
+  at (11.34, 2.80) {\textbf{Boundary Absence}\\$a_i = \bot$};
+\node[font=\scriptsize\sffamily, text=inkDark, align=left, anchor=west]
+  at (13.62, 2.80) {Out of range: $k < k_0$ at slot $0$, or\\$k > k_{N-1}$ at committed slot $N\!-\!1$.};
+
+% Card 4: Empty Page [1.38..2.22]
+\draw[draw=borderSlate, fill=staleFill!45, rounded corners=3pt, line width=0.8pt]
+  (11.22, 1.38) rectangle (18.68, 2.22);
+\node[pill, draw=staleGray!75, fill=staleFill, text=staleGray, minimum width=2.12cm, anchor=west]
+  at (11.34, 1.80) {\textbf{Empty Page}\\$a_i = \bot$};
+\node[font=\scriptsize\sffamily, text=inkDark, align=left, anchor=west]
+  at (13.62, 1.80) {Empty-page count ($N = 0$) verifies\\directly against empty-page hash.};
+
+% Vertical straight arrow into Bottom Shard Aggregation Strip (0.56 cm)
+\draw[arr] (14.95, 1.38) -- (14.95, 0.82);
+
+% Bottom Shard Aggregation Strip [11.22..18.68, y 0.20..0.82]
+\draw[draw=pubBlue!70, fill=pubFill!55, rounded corners=3pt, line width=0.85pt]
+  (11.22, 0.20) rectangle (18.68, 0.82);
+\node[font=\scriptsize\sffamily, text=inkDark, align=center] at (14.95, 0.51)
+  {\textbf{Shard Root Folding:} hash verified page commitment\\through 16-page subtree $\rightarrow$ candidate shard root (to Path C)};
+
+\end{tikzpicture}
+\end{document}

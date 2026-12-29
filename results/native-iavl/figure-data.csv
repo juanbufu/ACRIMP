@@ -1,0 +1,10 @@
+method_id,label,traffic_B,crimp_saves_pct,source_within_results
+proofcache,ACRIMP,20932667,,cache-lifetime/analysis-comparison.csv
+cmp-router,Cached compact proofs,21415157,2.253030,cache-lifetime/analysis-comparison.csv
+pickle-demand,PICKLE port,22339587,6.297878,cache-lifetime/analysis-comparison.csv
+miller-both-side,Miller port,22816293,8.255618,cache-lifetime/analysis-comparison.csv
+cached-points,Cached point proofs,26245758,20.243618,system-factors/extended-comparison.csv
+iavl,Native IAVL + cache,29245300,28.423825,native-iavl/summary.json
+jmt,Native JMT + cache,36579319,42.774585,cache-lifetime/analysis-comparison.csv
+compact-cache,V²FS page-cache port,54405406,61.524656,system-factors/extended-comparison.csv
+mpt,MPT + cache,85530403,75.526051,month-mpt/summary.json

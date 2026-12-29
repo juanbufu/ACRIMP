@@ -1,0 +1,21 @@
+{
+  "answer_digest": "f8c3a041b47c881092d3ad40d8a79fbaf4aee7d677452e07d11ff7473838b641",
+  "bytes": 29245300,
+  "exact_hits": 17969,
+  "final_root": "450c0cfa904021d1d21c3ea966ed71d7491cc56517e6b30ff5cb9c38c15d462e",
+  "init_ns": 643307000,
+  "initial_root": "748322f0ace956e73a53627fa447c81c8ddd55f79bfb52bbf96afcd12251bf39",
+  "key_reads": 66734,
+  "op_refs": 664061,
+  "peak_client_B": 1044480,
+  "present": 51445,
+  "queries": 66513,
+  "query_ns": 1220805000,
+  "reply_B": 27489361,
+  "request_B": 1755939,
+  "root_digest": "5c98e384d86c7554e86a3997d5823c91866f7b91ae97ba9f1b1b1ededd5e19a2",
+  "total_ns": 2198905000,
+  "updates_ns": 334793000,
+  "write_groups": 15290,
+  "wire_sha256": "bda10dbd48d1da4dbfc61ae6f93b31556176d785e8eeb8c31a22c29847750fdd"
+}

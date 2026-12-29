@@ -1,0 +1,82 @@
+{
+  "reset_days": 1,
+  "caller": "00000000fc700472606ed4fa22623acf62c60553",
+  "input_sha256": "49909775315c0acefcee8d00363e7b3b91e6379fa6f834d07dedc9cfe5f2b687",
+  "queries_matched_on_request_and_reply_per_arm": 66513,
+  "service_query_groups": {
+    "switch": {
+      "queries": {
+        "count": 3590,
+        "cheaper": 1313,
+        "dearer": 171,
+        "equal": 2106,
+        "gross_saved_B": 83740,
+        "gross_extra_B": 1126,
+        "net_saved_B": 82614,
+        "metadata_gross_saved_B": 1938,
+        "metadata_gross_extra_B": 1436
+      },
+      "deep": {
+        "directory_packets": 3472,
+        "directory_digests": 4924,
+        "directory_metadata_B": 9422,
+        "request_B": 83527,
+        "reply_B": 810099
+      },
+      "leaf": {
+        "directory_packets": 3472,
+        "directory_digests": 7490,
+        "directory_metadata_B": 9924,
+        "request_B": 83527,
+        "reply_B": 892713
+      }
+    },
+    "other": {
+      "queries": {
+        "count": 30194,
+        "cheaper": 1863,
+        "dearer": 71,
+        "equal": 28260,
+        "gross_saved_B": 1864,
+        "gross_extra_B": 200,
+        "net_saved_B": 1664,
+        "metadata_gross_saved_B": 1864,
+        "metadata_gross_extra_B": 200
+      },
+      "deep": {
+        "directory_packets": 12811,
+        "directory_digests": 12977,
+        "directory_metadata_B": 36577,
+        "request_B": 573890,
+        "reply_B": 2849911
+      },
+      "leaf": {
+        "directory_packets": 12811,
+        "directory_digests": 12977,
+        "directory_metadata_B": 38241,
+        "request_B": 573890,
+        "reply_B": 2851575
+      }
+    }
+  },
+  "service_node_events": {
+    "selected_internal_nodes": 10635,
+    "first_direct_reuses": 1099,
+    "queries_with_first_direct_reuse": 734,
+    "first_reuse_on_switch": 1099,
+    "first_reuse_on_different_keys": 1099,
+    "leaf_already_had_digest_at_first_reuse": 86
+  },
+  "all_callers_node_ledger": {
+    "reset_days": 1,
+    "deep_B": 20866154,
+    "leaf_B": 20963692,
+    "selections": 11249,
+    "direct_use_queries": 946,
+    "under_1min": 69,
+    "1min_to_1h": 772,
+    "1h_to_1d": 482,
+    "at_least_1d": 0,
+    "not_directly_reused": 9926
+  }
+}

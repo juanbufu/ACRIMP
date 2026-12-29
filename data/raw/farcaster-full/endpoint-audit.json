@@ -1,0 +1,10 @@
+{
+  "block": 115922649,
+  "checked_keys": 332091,
+  "final_members": 326989,
+  "checked_absences": 5102,
+  "changed_keys": 139260,
+  "calls": 554,
+  "batch": 600,
+  "source": "Historical eth_call via Multicall3.aggregate3 using eth mainnet.optimism.io; checks every final member and every address modified during window. Not a native state proof."
+}

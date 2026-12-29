@@ -1,0 +1,479 @@
+{
+  "initial": 194065,
+  "final": 326989,
+  "changed_addresses": 139260,
+  "updates": 138419,
+  "distinct_update_tx": 133779,
+  "key_writes": 143914,
+  "first_registered": 194066,
+  "last_registered": 326989,
+  "counts": {
+    "register": 132924,
+    "ChangeRecoveryAddress": 1558,
+    "transfer": 507,
+    "Recover_event": 4988,
+    "recover": 4988
+  },
+  "daily": [
+    {
+      "logs": 230,
+      "register": 228
+    },
+    {
+      "logs": 146,
+      "register": 75,
+      "transfer": 4,
+      "recover": 31
+    },
+    {
+      "logs": 90,
+      "register": 76,
+      "recover": 6
+    },
+    {
+      "logs": 256,
+      "transfer": 8,
+      "register": 228,
+      "recover": 8
+    },
+    {
+      "logs": 465,
+      "register": 464,
+      "transfer": 1
+    },
+    {
+      "logs": 444,
+      "register": 382,
+      "recover": 29
+    },
+    {
+      "logs": 100,
+      "register": 92,
+      "recover": 4
+    },
+    {
+      "logs": 70,
+      "register": 66,
+      "transfer": 2
+    },
+    {
+      "logs": 56,
+      "register": 56
+    },
+    {
+      "logs": 61,
+      "register": 45,
+      "transfer": 4,
+      "recover": 4
+    },
+    {
+      "logs": 103,
+      "register": 73,
+      "recover": 14
+    },
+    {
+      "logs": 89,
+      "register": 80,
+      "transfer": 5
+    },
+    {
+      "logs": 75,
+      "register": 69,
+      "transfer": 2
+    },
+    {
+      "logs": 50,
+      "register": 48
+    },
+    {
+      "logs": 77,
+      "register": 74
+    },
+    {
+      "logs": 97,
+      "register": 97
+    },
+    {
+      "logs": 116,
+      "register": 45,
+      "recover": 34,
+      "transfer": 2
+    },
+    {
+      "logs": 69,
+      "register": 60,
+      "recover": 4
+    },
+    {
+      "logs": 90,
+      "register": 77,
+      "recover": 6
+    },
+    {
+      "logs": 65,
+      "register": 64
+    },
+    {
+      "logs": 52,
+      "register": 51
+    },
+    {
+      "logs": 90,
+      "register": 90
+    },
+    {
+      "logs": 179,
+      "register": 160,
+      "recover": 9
+    },
+    {
+      "logs": 153,
+      "register": 119,
+      "recover": 17
+    },
+    {
+      "logs": 100,
+      "register": 81,
+      "transfer": 2,
+      "recover": 8
+    },
+    {
+      "logs": 222,
+      "register": 219
+    },
+    {
+      "logs": 1144,
+      "register": 1111,
+      "recover": 15
+    },
+    {
+      "logs": 3702,
+      "register": 3695
+    },
+    {
+      "logs": 4366,
+      "register": 4354,
+      "transfer": 2
+    },
+    {
+      "logs": 2790,
+      "register": 2786
+    },
+    {
+      "logs": 1284,
+      "register": 1268,
+      "recover": 6
+    },
+    {
+      "logs": 173,
+      "register": 167,
+      "recover": 3
+    },
+    {
+      "logs": 150,
+      "register": 126,
+      "recover": 11
+    },
+    {
+      "logs": 112,
+      "register": 88,
+      "recover": 11
+    },
+    {
+      "logs": 229,
+      "register": 195,
+      "transfer": 1,
+      "recover": 16
+    },
+    {
+      "logs": 85,
+      "register": 82,
+      "transfer": 1
+    },
+    {
+      "logs": 97,
+      "register": 91,
+      "transfer": 2
+    },
+    {
+      "logs": 136,
+      "register": 109,
+      "transfer": 2,
+      "recover": 12
+    },
+    {
+      "logs": 136,
+      "register": 129,
+      "transfer": 4
+    },
+    {
+      "logs": 201,
+      "register": 197,
+      "transfer": 2
+    },
+    {
+      "logs": 157,
+      "register": 117,
+      "recover": 19
+    },
+    {
+      "logs": 146,
+      "register": 120,
+      "transfer": 2,
+      "recover": 11
+    },
+    {
+      "logs": 118,
+      "register": 107,
+      "transfer": 2,
+      "recover": 4
+    },
+    {
+      "logs": 218,
+      "register": 218
+    },
+    {
+      "logs": 88,
+      "register": 85,
+      "transfer": 2
+    },
+    {
+      "logs": 77,
+      "register": 73,
+      "transfer": 2
+    },
+    {
+      "logs": 155,
+      "register": 152
+    },
+    {
+      "logs": 194,
+      "register": 188,
+      "transfer": 4
+    },
+    {
+      "logs": 122,
+      "register": 121
+    },
+    {
+      "logs": 103,
+      "register": 103
+    },
+    {
+      "logs": 133,
+      "register": 130,
+      "transfer": 1
+    },
+    {
+      "logs": 113,
+      "register": 111
+    },
+    {
+      "logs": 584,
+      "register": 558,
+      "recover": 11
+    },
+    {
+      "logs": 977,
+      "register": 969,
+      "transfer": 4
+    },
+    {
+      "logs": 852,
+      "register": 824,
+      "recover": 14
+    },
+    {
+      "logs": 780,
+      "register": 720,
+      "recover": 29
+    },
+    {
+      "logs": 689,
+      "register": 685
+    },
+    {
+      "logs": 517,
+      "register": 494,
+      "transfer": 2,
+      "recover": 10
+    },
+    {
+      "logs": 812,
+      "register": 767,
+      "recover": 22
+    },
+    {
+      "logs": 860,
+      "register": 835,
+      "recover": 11
+    },
+    {
+      "logs": 2022,
+      "register": 1912,
+      "recover": 54
+    },
+    {
+      "logs": 1700,
+      "register": 1440,
+      "recover": 129
+    },
+    {
+      "logs": 1067,
+      "register": 1016,
+      "transfer": 2,
+      "recover": 24
+    },
+    {
+      "logs": 1156,
+      "register": 1156
+    },
+    {
+      "logs": 936,
+      "register": 869,
+      "recover": 32
+    },
+    {
+      "logs": 643,
+      "register": 597,
+      "recover": 22
+    },
+    {
+      "logs": 627,
+      "register": 584,
+      "recover": 17,
+      "transfer": 2
+    },
+    {
+      "logs": 738,
+      "register": 699,
+      "recover": 19
+    },
+    {
+      "logs": 587,
+      "register": 570,
+      "transfer": 2,
+      "recover": 7
+    },
+    {
+      "logs": 806,
+      "register": 781,
+      "transfer": 3,
+      "recover": 9
+    },
+    {
+      "logs": 1025,
+      "register": 985,
+      "recover": 19
+    },
+    {
+      "logs": 1095,
+      "register": 1028,
+      "transfer": 6,
+      "recover": 28
+    },
+    {
+      "logs": 631,
+      "register": 628
+    },
+    {
+      "logs": 768,
+      "register": 677,
+      "recover": 44,
+      "transfer": 1
+    },
+    {
+      "logs": 894,
+      "register": 855,
+      "recover": 19
+    },
+    {
+      "logs": 856,
+      "register": 823,
+      "transfer": 1,
+      "recover": 15
+    },
+    {
+      "logs": 857,
+      "register": 823,
+      "recover": 14,
+      "transfer": 2
+    },
+    {
+      "logs": 1886,
+      "register": 1772,
+      "transfer": 4,
+      "recover": 45
+    },
+    {
+      "logs": 2803,
+      "register": 2667,
+      "recover": 56,
+      "transfer": 6
+    },
+    {
+      "logs": 2923,
+      "register": 2721,
+      "recover": 94
+    },
+    {
+      "logs": 4000,
+      "register": 3804,
+      "recover": 89
+    },
+    {
+      "logs": 3949,
+      "register": 3726,
+      "transfer": 6,
+      "recover": 100
+    },
+    {
+      "logs": 5780,
+      "register": 5520,
+      "transfer": 3,
+      "recover": 104
+    },
+    {
+      "logs": 9656,
+      "register": 9133,
+      "recover": 195,
+      "transfer": 4
+    },
+    {
+      "logs": 8572,
+      "register": 7830,
+      "recover": 241,
+      "transfer": 19
+    },
+    {
+      "logs": 14448,
+      "register": 13124,
+      "recover": 547,
+      "transfer": 47
+    },
+    {
+      "logs": 17488,
+      "register": 15735,
+      "transfer": 172,
+      "recover": 680
+    },
+    {
+      "logs": 13313,
+      "register": 12489,
+      "transfer": 83,
+      "recover": 237
+    },
+    {
+      "logs": 11439,
+      "register": 8014,
+      "transfer": 51,
+      "recover": 1623
+    },
+    {
+      "logs": 6455,
+      "register": 6052,
+      "transfer": 30,
+      "recover": 146
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "tag": "snapshot-2026-10-26",
+  "commit": "3a1bc9149eaee9f483b579971f7b0e8f15231e65",
+  "data_files": 14,
+  "archive_bytes": 52263495,
+  "archive_sha256": "a6a73831d6467e2e01773f4b265e793daef230f34469a35bdd7aeb2e5cd32606",
+  "name_year_csv_files": [
+    "data/name_events/2019.csv",
+    "data/name_events/2020.csv",
+    "data/name_events/2021.csv",
+    "data/name_events/2022-part1.csv",
+    "data/name_events/2022-part2.csv",
+    "data/name_events/2023.csv",
+    "data/name_events/2024.csv",
+    "data/name_events/2025.csv",
+    "data/name_events/2026.csv"
+  ]
+}

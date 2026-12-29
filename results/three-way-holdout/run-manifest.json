@@ -1,0 +1,35 @@
+{
+  "protocol": "ec42aeacd520da7037de59644a176e328fbef1800029737af16ff09b71bbcd55",
+  "python": "3.14.3 (main, Feb  3 2026, 15:32:20) [Clang 17.0.0 (clang-1700.6.3.2)]",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "schedule": "7450da3e3e4a4f0e128c97f8f0be0cc3a45f830d888f23f8d78239bb8c9d9e3e",
+  "source": "76ce79978f4f65988571228314a9e48820a729a363d11cfb26607a9d5efccf02",
+  "code": "fcb2e246ccac75c46ceab65164858b4ebb73d39356b77b65dd286984e0d7af1e",
+  "seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "rates": [
+    0,
+    25,
+    50,
+    75,
+    100
+  ],
+  "arms": [
+    "auto",
+    "A",
+    "B",
+    "C",
+    "A+C",
+    "B+C",
+    "PICKLE",
+    "Miller",
+    "compact-cold"
+  ],
+  "reps": 3,
+  "budget_bytes": 1048576
+}

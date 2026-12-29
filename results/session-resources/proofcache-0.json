@@ -1,0 +1,21 @@
+{
+  "arm": "proofcache",
+  "rep": "0",
+  "server_query_ns": 2057580000,
+  "server_setup_ns": 511000,
+  "client_query_ns": 2597915000,
+  "mixed_reset_ns": 2000000,
+  "build_ns": 274163000,
+  "update_ns": 945337000,
+  "server_ns": 3277591000,
+  "mac_combined_process_peak_RSS_B": 212205568,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.14.3",
+  "queries": 66513,
+  "updates": 15290,
+  "caller_days": 160,
+  "wire_sha256": "c0e1d3f35a60768703912f07151ac65903800c1bf88e7ebb286306bda5a07d9b",
+  "roots_answers_sha256": "5907447fd2adc414c25332cecae9233fc58e3a7641a1b25984b6a7048fafe5dc",
+  "request_B": 1822724,
+  "reply_B": 19109943
+}

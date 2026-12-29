@@ -1,0 +1,136 @@
+{
+  "paper_figure7_frontier": [
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "independent_paths_B": 512,
+  "joint_frontier_B": 192,
+  "three_key_fixture": {
+    "queried_20B_addresses_as_integers": [
+      10,
+      15,
+      40
+    ],
+    "page_records": [
+      10,
+      20,
+      30,
+      40
+    ],
+    "opened_positions": [
+      0,
+      1,
+      3
+    ],
+    "answers": [
+      1,
+      0,
+      4
+    ],
+    "batch_request_fields_B": {
+      "position": 12,
+      "flags": 1,
+      "key_count": 2,
+      "keys": 60
+    },
+    "batch_reply_fields_B": {
+      "signed_position_root_and_mac": 76,
+      "skip_flag": 1,
+      "page_cardinality_and_opened_count": 8,
+      "three_opened_records": 78,
+      "one_in_page_sibling": 32,
+      "four_page_to_shard_siblings": 128,
+      "eight_shard_to_root_siblings": 256
+    },
+    "actual_wire": {
+      "paths": {
+        "request_B": 75,
+        "reply_B": 1517
+      },
+      "batch": {
+        "request_B": 75,
+        "reply_B": 579
+      },
+      "batch-cache": {
+        "request_B": 75,
+        "reply_B": 582
+      },
+      "compact-frontier": {
+        "request_B": 76,
+        "reply_B": 608
+      },
+      "compact-deep": {
+        "request_B": 76,
+        "reply_B": 608
+      },
+      "batch-cache-cold": {
+        "request_B": 75,
+        "reply_B": 582
+      }
+    }
+  },
+  "protocol": "caller discards both endpoint caches on rejection",
+  "tests": [
+    {
+      "case": "intact",
+      "result": "accepted"
+    },
+    {
+      "case": "corrupt_sibling",
+      "result": "rejected",
+      "reason": "directory root mismatch"
+    },
+    {
+      "case": "wrong_position_valid_mac",
+      "result": "rejected",
+      "reason": "invalid checkpoint"
+    },
+    {
+      "case": "wrong_mac",
+      "result": "rejected",
+      "reason": "invalid checkpoint"
+    },
+    {
+      "case": "truncated",
+      "result": "rejected",
+      "reason": "truncated frame"
+    },
+    {
+      "case": "trailing",
+      "result": "rejected",
+      "reason": "unexpected trailing bytes"
+    },
+    {
+      "case": "stale_skip",
+      "result": "rejected",
+      "reason": "stale root"
+    },
+    {
+      "case": "bad_digest_reference",
+      "result": "rejected",
+      "reason": "unknown digest reference"
+    }
+  ]
+}

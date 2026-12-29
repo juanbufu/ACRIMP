@@ -1,0 +1,206 @@
+{
+  "target": "0x00000000fc700472606ed4fa22623acf62c60553",
+  "target_results": {
+    "queries": 18274,
+    "leaf_B": 2246515,
+    "deep_B": 2159752,
+    "net_B": 86763,
+    "wins": 1476,
+    "ties": 16646,
+    "losses": 152,
+    "gross_saved_B": 87219,
+    "gross_extra_B": 456
+  },
+  "others": {
+    "queries": 18257,
+    "leaf_B": 9773347,
+    "deep_B": 9770646,
+    "net_B": 2701,
+    "wins": 104,
+    "ties": 18065,
+    "losses": 88,
+    "gross_saved_B": 3621,
+    "gross_extra_B": 920
+  },
+  "days": {
+    "1": {
+      "queries": 6360,
+      "leaf_B": 776741,
+      "deep_B": 746225,
+      "net_B": 30516,
+      "wins": 479,
+      "ties": 5828,
+      "losses": 53,
+      "gross_saved_B": 30668,
+      "gross_extra_B": 152
+    },
+    "2": {
+      "queries": 7088,
+      "leaf_B": 872823,
+      "deep_B": 839915,
+      "net_B": 32908,
+      "wins": 609,
+      "ties": 6422,
+      "losses": 57,
+      "gross_saved_B": 33090,
+      "gross_extra_B": 182
+    },
+    "3": {
+      "queries": 4826,
+      "leaf_B": 596951,
+      "deep_B": 573612,
+      "net_B": 23339,
+      "wins": 388,
+      "ties": 4396,
+      "losses": 42,
+      "gross_saved_B": 23461,
+      "gross_extra_B": 122
+    }
+  },
+  "idOf": {
+    "queries": 9137,
+    "leaf_B": 1369363,
+    "deep_B": 1282600,
+    "net_B": 86763,
+    "wins": 1476,
+    "ties": 7509,
+    "losses": 152,
+    "gross_saved_B": 87219,
+    "gross_extra_B": 456
+  },
+  "verifyFidSignature": {
+    "queries": 9137,
+    "leaf_B": 877152,
+    "deep_B": 877152,
+    "net_B": 0,
+    "wins": 0,
+    "ties": 9137,
+    "losses": 0,
+    "gross_saved_B": 0,
+    "gross_extra_B": 0
+  },
+  "idOf_after_address_switch": {
+    "queries": 2099,
+    "leaf_B": 411438,
+    "deep_B": 324907,
+    "net_B": 86531,
+    "wins": 988,
+    "ties": 1069,
+    "losses": 42,
+    "gross_saved_B": 86731,
+    "gross_extra_B": 200
+  },
+  "idOf_after_address_repeat": {
+    "queries": 7037,
+    "leaf_B": 957268,
+    "deep_B": 957036,
+    "net_B": 232,
+    "wins": 488,
+    "ties": 6439,
+    "losses": 110,
+    "gross_saved_B": 488,
+    "gross_extra_B": 256
+  },
+  "first_idOf": {
+    "queries": 1,
+    "leaf_B": 657,
+    "deep_B": 657,
+    "net_B": 0,
+    "wins": 0,
+    "ties": 1,
+    "losses": 0,
+    "gross_saved_B": 0,
+    "gross_extra_B": 0
+  },
+  "distinct_transactions": 9137,
+  "paired_requests": 9137,
+  "addresses": 49,
+  "top_addresses": [
+    {
+      "address": "0x02ef790dd7993a35fd847c053eddae940d055596",
+      "pairs": 7851,
+      "net_B": 873
+    },
+    {
+      "address": "0xcf8215e324142262f79422ef004cf0f2d6543669",
+      "pairs": 436,
+      "net_B": 21366
+    },
+    {
+      "address": "0xc498f7dbacc05632f24883be0792c01d490f1b46",
+      "pairs": 174,
+      "net_B": 10934
+    },
+    {
+      "address": "0xff62ac1e5a4a63c57211b00e119b693b7f953d76",
+      "pairs": 139,
+      "net_B": 12532
+    },
+    {
+      "address": "0xe68ca824c376ea70c439fd7f3c978772903e7f9d",
+      "pairs": 114,
+      "net_B": 10482
+    },
+    {
+      "address": "0x6e1bfa329bdab8d0dfbf84f34e3d885029d8485c",
+      "pairs": 97,
+      "net_B": 4538
+    },
+    {
+      "address": "0x7aff42562aba21ab38db9e6a2a28fc930a3d3f9b",
+      "pairs": 93,
+      "net_B": 6785
+    },
+    {
+      "address": "0xa6a8736f18f383f1cc2d938576933e5ea7df01a1",
+      "pairs": 88,
+      "net_B": 8844
+    },
+    {
+      "address": "0xbeb5e451154f144e7c1f07c09bef492360970fa9",
+      "pairs": 41,
+      "net_B": 3692
+    },
+    {
+      "address": "0xdb4e106b6002349557b87745040eceeb72a58e6d",
+      "pairs": 15,
+      "net_B": 1424
+    }
+  ],
+  "selections": 5486,
+  "selecting_queries": 5412,
+  "direct_nodes": 1238,
+  "first_hit_queries": 674,
+  "shadow_extra_B": 40897,
+  "direct_categories": {
+    "different_address": 1238,
+    "different_tx": 1238,
+    "idOf": 1238,
+    "origin_hot": 1196,
+    "destination_other": 1225,
+    "origin_other": 42,
+    "destination_hot": 13
+  },
+  "leaf_already_had_hash": 20,
+  "hit_caller_gap_median": 22.0,
+  "hit_caller_gap_max": 704,
+  "hit_time_seconds_median": 290.0,
+  "example": {
+    "send": 5809,
+    "later": 5812,
+    "frontier": 3,
+    "node": 12,
+    "sender_key": "0x02ef790dd7993a35fd847c053eddae940d055596",
+    "later_key": "0xa6a8736f18f383f1cc2d938576933e5ea7df01a1",
+    "caller_gap": 2,
+    "send_deep_leaf": [
+      170,
+      168
+    ],
+    "later_deep_leaf": [
+      102,
+      136
+    ],
+    "remove_node_extra_B": 34
+  }
+}

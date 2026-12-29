@@ -1,0 +1,61 @@
+{
+  "scenario": "uniswap-v2-router02",
+  "selected_internal_nodes": 0,
+  "direct_reuse_before_invalidation": 0,
+  "direct_reuse_across_different_keys": 0,
+  "directly_reusing_queries": 0,
+  "first_reuse_by_stratum": {},
+  "by_group": {
+    "all": {
+      "queries": 9127,
+      "deep_B": 1299503,
+      "leaf_B": 1299503,
+      "gross_saved_B": 0,
+      "gross_extra_B": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 9127
+    },
+    "first": {
+      "queries": 1,
+      "deep_B": 611,
+      "leaf_B": 611,
+      "gross_saved_B": 0,
+      "gross_extra_B": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 1
+    },
+    "switch": {
+      "queries": 8918,
+      "deep_B": 1278804,
+      "leaf_B": 1278804,
+      "gross_saved_B": 0,
+      "gross_extra_B": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 8918
+    },
+    "repeat": {
+      "queries": 208,
+      "deep_B": 20088,
+      "leaf_B": 20088,
+      "gross_saved_B": 0,
+      "gross_extra_B": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 208
+    }
+  },
+  "examples": [],
+  "byte_components_by_query_outcome": {
+    "equal_queries_with_offsetting_components": 0,
+    "equal_digest_B": 0,
+    "equal_metadata_B": 0
+  },
+  "missing_frontier_stop_reasons": {
+    "frontier_was_directory_leaf": 129,
+    "stopped_at_original_internal_0_valid_children": 127,
+    "descended_to_directory_leaf": 319
+  }
+}

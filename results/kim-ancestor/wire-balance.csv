@@ -1,0 +1,5 @@
+scope,fewer_queries,equal_queries,more_queries,gross_saved_B,gross_extra_B,net_saved_B
+all,2,38973,27538,64,87071,-87007
+switch,2,8268,27384,64,86574,-86510
+service,0,32069,1715,0,14534,-14534
+service-switch,0,1882,1708,0,14520,-14520

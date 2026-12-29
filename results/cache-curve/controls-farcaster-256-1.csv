@@ -1,0 +1,4 @@
+workload,budget_KiB,arm,rep,initial_cache_B,status,reason
+farcaster,256,compact-cache,1,471545,infeasible,fixed client arrays exceed cap
+farcaster,256,compact-leaf,1,316691,infeasible,fixed client arrays exceed cap
+farcaster,256,cached-points,1,279324,infeasible,fixed client arrays exceed cap

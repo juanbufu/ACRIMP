@@ -1,0 +1,34 @@
+[
+  {
+    "file": "inputs-usdc.tsv",
+    "initial_members": 250,
+    "final_members": 330,
+    "callers": 1,
+    "payers": 137,
+    "queries": 20354,
+    "key_reads": 20354,
+    "present_reads": 2,
+    "write_groups": 126,
+    "key_writes": 126,
+    "effective_key_writes": 88,
+    "input_sha256": "3947716cbda37d5fd2e44cad8e8777de6bcf2daeb88fbd1434244f6a7ccda854",
+    "benchmark_source_sha256": "caaa34ef1e46b6a3f12391da53c2b4df1eea816ac836cdc1a29cd62f2ef46b55",
+    "read_answers_sha256": "aa188c2ffe59282053ffa1c6144bd77594c9bea0380ce2266d014cfebdcfa823"
+  },
+  {
+    "file": "inputs-farcaster.tsv",
+    "initial_members": 326989,
+    "final_members": 340994,
+    "callers": 25,
+    "payers": 25,
+    "queries": 60634,
+    "key_reads": 60865,
+    "present_reads": 46618,
+    "write_groups": 14246,
+    "key_writes": 14477,
+    "effective_key_writes": 14477,
+    "input_sha256": "5ebd51612428bf47859f2e74dde015ee5c629ac176c283cc7d49b348e3200cf4",
+    "benchmark_source_sha256": "98446e8dbadee562285eb4c46b07bc8957a680613d47eb866aa9a2168a7d478b",
+    "read_answers_sha256": "c5c36fac3372627b3222c8fe83f2889ed151d5870fa94ea8b30e886bbdd1fe01"
+  }
+]

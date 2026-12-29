@@ -1,0 +1,91 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+
+% Strictly unified 3-color academic palette matching Figures 2--4
+\definecolor{pubBlue}{RGB}{29,78,216}
+\definecolor{pubFill}{RGB}{239,246,255}
+\definecolor{validGreen}{RGB}{21,128,61}
+\definecolor{validFill}{RGB}{236,253,245}
+\definecolor{staleGray}{RGB}{100,116,139}
+\definecolor{staleFill}{RGB}{241,245,249}
+\definecolor{inkDark}{RGB}{15,23,42}
+\definecolor{borderSlate}{RGB}{203,213,225}
+
+\begin{document}
+\begin{tikzpicture}[
+  font=\footnotesize\sffamily,
+  >=Stealth,
+  tnode/.style={
+    circle,
+    minimum size=0.62cm,
+    inner sep=0pt,
+    font=\scriptsize\bfseries\sffamily,
+    line width=0.95pt
+  },
+  sent/.style={tnode, draw=pubBlue, fill=pubBlue, text=white, line width=1.05pt},
+  reconst/.style={tnode, draw=pubBlue, fill=pubFill, text=pubBlue, line width=1.0pt},
+  side/.style={tnode, draw=staleGray, fill=staleFill, text=staleGray, line width=0.9pt},
+  pathedge/.style={line width=1.25pt, draw=pubBlue},
+  tedge/.style={line width=0.85pt, draw=staleGray!80}
+]
+
+% Symmetric bounding width (9.10 cm) matching IEEEtran \columnwidth cleanly
+\useasboundingbox (0, 0.06) rectangle (9.10, 5.94);
+
+% Top Publisher Commitment Box (centered at x = 4.55)
+\draw[draw=validGreen!70, fill=validFill!65, rounded corners=3pt, line width=0.85pt]
+  (0.15, 5.18) rectangle (8.95, 5.84);
+\node[font=\scriptsize\bfseries\sffamily, text=validGreen] at (4.55, 5.62)
+  {Publisher Authenticates Target Checkpoint};
+\node[font=\scriptsize\sffamily, text=inkDark] at (4.55, 5.34)
+  {($\text{domain } d,\; \text{execution position } v,\; \text{directory root } r_v$)};
+
+% Tree Nodes (heap order: 1 root; 2,3 level-1; 4,5 level-2)
+\node[reconst] (n1) at (4.55, 4.30) {$1$};
+\node[anchor=west, font=\scriptsize\sffamily, text=inkDark] at (4.97, 4.30)
+  {\textbf{Directory root}\; ($r_v$)};
+
+\node[reconst] (n2) at (3.10, 3.05) {$2$};
+\node[anchor=east, font=\scriptsize\sffamily, text=pubBlue] at (2.68, 3.05)
+  {Ancestor};
+
+\node[side]    (n3) at (6.00, 3.05) {$3$};
+% Subtree triangle under side branch 3
+\draw[draw=staleGray!75, fill=staleFill!70, dashed, line width=0.8pt]
+  (n3.south) -- (5.50, 2.15) -- (6.50, 2.15) -- cycle;
+\node[anchor=west, font=\scriptsize\sffamily, text=staleGray, align=left] at (6.42, 3.05)
+  {Side branch\\[-1pt](subtree)};
+
+\node[sent]    (n4) at (2.25, 1.75) {$4$};
+\node[anchor=east, font=\scriptsize\sffamily, text=pubBlue, align=right] at (1.83, 1.75)
+  {\textbf{Shard root}\\[-1pt](directory leaf)};
+
+\node[side]    (n5) at (3.95, 1.75) {$5$};
+\node[anchor=west, font=\scriptsize\sffamily, text=staleGray] at (4.37, 1.75)
+  {Side branch (sibling)};
+
+% Structural Tree Edges
+\draw[pathedge] (n4) -- (n2) -- (n1);
+\draw[tedge] (n1) -- (n3);
+\draw[tedge] (n2) -- (n5);
+
+% Vertical green commitment check arrow centered at x = 4.55 (>= 0.55 cm)
+\draw[->, draw=validGreen, line width=1.05pt] (4.55, 5.18) -- (n1.north);
+
+% Bottom Ordered Shard Pages Box (centered at x = 4.55)
+\draw[draw=borderSlate, fill=staleFill!45, rounded corners=3pt, line width=0.85pt]
+  (0.15, 0.14) rectangle (8.95, 0.78);
+\node[font=\scriptsize\bfseries\sffamily, text=inkDark] at (4.55, 0.56)
+  {Ordered Address--Identity Records in Pages of the Queried Shard};
+\node[font=\scriptsize\sffamily, text=staleGray] at (4.55, 0.30)
+  {Value or consecutive-key absence witness within page \& shard subtree};
+
+% Vertical blue proof arrow from queried shard pages up to shard root (0.65 cm)
+\draw[->, draw=pubBlue, line width=1.05pt] (2.25, 0.78) -- (n4.south);
+\node[anchor=west, font=\scriptsize\sffamily, text=pubBlue] at (2.37, 1.10)
+  {page \& shard proof};
+
+\end{tikzpicture}
+\end{document}

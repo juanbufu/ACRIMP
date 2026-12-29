@@ -1,0 +1,19 @@
+{
+  "input_sha256": "331f517fb771791bea2f820c8ace908845f40bf0927f1fb427e3bf97677afb3e",
+  "initial_root": "ca8276332dce41ca3da775e5f4c3fe5732393345dd3044251fc4baf7bcebcaae",
+  "final_root": "9eaa7ad8f4d5b346c65ac71807fe37053a36d1273abeafad305fc914dc4afe85",
+  "answers_sha256": "e5a86a633590844d5da1f1edb2865254cab97ceaef094756000f68cbf1a44a63",
+  "queries": 36531,
+  "keys": 37082,
+  "writes": 8559,
+  "sessions": 27,
+  "limit_B": 1048576,
+  "all_answers_verified": true,
+  "all_three_frozen_arms_match_every_request_and_reply": true,
+  "all_four_pair_samples_match": true,
+  "all_savings_exactly_directory_payload_deltas": true,
+  "pickle_max_shared_witness_positions": 154,
+  "pickle_issued_digest_B_publisher_internal": 1472416,
+  "pickle_updated_digest_B_publisher_internal": 1301056,
+  "matched_uncompressed_csv_sha256": "b7c3cab586df76c083ce326999cbe51221971b50780aaffaf53a02c18501edc8"
+}

@@ -1,0 +1,10 @@
+{
+  "rotations": 3,
+  "arms": 15,
+  "authenticated_reads": 2728530,
+  "frozen_query_wire_matches": 1455216,
+  "unchanged_decisions_hash": "cbbdd4e50259f00bdbcdc4d0a42e062f5daeaee6f47c5d7094c30eec23ac2298",
+  "trace_sha256": "98446e8dbadee562285eb4c46b07bc8957a680613d47eb866aa9a2168a7d478b",
+  "initial_root": "15ee89542ffd75b4adba3bb514cc14f6df18cbb145d6a09acd58608be22c0e40",
+  "final_root": "ca8276332dce41ca3da775e5f4c3fe5732393345dd3044251fc4baf7bcebcaae"
+}

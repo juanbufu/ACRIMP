@@ -1,0 +1,14 @@
+{
+  "archive_lookup_wall_s": 1.0730232500936836,
+  "trace_load_wall_s": 0.36060670809820294,
+  "total_process_wall_s": 84.44820666708983,
+  "reps": 3,
+  "arms": [
+    "paths",
+    "batch",
+    "batch-cache",
+    "compact-frontier",
+    "compact-deep",
+    "batch-cache-cold"
+  ]
+}

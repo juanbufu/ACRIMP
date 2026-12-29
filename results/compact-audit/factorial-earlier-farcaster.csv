@@ -1,0 +1,2 @@
+workload,queries,multi,writes,sessions,peak_B,final_root,separate-cold_B,separate-warm_B,joint-cold_B,joint-warm_B,batch_no_history_B,batch_with_history_B,history_no_batch_B,history_with_batch_B,interaction_overlap_B
+earlier-farcaster,60634,231,14246,25,316691,ca8276332dce41ca3da775e5f4c3fe5732393345dd3044251fc4baf7bcebcaae,42311412,20038141,42289323,20023890,22089,14251,22273271,22265433,7838

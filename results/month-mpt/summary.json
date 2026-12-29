@@ -1,0 +1,25 @@
+{
+  "queries": 66513,
+  "key_reads": 66734,
+  "write_groups": 15290,
+  "trace_sha256": "49909775315c0acefcee8d00363e7b3b91e6379fa6f834d07dedc9cfe5f2b687",
+  "answers_sha256": "f8c3a041b47c881092d3ad40d8a79fbaf4aee7d677452e07d11ff7473838b641",
+  "crimp_B": 20932667,
+  "mpt_B": 85530403,
+  "saved_B": 64597736,
+  "saved_percent": 75.52605124519289,
+  "cpu_deltas_s": [
+    -5.126712,
+    -5.194619,
+    -5.254093
+  ],
+  "median_paired_cpu_delta_s": -5.194619,
+  "mpt_median_cpu_s": 9.562842,
+  "crimp_median_cpu_s": 4.389715,
+  "python": "3.13.11 (main, Jan 27 2026, 23:31:20) [Clang 21.1.4 ]",
+  "host": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "trie": "3.1.0",
+  "rlp": "5.0.0",
+  "eth_hash": "0.8.0",
+  "frozen_adapter_sha256": "433ecf385b3b333b83328236547804662a4a0684079ba79211aa34a168f57969"
+}

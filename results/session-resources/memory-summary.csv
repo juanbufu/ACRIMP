@@ -1,0 +1,9 @@
+metric,acrimp,compact,delta
+caller_days,160,160,0
+p50_session_peak_B,205233.0,201953.5,3279.5
+p95_session_peak_B,224524,210862,13662
+max_session_peak_B,228062,216347,11715
+mirrors_peak,1618686,1589776,28910
+active_peak,8,8,0
+shared_peak,89271686,89271686,0
+combined_peak,90309649,90283500,26149

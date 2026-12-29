@@ -1,0 +1,81 @@
+{
+  "scenario": "ens-s202-switch90",
+  "selected_internal_nodes": 95,
+  "direct_reuse_before_invalidation": 50,
+  "direct_reuse_across_different_keys": 50,
+  "directly_reusing_queries": 50,
+  "first_reuse_by_stratum": {
+    "switch": 50
+  },
+  "by_group": {
+    "all": {
+      "queries": 2048,
+      "deep_B": 376661,
+      "leaf_B": 384459,
+      "gross_saved_B": 7832,
+      "gross_extra_B": 34,
+      "wins": 225,
+      "losses": 10,
+      "ties": 1813
+    },
+    "first": {
+      "queries": 1,
+      "deep_B": 687,
+      "leaf_B": 687,
+      "gross_saved_B": 0,
+      "gross_extra_B": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 1
+    },
+    "switch": {
+      "queries": 1849,
+      "deep_B": 355764,
+      "leaf_B": 363558,
+      "gross_saved_B": 7828,
+      "gross_extra_B": 34,
+      "wins": 221,
+      "losses": 10,
+      "ties": 1618
+    },
+    "repeat": {
+      "queries": 198,
+      "deep_B": 20210,
+      "leaf_B": 20214,
+      "gross_saved_B": 4,
+      "gross_extra_B": 0,
+      "wins": 4,
+      "losses": 0,
+      "ties": 194
+    }
+  },
+  "examples": [
+    {
+      "selected_query": 10,
+      "reused_query": 14,
+      "node": 6,
+      "first_position": "01145717ffffffff00000009",
+      "reused_position": "01145779ffffffff0000000d",
+      "different_keys": true,
+      "later_group": "switch"
+    },
+    {
+      "selected_query": 29,
+      "reused_query": 32,
+      "node": 18,
+      "first_position": "011458e7ffffffff0000001c",
+      "reused_position": "01145931ffffffff0000001f",
+      "different_keys": true,
+      "later_group": "switch"
+    },
+    {
+      "selected_query": 45,
+      "reused_query": 52,
+      "node": 24,
+      "first_position": "01145a6effffffff0000002c",
+      "reused_position": "01145b19ffffffff00000033",
+      "different_keys": true,
+      "later_group": "switch"
+    }
+  ]
+}

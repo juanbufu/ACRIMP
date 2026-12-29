@@ -1,0 +1,20 @@
+{
+  "scope": "retrospective, previously used 2025 Q4; not the January holdout",
+  "first": 1,
+  "queries": 20354,
+  "positive_queries": 2,
+  "switch": 20238,
+  "repeat": 115,
+  "writes": 126,
+  "changed_writes": 88,
+  "initial_members": 250,
+  "final_members": 330,
+  "payment_txs": 552,
+  "failed_txs": 3,
+  "start_block": 23479244,
+  "end_block": 24136052,
+  "key_bytes": 20,
+  "value_bytes": 1,
+  "slot_offset": 18,
+  "sha256": "efbdbb0b7bd184d38ef68f6af62906a0c2958c63c085413fe0503fb5bcde0baf"
+}

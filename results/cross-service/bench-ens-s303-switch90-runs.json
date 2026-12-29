@@ -1,0 +1,882 @@
+{
+  "scenario": "ens-s303-switch90",
+  "key_bytes": 20,
+  "value_bytes": 32,
+  "slot_offset": 18,
+  "cache_per_client_B": 1048576,
+  "page_B": 4096,
+  "cpu_scope": "process CPU; all includes index build, client setup, all updates, queries, and PICKLE publisher. Strata include exchange only, with full prior history. Input parsing and audit hashing excluded.",
+  "wire_scope": "actual serialized client requests and server replies; shared PICKLE publisher maintenance separately logged",
+  "runs": [
+    {
+      "rep": 0,
+      "arm": "compact-deep",
+      "input_sha256": "bef2d9f6eb2a70e0d0a7653d1e6268d6e92227c3b661c4299d83e82f727db7b8",
+      "queries": 2048,
+      "writes": 427,
+      "write_keys": 428,
+      "clients": 1,
+      "initial_members": 43780,
+      "initial_root": "405714b911c499a2903c24dc00646577fe83aaf000fbbcd8e6127551f75bde93",
+      "final_root": "ea7d3c293b85492fe6a16627efdedb8ce16981a6f0b74e21ff02af5fa89ff0d3",
+      "position_roots": "9966d6a8d47b24c251bd2cac7c18af766ed5e79e2f23b1f1018f297342c74396",
+      "answer_sha256": "7b80b60e2aaeacf97242eee15d517b1883f39549b5fb17606eb4ba0b301fc6ed",
+      "wire_sizes_sha256": "431354ff047702fee0d7ef1d4dfad6b98c7f94761ac77da8b94ba03281b8f099",
+      "largest_page_B": 2239,
+      "build_ns": 58082000,
+      "setup_ns": 52000,
+      "update_ns": 10423000,
+      "publisher_setup_ns": 0,
+      "publisher_update_ns": 0,
+      "shared_issued_B": 0,
+      "shared_patch_B": 0,
+      "groups": {
+        "all": {
+          "queries": 2048,
+          "keys": 2048,
+          "request_B": 46970,
+          "reply_B": 338494,
+          "cpu_ns": 164562000,
+          "peak_B": 316691
+        },
+        "first": {
+          "queries": 1,
+          "keys": 1,
+          "request_B": 36,
+          "reply_B": 683,
+          "cpu_ns": 226000,
+          "peak_B": 316691
+        },
+        "repeat": {
+          "queries": 200,
+          "keys": 200,
+          "request_B": 3800,
+          "reply_B": 16734,
+          "cpu_ns": 4282000,
+          "peak_B": 316691
+        },
+        "switch": {
+          "queries": 1847,
+          "keys": 1847,
+          "request_B": 43134,
+          "reply_B": 321077,
+          "cpu_ns": 91497000,
+          "peak_B": 316691
+        },
+        "other": {}
+      }
+    },
+    {
+      "rep": 0,
+      "arm": "compact-leaf",
+      "input_sha256": "bef2d9f6eb2a70e0d0a7653d1e6268d6e92227c3b661c4299d83e82f727db7b8",
+      "queries": 2048,
+      "writes": 427,
+      "write_keys": 428,
+      "clients": 1,
+      "initial_members": 43780,
+      "initial_root": "405714b911c499a2903c24dc00646577fe83aaf000fbbcd8e6127551f75bde93",
+      "final_root": "ea7d3c293b85492fe6a16627efdedb8ce16981a6f0b74e21ff02af5fa89ff0d3",
+      "position_roots": "9966d6a8d47b24c251bd2cac7c18af766ed5e79e2f23b1f1018f297342c74396",
+      "answer_sha256": "7b80b60e2aaeacf97242eee15d517b1883f39549b5fb17606eb4ba0b301fc6ed",
+      "wire_sizes_sha256": "06db86c800b8f2477c47e122183a429b275a45ad6b70e63aeeb1b5de154b4a37",
+      "largest_page_B": 2239,
+      "build_ns": 56993000,
+      "setup_ns": 46000,
+      "update_ns": 9092000,
+      "publisher_setup_ns": 0,
+      "publisher_update_ns": 0,
+      "shared_issued_B": 0,
+      "shared_patch_B": 0,
+      "groups": {
+        "all": {
+          "queries": 2048,
+          "keys": 2048,
+          "request_B": 46970,
+          "reply_B": 346752,
+          "cpu_ns": 152883000,
+          "peak_B": 316691
+        },
+        "first": {
+          "queries": 1,
+          "keys": 1,
+          "request_B": 36,
+          "reply_B": 683,
+          "cpu_ns": 219000,
+          "peak_B": 316691
+        },
+        "repeat": {
+          "queries": 200,
+          "keys": 200,
+          "request_B": 3800,
+          "reply_B": 16738,
+          "cpu_ns": 3752000,
+          "peak_B": 316691
+        },
+        "switch": {
+          "queries": 1847,
+          "keys": 1847,
+          "request_B": 43134,
+          "reply_B": 329331,
+          "cpu_ns": 82781000,
+          "peak_B": 316691
+        },
+        "other": {}
+      }
+    },
+    {
+      "rep": 0,
+      "arm": "pickle-demand",
+      "input_sha256": "bef2d9f6eb2a70e0d0a7653d1e6268d6e92227c3b661c4299d83e82f727db7b8",
+      "queries": 2048,
+      "writes": 427,
+      "write_keys": 428,
+      "clients": 1,
+      "initial_members": 43780,
+      "initial_root": "405714b911c499a2903c24dc00646577fe83aaf000fbbcd8e6127551f75bde93",
+      "final_root": "ea7d3c293b85492fe6a16627efdedb8ce16981a6f0b74e21ff02af5fa89ff0d3",
+      "position_roots": "9966d6a8d47b24c251bd2cac7c18af766ed5e79e2f23b1f1018f297342c74396",
+      "answer_sha256": "7b80b60e2aaeacf97242eee15d517b1883f39549b5fb17606eb4ba0b301fc6ed",
+      "wire_sizes_sha256": "8c04131b31f994212e3bdefb17c43ffc2ff3772fa41dfd97fefa0abeaf2ece30",
+      "largest_page_B": 2239,
+      "build_ns": 56039000,
+      "setup_ns": 42000,
+      "update_ns": 9504000,
+      "publisher_setup_ns": 5000,
+      "publisher_update_ns": 905000,
+      "shared_issued_B": 414048,
+      "shared_patch_B": 13536,
+      "groups": {
+        "all": {
+          "queries": 2048,
+          "keys": 2048,
+          "request_B": 46970,
+          "reply_B": 361384,
+          "cpu_ns": 167827000,
+          "peak_B": 316691
+        },
+        "first": {
+          "queries": 1,
+          "keys": 1,
+          "request_B": 36,
+          "reply_B": 683,
+          "cpu_ns": 228000,
+          "peak_B": 316691
+        },
+        "repeat": {
+          "queries": 200,
+          "keys": 200,
+          "request_B": 3800,
+          "reply_B": 16752,
+          "cpu_ns": 3796000,
+          "peak_B": 316691
+        },
+        "switch": {
+          "queries": 1847,
+          "keys": 1847,
+          "request_B": 43134,
+          "reply_B": 343949,
+          "cpu_ns": 97308000,
+          "peak_B": 316691
+        },
+        "other": {}
+      }
+    },
+    {
+      "rep": 0,
+      "arm": "compact-depth1",
+      "input_sha256": "bef2d9f6eb2a70e0d0a7653d1e6268d6e92227c3b661c4299d83e82f727db7b8",
+      "queries": 2048,
+      "writes": 427,
+      "write_keys": 428,
+      "clients": 1,
+      "initial_members": 43780,
+      "initial_root": "405714b911c499a2903c24dc00646577fe83aaf000fbbcd8e6127551f75bde93",
+      "final_root": "ea7d3c293b85492fe6a16627efdedb8ce16981a6f0b74e21ff02af5fa89ff0d3",
+      "position_roots": "9966d6a8d47b24c251bd2cac7c18af766ed5e79e2f23b1f1018f297342c74396",
+      "answer_sha256": "7b80b60e2aaeacf97242eee15d517b1883f39549b5fb17606eb4ba0b301fc6ed",
+      "wire_sizes_sha256": "2be22dfa0b00ffa21afa670227eb95beeb8f2b80c258195ba63dda1ee58d23d8",
+      "largest_page_B": 2239,
+      "build_ns": 56745000,
+      "setup_ns": 46000,
+      "update_ns": 8899000,
+      "publisher_setup_ns": 0,
+      "publisher_update_ns": 0,
+      "shared_issued_B": 0,
+      "shared_patch_B": 0,
+      "groups": {
+        "all": {
+          "queries": 2048,
+          "keys": 2048,
+          "request_B": 46970,
+          "reply_B": 353964,
+          "cpu_ns": 152401000,
+          "peak_B": 316691
+        },
+        "first": {
+          "queries": 1,
+          "keys": 1,
+          "request_B": 36,
+          "reply_B": 683,
+          "cpu_ns": 224000,
+          "peak_B": 316691
+        },
+        "repeat": {
+          "queries": 200,
+          "keys": 200,
+          "request_B": 3800,
+          "reply_B": 16754,
+          "cpu_ns": 3639000,
+          "peak_B": 316691
+        },
+        "switch": {
+          "queries": 1847,
+          "keys": 1847,
+          "request_B": 43134,
+          "reply_B": 336527,
+          "cpu_ns": 82848000,
+          "peak_B": 316691
+        },
+        "other": {}
+      }
+    },
+    {
+      "rep": 0,
+      "arm": "compact-depth2",
+      "input_sha256": "bef2d9f6eb2a70e0d0a7653d1e6268d6e92227c3b661c4299d83e82f727db7b8",
+      "queries": 2048,
+      "writes": 427,
+      "write_keys": 428,
+      "clients": 1,
+      "initial_members": 43780,
+      "initial_root": "405714b911c499a2903c24dc00646577fe83aaf000fbbcd8e6127551f75bde93",
+      "final_root": "ea7d3c293b85492fe6a16627efdedb8ce16981a6f0b74e21ff02af5fa89ff0d3",
+      "position_roots": "9966d6a8d47b24c251bd2cac7c18af766ed5e79e2f23b1f1018f297342c74396",
+      "answer_sha256": "7b80b60e2aaeacf97242eee15d517b1883f39549b5fb17606eb4ba0b301fc6ed",
+      "wire_sizes_sha256": "b16b5272de7007da24e170fdc1979903ad2e65ab6c9915134b286957aad1925c",
+      "largest_page_B": 2239,
+      "build_ns": 56272000,
+      "setup_ns": 52000,
+      "update_ns": 8726000,
+      "publisher_setup_ns": 0,
+      "publisher_update_ns": 0,
+      "shared_issued_B": 0,
+      "shared_patch_B": 0,
+      "groups": {
+        "all": {
+          "queries": 2048,
+          "keys": 2048,
+          "request_B": 46970,
+          "reply_B": 349268,
+          "cpu_ns": 150149000,
+          "peak_B": 316691
+        },
+        "first": {
+          "queries": 1,
+          "keys": 1,
+          "request_B": 36,
+          "reply_B": 683,
+          "cpu_ns": 248000,
+          "peak_B": 316691
+        },
+        "repeat": {
+          "queries": 200,
+          "keys": 200,
+          "request_B": 3800,
+          "reply_B": 16754,
+          "cpu_ns": 3653000,
+          "peak_B": 316691
+        },
+        "switch": {
+          "queries": 1847,
+          "keys": 1847,
+          "request_B": 43134,
+          "reply_B": 331831,
+          "cpu_ns": 81198000,
+          "peak_B": 316691
+        },
+        "other": {}
+      }
+    },
+    {
+      "rep": 1,
+      "arm": "compact-leaf",
+      "input_sha256": "bef2d9f6eb2a70e0d0a7653d1e6268d6e92227c3b661c4299d83e82f727db7b8",
+      "queries": 2048,
+      "writes": 427,
+      "write_keys": 428,
+      "clients": 1,
+      "initial_members": 43780,
+      "initial_root": "405714b911c499a2903c24dc00646577fe83aaf000fbbcd8e6127551f75bde93",
+      "final_root": "ea7d3c293b85492fe6a16627efdedb8ce16981a6f0b74e21ff02af5fa89ff0d3",
+      "position_roots": "9966d6a8d47b24c251bd2cac7c18af766ed5e79e2f23b1f1018f297342c74396",
+      "answer_sha256": "7b80b60e2aaeacf97242eee15d517b1883f39549b5fb17606eb4ba0b301fc6ed",
+      "wire_sizes_sha256": "06db86c800b8f2477c47e122183a429b275a45ad6b70e63aeeb1b5de154b4a37",
+      "largest_page_B": 2239,
+      "build_ns": 56879000,
+      "setup_ns": 45000,
+      "update_ns": 9033000,
+      "publisher_setup_ns": 0,
+      "publisher_update_ns": 0,
+      "shared_issued_B": 0,
+      "shared_patch_B": 0,
+      "groups": {
+        "all": {
+          "queries": 2048,
+          "keys": 2048,
+          "request_B": 46970,
+          "reply_B": 346752,
+          "cpu_ns": 152037000,
+          "peak_B": 316691
+        },
+        "first": {
+          "queries": 1,
+          "keys": 1,
+          "request_B": 36,
+          "reply_B": 683,
+          "cpu_ns": 214000,
+          "peak_B": 316691
+        },
+        "repeat": {
+          "queries": 200,
+          "keys": 200,
+          "request_B": 3800,
+          "reply_B": 16738,
+          "cpu_ns": 3694000,
+          "peak_B": 316691
+        },
+        "switch": {
+          "queries": 1847,
+          "keys": 1847,
+          "request_B": 43134,
+          "reply_B": 329331,
+          "cpu_ns": 82172000,
+          "peak_B": 316691
+        },
+        "other": {}
+      }
+    },
+    {
+      "rep": 1,
+      "arm": "pickle-demand",
+      "input_sha256": "bef2d9f6eb2a70e0d0a7653d1e6268d6e92227c3b661c4299d83e82f727db7b8",
+      "queries": 2048,
+      "writes": 427,
+      "write_keys": 428,
+      "clients": 1,
+      "initial_members": 43780,
+      "initial_root": "405714b911c499a2903c24dc00646577fe83aaf000fbbcd8e6127551f75bde93",
+      "final_root": "ea7d3c293b85492fe6a16627efdedb8ce16981a6f0b74e21ff02af5fa89ff0d3",
+      "position_roots": "9966d6a8d47b24c251bd2cac7c18af766ed5e79e2f23b1f1018f297342c74396",
+      "answer_sha256": "7b80b60e2aaeacf97242eee15d517b1883f39549b5fb17606eb4ba0b301fc6ed",
+      "wire_sizes_sha256": "8c04131b31f994212e3bdefb17c43ffc2ff3772fa41dfd97fefa0abeaf2ece30",
+      "largest_page_B": 2239,
+      "build_ns": 61189000,
+      "setup_ns": 59000,
+      "update_ns": 10966000,
+      "publisher_setup_ns": 8000,
+      "publisher_update_ns": 1004000,
+      "shared_issued_B": 414048,
+      "shared_patch_B": 13536,
+      "groups": {
+        "all": {
+          "queries": 2048,
+          "keys": 2048,
+          "request_B": 46970,
+          "reply_B": 361384,
+          "cpu_ns": 187354000,
+          "peak_B": 316691
+        },
+        "first": {
+          "queries": 1,
+          "keys": 1,
+          "request_B": 36,
+          "reply_B": 683,
+          "cpu_ns": 271000,
+          "peak_B": 316691
+        },
+        "repeat": {
+          "queries": 200,
+          "keys": 200,
+          "request_B": 3800,
+          "reply_B": 16752,
+          "cpu_ns": 4253000,
+          "peak_B": 316691
+        },
+        "switch": {
+          "queries": 1847,
+          "keys": 1847,
+          "request_B": 43134,
+          "reply_B": 343949,
+          "cpu_ns": 109604000,
+          "peak_B": 316691
+        },
+        "other": {}
+      }
+    },
+    {
+      "rep": 1,
+      "arm": "compact-depth1",
+      "input_sha256": "bef2d9f6eb2a70e0d0a7653d1e6268d6e92227c3b661c4299d83e82f727db7b8",
+      "queries": 2048,
+      "writes": 427,
+      "write_keys": 428,
+      "clients": 1,
+      "initial_members": 43780,
+      "initial_root": "405714b911c499a2903c24dc00646577fe83aaf000fbbcd8e6127551f75bde93",
+      "final_root": "ea7d3c293b85492fe6a16627efdedb8ce16981a6f0b74e21ff02af5fa89ff0d3",
+      "position_roots": "9966d6a8d47b24c251bd2cac7c18af766ed5e79e2f23b1f1018f297342c74396",
+      "answer_sha256": "7b80b60e2aaeacf97242eee15d517b1883f39549b5fb17606eb4ba0b301fc6ed",
+      "wire_sizes_sha256": "2be22dfa0b00ffa21afa670227eb95beeb8f2b80c258195ba63dda1ee58d23d8",
+      "largest_page_B": 2239,
+      "build_ns": 55194000,
+      "setup_ns": 49000,
+      "update_ns": 8981000,
+      "publisher_setup_ns": 0,
+      "publisher_update_ns": 0,
+      "shared_issued_B": 0,
+      "shared_patch_B": 0,
+      "groups": {
+        "all": {
+          "queries": 2048,
+          "keys": 2048,
+          "request_B": 46970,
+          "reply_B": 353964,
+          "cpu_ns": 149185000,
+          "peak_B": 316691
+        },
+        "first": {
+          "queries": 1,
+          "keys": 1,
+          "request_B": 36,
+          "reply_B": 683,
+          "cpu_ns": 225000,
+          "peak_B": 316691
+        },
+        "repeat": {
+          "queries": 200,
+          "keys": 200,
+          "request_B": 3800,
+          "reply_B": 16754,
+          "cpu_ns": 3615000,
+          "peak_B": 316691
+        },
+        "switch": {
+          "queries": 1847,
+          "keys": 1847,
+          "request_B": 43134,
+          "reply_B": 336527,
+          "cpu_ns": 81121000,
+          "peak_B": 316691
+        },
+        "other": {}
+      }
+    },
+    {
+      "rep": 1,
+      "arm": "compact-depth2",
+      "input_sha256": "bef2d9f6eb2a70e0d0a7653d1e6268d6e92227c3b661c4299d83e82f727db7b8",
+      "queries": 2048,
+      "writes": 427,
+      "write_keys": 428,
+      "clients": 1,
+      "initial_members": 43780,
+      "initial_root": "405714b911c499a2903c24dc00646577fe83aaf000fbbcd8e6127551f75bde93",
+      "final_root": "ea7d3c293b85492fe6a16627efdedb8ce16981a6f0b74e21ff02af5fa89ff0d3",
+      "position_roots": "9966d6a8d47b24c251bd2cac7c18af766ed5e79e2f23b1f1018f297342c74396",
+      "answer_sha256": "7b80b60e2aaeacf97242eee15d517b1883f39549b5fb17606eb4ba0b301fc6ed",
+      "wire_sizes_sha256": "b16b5272de7007da24e170fdc1979903ad2e65ab6c9915134b286957aad1925c",
+      "largest_page_B": 2239,
+      "build_ns": 55657000,
+      "setup_ns": 65000,
+      "update_ns": 8834000,
+      "publisher_setup_ns": 0,
+      "publisher_update_ns": 0,
+      "shared_issued_B": 0,
+      "shared_patch_B": 0,
+      "groups": {
+        "all": {
+          "queries": 2048,
+          "keys": 2048,
+          "request_B": 46970,
+          "reply_B": 349268,
+          "cpu_ns": 149496000,
+          "peak_B": 316691
+        },
+        "first": {
+          "queries": 1,
+          "keys": 1,
+          "request_B": 36,
+          "reply_B": 683,
+          "cpu_ns": 236000,
+          "peak_B": 316691
+        },
+        "repeat": {
+          "queries": 200,
+          "keys": 200,
+          "request_B": 3800,
+          "reply_B": 16754,
+          "cpu_ns": 3641000,
+          "peak_B": 316691
+        },
+        "switch": {
+          "queries": 1847,
+          "keys": 1847,
+          "request_B": 43134,
+          "reply_B": 331831,
+          "cpu_ns": 81063000,
+          "peak_B": 316691
+        },
+        "other": {}
+      }
+    },
+    {
+      "rep": 1,
+      "arm": "compact-deep",
+      "input_sha256": "bef2d9f6eb2a70e0d0a7653d1e6268d6e92227c3b661c4299d83e82f727db7b8",
+      "queries": 2048,
+      "writes": 427,
+      "write_keys": 428,
+      "clients": 1,
+      "initial_members": 43780,
+      "initial_root": "405714b911c499a2903c24dc00646577fe83aaf000fbbcd8e6127551f75bde93",
+      "final_root": "ea7d3c293b85492fe6a16627efdedb8ce16981a6f0b74e21ff02af5fa89ff0d3",
+      "position_roots": "9966d6a8d47b24c251bd2cac7c18af766ed5e79e2f23b1f1018f297342c74396",
+      "answer_sha256": "7b80b60e2aaeacf97242eee15d517b1883f39549b5fb17606eb4ba0b301fc6ed",
+      "wire_sizes_sha256": "431354ff047702fee0d7ef1d4dfad6b98c7f94761ac77da8b94ba03281b8f099",
+      "largest_page_B": 2239,
+      "build_ns": 55466000,
+      "setup_ns": 56000,
+      "update_ns": 9049000,
+      "publisher_setup_ns": 0,
+      "publisher_update_ns": 0,
+      "shared_issued_B": 0,
+      "shared_patch_B": 0,
+      "groups": {
+        "all": {
+          "queries": 2048,
+          "keys": 2048,
+          "request_B": 46970,
+          "reply_B": 338494,
+          "cpu_ns": 150036000,
+          "peak_B": 316691
+        },
+        "first": {
+          "queries": 1,
+          "keys": 1,
+          "request_B": 36,
+          "reply_B": 683,
+          "cpu_ns": 251000,
+          "peak_B": 316691
+        },
+        "repeat": {
+          "queries": 200,
+          "keys": 200,
+          "request_B": 3800,
+          "reply_B": 16734,
+          "cpu_ns": 3850000,
+          "peak_B": 316691
+        },
+        "switch": {
+          "queries": 1847,
+          "keys": 1847,
+          "request_B": 43134,
+          "reply_B": 321077,
+          "cpu_ns": 81364000,
+          "peak_B": 316691
+        },
+        "other": {}
+      }
+    },
+    {
+      "rep": 2,
+      "arm": "pickle-demand",
+      "input_sha256": "bef2d9f6eb2a70e0d0a7653d1e6268d6e92227c3b661c4299d83e82f727db7b8",
+      "queries": 2048,
+      "writes": 427,
+      "write_keys": 428,
+      "clients": 1,
+      "initial_members": 43780,
+      "initial_root": "405714b911c499a2903c24dc00646577fe83aaf000fbbcd8e6127551f75bde93",
+      "final_root": "ea7d3c293b85492fe6a16627efdedb8ce16981a6f0b74e21ff02af5fa89ff0d3",
+      "position_roots": "9966d6a8d47b24c251bd2cac7c18af766ed5e79e2f23b1f1018f297342c74396",
+      "answer_sha256": "7b80b60e2aaeacf97242eee15d517b1883f39549b5fb17606eb4ba0b301fc6ed",
+      "wire_sizes_sha256": "8c04131b31f994212e3bdefb17c43ffc2ff3772fa41dfd97fefa0abeaf2ece30",
+      "largest_page_B": 2239,
+      "build_ns": 55593000,
+      "setup_ns": 56000,
+      "update_ns": 8757000,
+      "publisher_setup_ns": 7000,
+      "publisher_update_ns": 878000,
+      "shared_issued_B": 414048,
+      "shared_patch_B": 13536,
+      "groups": {
+        "all": {
+          "queries": 2048,
+          "keys": 2048,
+          "request_B": 46970,
+          "reply_B": 361384,
+          "cpu_ns": 162103000,
+          "peak_B": 316691
+        },
+        "first": {
+          "queries": 1,
+          "keys": 1,
+          "request_B": 36,
+          "reply_B": 683,
+          "cpu_ns": 288000,
+          "peak_B": 316691
+        },
+        "repeat": {
+          "queries": 200,
+          "keys": 200,
+          "request_B": 3800,
+          "reply_B": 16752,
+          "cpu_ns": 3761000,
+          "peak_B": 316691
+        },
+        "switch": {
+          "queries": 1847,
+          "keys": 1847,
+          "request_B": 43134,
+          "reply_B": 343949,
+          "cpu_ns": 92763000,
+          "peak_B": 316691
+        },
+        "other": {}
+      }
+    },
+    {
+      "rep": 2,
+      "arm": "compact-depth1",
+      "input_sha256": "bef2d9f6eb2a70e0d0a7653d1e6268d6e92227c3b661c4299d83e82f727db7b8",
+      "queries": 2048,
+      "writes": 427,
+      "write_keys": 428,
+      "clients": 1,
+      "initial_members": 43780,
+      "initial_root": "405714b911c499a2903c24dc00646577fe83aaf000fbbcd8e6127551f75bde93",
+      "final_root": "ea7d3c293b85492fe6a16627efdedb8ce16981a6f0b74e21ff02af5fa89ff0d3",
+      "position_roots": "9966d6a8d47b24c251bd2cac7c18af766ed5e79e2f23b1f1018f297342c74396",
+      "answer_sha256": "7b80b60e2aaeacf97242eee15d517b1883f39549b5fb17606eb4ba0b301fc6ed",
+      "wire_sizes_sha256": "2be22dfa0b00ffa21afa670227eb95beeb8f2b80c258195ba63dda1ee58d23d8",
+      "largest_page_B": 2239,
+      "build_ns": 55439000,
+      "setup_ns": 60000,
+      "update_ns": 8994000,
+      "publisher_setup_ns": 0,
+      "publisher_update_ns": 0,
+      "shared_issued_B": 0,
+      "shared_patch_B": 0,
+      "groups": {
+        "all": {
+          "queries": 2048,
+          "keys": 2048,
+          "request_B": 46970,
+          "reply_B": 353964,
+          "cpu_ns": 149719000,
+          "peak_B": 316691
+        },
+        "first": {
+          "queries": 1,
+          "keys": 1,
+          "request_B": 36,
+          "reply_B": 683,
+          "cpu_ns": 236000,
+          "peak_B": 316691
+        },
+        "repeat": {
+          "queries": 200,
+          "keys": 200,
+          "request_B": 3800,
+          "reply_B": 16754,
+          "cpu_ns": 3578000,
+          "peak_B": 316691
+        },
+        "switch": {
+          "queries": 1847,
+          "keys": 1847,
+          "request_B": 43134,
+          "reply_B": 336527,
+          "cpu_ns": 81412000,
+          "peak_B": 316691
+        },
+        "other": {}
+      }
+    },
+    {
+      "rep": 2,
+      "arm": "compact-depth2",
+      "input_sha256": "bef2d9f6eb2a70e0d0a7653d1e6268d6e92227c3b661c4299d83e82f727db7b8",
+      "queries": 2048,
+      "writes": 427,
+      "write_keys": 428,
+      "clients": 1,
+      "initial_members": 43780,
+      "initial_root": "405714b911c499a2903c24dc00646577fe83aaf000fbbcd8e6127551f75bde93",
+      "final_root": "ea7d3c293b85492fe6a16627efdedb8ce16981a6f0b74e21ff02af5fa89ff0d3",
+      "position_roots": "9966d6a8d47b24c251bd2cac7c18af766ed5e79e2f23b1f1018f297342c74396",
+      "answer_sha256": "7b80b60e2aaeacf97242eee15d517b1883f39549b5fb17606eb4ba0b301fc6ed",
+      "wire_sizes_sha256": "b16b5272de7007da24e170fdc1979903ad2e65ab6c9915134b286957aad1925c",
+      "largest_page_B": 2239,
+      "build_ns": 55554000,
+      "setup_ns": 59000,
+      "update_ns": 8725000,
+      "publisher_setup_ns": 0,
+      "publisher_update_ns": 0,
+      "shared_issued_B": 0,
+      "shared_patch_B": 0,
+      "groups": {
+        "all": {
+          "queries": 2048,
+          "keys": 2048,
+          "request_B": 46970,
+          "reply_B": 349268,
+          "cpu_ns": 148476000,
+          "peak_B": 316691
+        },
+        "first": {
+          "queries": 1,
+          "keys": 1,
+          "request_B": 36,
+          "reply_B": 683,
+          "cpu_ns": 223000,
+          "peak_B": 316691
+        },
+        "repeat": {
+          "queries": 200,
+          "keys": 200,
+          "request_B": 3800,
+          "reply_B": 16754,
+          "cpu_ns": 3615000,
+          "peak_B": 316691
+        },
+        "switch": {
+          "queries": 1847,
+          "keys": 1847,
+          "request_B": 43134,
+          "reply_B": 331831,
+          "cpu_ns": 80300000,
+          "peak_B": 316691
+        },
+        "other": {}
+      }
+    },
+    {
+      "rep": 2,
+      "arm": "compact-deep",
+      "input_sha256": "bef2d9f6eb2a70e0d0a7653d1e6268d6e92227c3b661c4299d83e82f727db7b8",
+      "queries": 2048,
+      "writes": 427,
+      "write_keys": 428,
+      "clients": 1,
+      "initial_members": 43780,
+      "initial_root": "405714b911c499a2903c24dc00646577fe83aaf000fbbcd8e6127551f75bde93",
+      "final_root": "ea7d3c293b85492fe6a16627efdedb8ce16981a6f0b74e21ff02af5fa89ff0d3",
+      "position_roots": "9966d6a8d47b24c251bd2cac7c18af766ed5e79e2f23b1f1018f297342c74396",
+      "answer_sha256": "7b80b60e2aaeacf97242eee15d517b1883f39549b5fb17606eb4ba0b301fc6ed",
+      "wire_sizes_sha256": "431354ff047702fee0d7ef1d4dfad6b98c7f94761ac77da8b94ba03281b8f099",
+      "largest_page_B": 2239,
+      "build_ns": 55987000,
+      "setup_ns": 46000,
+      "update_ns": 9003000,
+      "publisher_setup_ns": 0,
+      "publisher_update_ns": 0,
+      "shared_issued_B": 0,
+      "shared_patch_B": 0,
+      "groups": {
+        "all": {
+          "queries": 2048,
+          "keys": 2048,
+          "request_B": 46970,
+          "reply_B": 338494,
+          "cpu_ns": 150610000,
+          "peak_B": 316691
+        },
+        "first": {
+          "queries": 1,
+          "keys": 1,
+          "request_B": 36,
+          "reply_B": 683,
+          "cpu_ns": 224000,
+          "peak_B": 316691
+        },
+        "repeat": {
+          "queries": 200,
+          "keys": 200,
+          "request_B": 3800,
+          "reply_B": 16734,
+          "cpu_ns": 3806000,
+          "peak_B": 316691
+        },
+        "switch": {
+          "queries": 1847,
+          "keys": 1847,
+          "request_B": 43134,
+          "reply_B": 321077,
+          "cpu_ns": 81544000,
+          "peak_B": 316691
+        },
+        "other": {}
+      }
+    },
+    {
+      "rep": 2,
+      "arm": "compact-leaf",
+      "input_sha256": "bef2d9f6eb2a70e0d0a7653d1e6268d6e92227c3b661c4299d83e82f727db7b8",
+      "queries": 2048,
+      "writes": 427,
+      "write_keys": 428,
+      "clients": 1,
+      "initial_members": 43780,
+      "initial_root": "405714b911c499a2903c24dc00646577fe83aaf000fbbcd8e6127551f75bde93",
+      "final_root": "ea7d3c293b85492fe6a16627efdedb8ce16981a6f0b74e21ff02af5fa89ff0d3",
+      "position_roots": "9966d6a8d47b24c251bd2cac7c18af766ed5e79e2f23b1f1018f297342c74396",
+      "answer_sha256": "7b80b60e2aaeacf97242eee15d517b1883f39549b5fb17606eb4ba0b301fc6ed",
+      "wire_sizes_sha256": "06db86c800b8f2477c47e122183a429b275a45ad6b70e63aeeb1b5de154b4a37",
+      "largest_page_B": 2239,
+      "build_ns": 56573000,
+      "setup_ns": 57000,
+      "update_ns": 8851000,
+      "publisher_setup_ns": 0,
+      "publisher_update_ns": 0,
+      "shared_issued_B": 0,
+      "shared_patch_B": 0,
+      "groups": {
+        "all": {
+          "queries": 2048,
+          "keys": 2048,
+          "request_B": 46970,
+          "reply_B": 346752,
+          "cpu_ns": 150557000,
+          "peak_B": 316691
+        },
+        "first": {
+          "queries": 1,
+          "keys": 1,
+          "request_B": 36,
+          "reply_B": 683,
+          "cpu_ns": 259000,
+          "peak_B": 316691
+        },
+        "repeat": {
+          "queries": 200,
+          "keys": 200,
+          "request_B": 3800,
+          "reply_B": 16738,
+          "cpu_ns": 3675000,
+          "peak_B": 316691
+        },
+        "switch": {
+          "queries": 1847,
+          "keys": 1847,
+          "request_B": 43134,
+          "reply_B": 329331,
+          "cpu_ns": 81142000,
+          "peak_B": 316691
+        },
+        "other": {}
+      }
+    }
+  ]
+}

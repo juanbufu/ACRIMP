@@ -1,0 +1,5 @@
+workload,effect,baseline,method,baseline_B,method_B,net_saved_B,saved_pct,request_saved_B,reply_saved_B,wins,losses,ties,paired_extra_cpu_s
+earlier-farcaster,batch sharing,paths,batch,42096844,42074988,21856,0.051918,0,21856,231,0,60403,-0.081524
+earlier-farcaster,cold cache protocol,batch,batch-cache-cold,42074988,42289323,-214335,-0.509412,0,-214335,0,60634,0,
+earlier-farcaster,cross-query history,batch-cache-cold,batch-cache,42289323,20023890,22265433,52.650247,527744,21737689,60293,0,341,
+earlier-farcaster,frozen local algorithm,batch-cache,compact-deep,20023890,19414799,609091,3.041822,-60865,669956,15640,44994,0,0.254022

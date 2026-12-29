@@ -1,0 +1,95 @@
+{
+  "blocks": [
+    18110000,
+    18160000
+  ],
+  "first_last_registration_epoch": [
+    "1694397755",
+    "1695005543"
+  ],
+  "real_archive_all_wallet_registration_events": 6798,
+  "initial_wallets": 43780,
+  "selected_registration_events": 461,
+  "distinct_selected_update_wallets": 284,
+  "selected_update_blocks": 427,
+  "real_sources_verified_parquet": 326,
+  "source_event_csv_checked": true,
+  "key_bytes": 20,
+  "value_bytes": 32,
+  "slot_offset": 18,
+  "access": "simulated client, real ENS controller registration writes",
+  "schedules": [
+    {
+      "file": "ens-s101-switch10.tsv.gz",
+      "first": 1,
+      "recent_wallet_reuse": 1994,
+      "repeat": 1836,
+      "switch": 211,
+      "sha256": "3c59ed23251ff4fea2e84c3b93d20fd04bab2ce04c92506d86cd4e952243e8bd"
+    },
+    {
+      "file": "ens-s101-switch50.tsv.gz",
+      "first": 1,
+      "recent_wallet_reuse": 1787,
+      "switch": 1000,
+      "repeat": 1047,
+      "sha256": "73cf691e6523c66d08e25be0837a7bff41897d0046b6c2630aa8463481cafd55"
+    },
+    {
+      "file": "ens-s101-switch90.tsv.gz",
+      "first": 1,
+      "recent_wallet_reuse": 1561,
+      "switch": 1839,
+      "repeat": 208,
+      "sha256": "732c807e79b24f81c655abbbc256347c3bca40b302582768f4d877302b6daebc"
+    },
+    {
+      "file": "ens-s202-switch10.tsv.gz",
+      "first": 1,
+      "recent_wallet_reuse": 2010,
+      "repeat": 1845,
+      "switch": 202,
+      "sha256": "2040490831fe53f3cf194c75de74bed6b2d53c7cb54c79123423ec1fdcfa7214"
+    },
+    {
+      "file": "ens-s202-switch50.tsv.gz",
+      "first": 1,
+      "recent_wallet_reuse": 1809,
+      "repeat": 1038,
+      "switch": 1009,
+      "sha256": "bbfbfd6cf1ded1109bff38bc71a6626071d28fc6e7be88b18199228c0f45065c"
+    },
+    {
+      "file": "ens-s202-switch90.tsv.gz",
+      "first": 1,
+      "recent_wallet_reuse": 1602,
+      "switch": 1849,
+      "repeat": 198,
+      "sha256": "d05eeecb40ef603abcaad49b142493fdf410d5a1a89f9a554af43c56d5a177a8"
+    },
+    {
+      "file": "ens-s303-switch10.tsv.gz",
+      "first": 1,
+      "recent_wallet_reuse": 1990,
+      "repeat": 1846,
+      "switch": 201,
+      "sha256": "cf518227039194c259a005bd3354faa59fd87d36e55455beae995ae557053969"
+    },
+    {
+      "file": "ens-s303-switch50.tsv.gz",
+      "first": 1,
+      "recent_wallet_reuse": 1771,
+      "repeat": 1033,
+      "switch": 1014,
+      "sha256": "f4016cf2a7e54fed1c0be1520d960f27a05bb24df5173eb671968b3acb25e90d"
+    },
+    {
+      "file": "ens-s303-switch90.tsv.gz",
+      "first": 1,
+      "recent_wallet_reuse": 1569,
+      "repeat": 200,
+      "switch": 1847,
+      "sha256": "bef2d9f6eb2a70e0d0a7653d1e6268d6e92227c3b661c4299d83e82f727db7b8"
+    }
+  ]
+}

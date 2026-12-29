@@ -1,0 +1,17 @@
+{
+  "matched_on_both": 9402,
+  "SQD_only": 1206,
+  "CH_only": 0,
+  "decidable_statuses": 8546,
+  "agreed_cases_with_checked_return": 7514,
+  "status_unresolved": 856,
+  "full_0_5k": {
+    "Q": 5289,
+    "W": 189
+  },
+  "data_source": "https://crypto-clickhouse.clickhouse.com/?user=crypto",
+  "bounds": [
+    11000000,
+    11010000
+  ]
+}

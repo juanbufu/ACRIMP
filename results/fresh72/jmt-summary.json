@@ -1,0 +1,27 @@
+{
+  "budget_B": 1048576,
+  "runs": 3,
+  "empirical_cpu_median": {
+    "init_ns": 752883000,
+    "updates_ns": 209033000,
+    "server_ns": 652586000,
+    "client_ns": 334262000,
+    "session_setup_ns": 10667000,
+    "total_ns": 1959680000,
+    "query_ns": 997764000
+  },
+  "peak_client_B": 1048272,
+  "queries": 36531,
+  "key_reads": 37082,
+  "present": 28502,
+  "write_groups": 8559,
+  "request_B": 968162,
+  "reply_B": 19991005,
+  "bytes": 20959167,
+  "exact_hits": 9669,
+  "hash_refs": 566214,
+  "read_answers_sha256": "e5a86a633590844d5da1f1edb2865254cab97ceaef094756000f68cbf1a44a63",
+  "position_roots_sha256": "f5071d1ac29defe67dcfef010068de44de6b09055c5cf80fa1fc282808addd2c",
+  "old_final_equals_fresh_initial": true,
+  "input_file_sha256": "331f517fb771791bea2f820c8ace908845f40bf0927f1fb427e3bf97677afb3e"
+}

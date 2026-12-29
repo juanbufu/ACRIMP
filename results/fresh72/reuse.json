@@ -1,0 +1,17 @@
+{
+  "queries": 36531,
+  "deep_B": 11930398,
+  "leaf_B": 12019862,
+  "saved_B": 90840,
+  "extra_B": 1376,
+  "ties": 34711,
+  "first_use_queries": 736,
+  "first_use_shadow_net_B": 43080,
+  "wins": 1580,
+  "losses": 240,
+  "selections": 5734,
+  "selecting_queries": 5636,
+  "direct": 1301,
+  "direct_leaf_already_has": 26,
+  "no_direct_same_epoch_at_end": 21
+}

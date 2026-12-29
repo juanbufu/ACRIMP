@@ -1,0 +1,13 @@
+{
+  "from_block": 23264566,
+  "to_block": 23479243,
+  "spans": 27,
+  "events": 11,
+  "changed": 10,
+  "initial": 240,
+  "final": 250,
+  "provider_set": [
+    "https://eth.api.pocket.network",
+    "https://rpc.mevblocker.io"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "queries": 36531,
+  "all_delta_B": 89464,
+  "all_extra_queries": 240,
+  "all_extra_B": 1376,
+  "nonselection_extra": {
+    "14123": 6,
+    "17497": 2,
+    "19036": 2,
+    "19375": 2,
+    "19630": 2,
+    "21317": 4,
+    "22263": 4,
+    "25784": 2,
+    "28872": 8
+  },
+  "cohorts": [
+    {
+      "status": "extra",
+      "direct": false,
+      "sends": 169,
+      "nodes": 217,
+      "used_nodes": 0,
+      "never_direct": 217,
+      "never_same_epoch_at_end": 0,
+      "upfront_leaf_minus_deep_B": -1002
+    },
+    {
+      "status": "extra",
+      "direct": true,
+      "sends": 62,
+      "nodes": 86,
+      "used_nodes": 66,
+      "never_direct": 20,
+      "never_same_epoch_at_end": 0,
+      "upfront_leaf_minus_deep_B": -342
+    },
+    {
+      "status": "tie",
+      "direct": false,
+      "sends": 4120,
+      "nodes": 4125,
+      "used_nodes": 0,
+      "never_direct": 4125,
+      "never_same_epoch_at_end": 19,
+      "upfront_leaf_minus_deep_B": 0
+    },
+    {
+      "status": "tie",
+      "direct": true,
+      "sends": 1198,
+      "nodes": 1203,
+      "used_nodes": 1198,
+      "never_direct": 5,
+      "never_same_epoch_at_end": 0,
+      "upfront_leaf_minus_deep_B": 0
+    },
+    {
+      "status": "saving",
+      "direct": false,
+      "sends": 54,
+      "nodes": 62,
+      "used_nodes": 0,
+      "never_direct": 62,
+      "never_same_epoch_at_end": 2,
+      "upfront_leaf_minus_deep_B": 2698
+    },
+    {
+      "status": "saving",
+      "direct": true,
+      "sends": 33,
+      "nodes": 41,
+      "used_nodes": 37,
+      "never_direct": 4,
+      "never_same_epoch_at_end": 0,
+      "upfront_leaf_minus_deep_B": 2088
+    }
+  ],
+  "receiver_partition": {
+    "all-paid": {
+      "targets": 35,
+      "nodes": 36,
+      "paid_nodes": 36,
+      "all_erase_B": 1222,
+      "paid_erase_B": 1222,
+      "other_erase_B": 0,
+      "interaction_B": 0,
+      "leaf_minus_deep_B": 1500
+    },
+    "mixed": {
+      "targets": 29,
+      "nodes": 75,
+      "paid_nodes": 30,
+      "all_erase_B": 2461,
+      "paid_erase_B": 1015,
+      "other_erase_B": 1497,
+      "interaction_B": -51,
+      "leaf_minus_deep_B": 3481
+    },
+    "none-paid": {
+      "targets": 672,
+      "nodes": 1190,
+      "paid_nodes": 0,
+      "all_erase_B": 39397,
+      "paid_erase_B": 0,
+      "other_erase_B": 39397,
+      "interaction_B": 0,
+      "leaf_minus_deep_B": 69013
+    }
+  },
+  "paid_erase_B_across_distinct_targets": 2237,
+  "paid_single_origin_singleton": {
+    "paid_sources": 21,
+    "upfront_extra_B": 174,
+    "target_single_digest_erase_B": 716,
+    "target_actual_delta_B": 718,
+    "erasures_strictly_above_upfront": 21,
+    "target_savings_strictly_above_upfront": 21,
+    "source_target_overlap": 0
+  }
+}

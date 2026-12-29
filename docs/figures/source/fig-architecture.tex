@@ -1,0 +1,145 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+
+\definecolor{pubBlue}{RGB}{29,78,216}
+\definecolor{pubFill}{RGB}{239,246,255}
+\definecolor{validGreen}{RGB}{21,128,61}
+\definecolor{validFill}{RGB}{236,253,245}
+\definecolor{staleGray}{RGB}{100,116,139}
+\definecolor{staleFill}{RGB}{241,245,249}
+\definecolor{untrustRed}{RGB}{153,27,27}
+\definecolor{untrustFill}{RGB}{254,242,242}
+\definecolor{inkDark}{RGB}{15,23,42}
+
+\begin{document}
+\begin{tikzpicture}[
+  font=\small\sffamily,
+  >=Stealth,
+  box/.style={
+    draw=#1,
+    fill=white,
+    rounded corners=2.5pt,
+    line width=0.85pt,
+    align=center,
+    inner sep=5pt,
+    text=inkDark
+  },
+  arr/.style={->, line width=0.95pt, draw=inkDark},
+  lbl/.style={font=\footnotesize\sffamily, text=inkDark, align=center}
+]
+
+% Strict 3-row horizontal grid with wider inter-zone gaps (~3.57 cm / ~3.70 cm):
+% Row 1: y = 5.95 | Row 2: y = 3.55 | Row 3: y = 1.15
+
+% --- Zone 1: Trusted Publisher (x = 1.60, box -0.225..3.425, dashed ~ -0.58..3.78) ---
+\node[font=\normalsize\bfseries\sffamily, text=pubBlue] (z1title) at (1.60, 7.05) {Trusted Publisher};
+
+\node[box=pubBlue, fill=white, minimum width=3.65cm, minimum height=1.08cm] (onchain) at (1.60, 5.95)
+  {\textbf{On-Chain Event Stream}\\{\footnotesize (Farcaster, ENS, USDC)}};
+
+\node[box=pubBlue, fill=white, minimum width=3.65cm, minimum height=1.22cm] (dirbuild) at (1.60, 3.55)
+  {\textbf{Derived Directory Builder}\\{\footnotesize 4\,KiB pages $\to$ 16-page shards}\\{\footnotesize $\to$ 256-leaf directory $D_v$}};
+
+\node[box=pubBlue, fill=white, minimum width=3.65cm, minimum height=1.18cm] (signer) at (1.60, 1.15)
+  {\textbf{Checkpoint Authenticator}\\{\footnotesize Binds $(d, v, r_v)$,\ $r_v = D_v[1]$}\\{\footnotesize\color{staleGray} Prod: sig/root;\, Bench: HMAC}};
+
+\draw[arr, draw=pubBlue] (onchain.south) -- (dirbuild.north);
+\draw[arr, draw=pubBlue] (dirbuild.south) -- (signer.north);
+
+% --- Zone 2: Untrusted Off-Chain Query Service (box 7.70..16.80, center = 12.25, dashed ~ 7.35..17.15) ---
+% Gap 1->2 between dashed borders: 3.78 .. 7.35 = 3.57 cm
+\node[font=\normalsize\bfseries\sffamily, text=untrustRed] (z2title) at (12.25, 7.05) {Untrusted Off-Chain Query Service};
+
+\node[box=staleGray, fill=white, minimum width=9.10cm, minimum height=1.08cm] (planner) at (12.25, 5.95)
+  {\textbf{Point-Proof \& Frontier Planner}\\{\footnotesize Locates value/absence proof, queried shard root, and required side-branch frontier $\mathcal{F}_i$}};
+
+\node[box=staleGray, fill=white, minimum width=2.20cm, minimum height=1.22cm] (dirstore) at (8.80, 3.55)
+  {\textbf{Directory Store}\\{\footnotesize Pages, shards,}\\{\footnotesize \& tree $D_{v_i}$}};
+
+\node[box=pubBlue, fill=pubFill!75, minimum width=3.20cm, minimum height=1.22cm] (selector) at (12.25, 3.55)
+  {\textbf{ACRIMP Selector}\\{\footnotesize (2) Descend stale $u \in \mathcal{F}_i$}\\{\footnotesize while 1 child valid in $\hat{C}_i$}};
+
+\node[box=untrustRed!70, fill=white, minimum width=2.20cm, minimum height=1.22cm] (mirror) at (15.70, 3.55)
+  {\textbf{Session Mirror}\\{\footnotesize $\hat{C}_i$ (heuristic}\\{\footnotesize only; no trust)}};
+
+\node[box=staleGray, fill=white, minimum width=9.10cm, minimum height=1.18cm] (encoder) at (12.25, 1.15)
+  {\textbf{Incremental Proof \& Reply Encoder}\\{\footnotesize Serializes answer $a_i$, bitmap or explicit pos.\ $(x, D_{v_i}[x])$, and checkpoint $(d, v_i, r_{v_i})$}};
+
+% Straight intra-zone arrows in Zone 2
+\draw[arr] (planner.south) -- (selector.north)
+  node[midway, right=3pt, lbl] {point proof,\ $\mathcal{F}_i$};
+\draw[arr] (dirstore.north) -- (dirstore.north |- planner.south)
+  node[midway, right=2pt, lbl, text=staleGray] {read $D_{v_i}$};
+\draw[arr] (dirstore.east) -- (selector.west);
+\draw[<->, line width=0.9pt, draw=inkDark] (selector.east) -- (mirror.west)
+  node[midway, above=3pt, lbl] {$\hat{C}_i$};
+\draw[arr] (selector.south) -- (encoder.north)
+  node[midway, right=3pt, lbl, text=pubBlue] {$(x, D_{v_i}[x])$};
+
+% --- Zone 3: Verifier (Client) (box 21.80..26.30, center = 24.05, dashed ~ 21.45..26.65) ---
+% Gap 2->3 between dashed borders: 17.15 .. 21.45 = 4.30 cm (ample room for Query & Reply labels)
+\node[font=\normalsize\bfseries\sffamily, text=validGreen] (z3title) at (24.05, 7.05) {Verifier (Client)};
+
+\node[box=validGreen, fill=white, minimum width=4.50cm, minimum height=1.08cm] (client) at (24.05, 5.95)
+  {\textbf{Application \& Query Client}\\{\footnotesize Issues cross-address $(k_i, v_i)$; consumes $a_i$}};
+
+\node[box=validGreen, fill=validFill!60, minimum width=3.05cm, minimum height=1.22cm] (cache) at (24.75, 3.55)
+  {\textbf{Bounded Local Cache}\\{\footnotesize $C_i \to C_{i+1},\ \operatorname{size}(C_i) \le B$}\\{\footnotesize\color{staleGray} ($B = 1\text{\,MiB}$ default)}};
+
+\node[box=validGreen, fill=white, minimum width=4.50cm, minimum height=1.18cm] (verifier) at (24.05, 1.15)
+  {\textbf{Checkpoint \& Root Verifier}\\{\footnotesize (4) Checks $(d, v_i, r_{v_i})$; folds $(x, D_{v_i}[x])$}\\{\footnotesize with local $C_i$ to reconstruct $r_{v_i}$}};
+
+% Straight vertical intra-zone arrows in Zone 3
+\draw[arr, draw=validGreen] (22.40, 1.74) -- (22.40, 5.41)
+  node[midway, align=center, fill=validFill!60, text=validGreen, font=\footnotesize\sffamily, inner sep=2pt]
+  {Verified\\answer $a_i$};
+
+\draw[->, line width=0.95pt, draw=validGreen] (24.15, 2.94) -- (24.15, 1.74)
+  node[midway, left=2pt, lbl, text=validGreen] {Read\\$C_i[s_j]$};
+
+\draw[->, line width=0.95pt, draw=validGreen] (25.35, 1.74) -- (25.35, 2.94)
+  node[midway, right=2pt, lbl, text=validGreen] {Admit\\$C_{i+1}$};
+
+% --- Zone Containers (background layer) ---
+\begin{scope}[on background layer]
+  \node[draw=pubBlue, fill=pubFill!45, dashed, line width=0.9pt, rounded corners=4pt, inner sep=10pt,
+        fit=(z1title)(onchain)(dirbuild)(signer)] (z1) {};
+  \node[draw=untrustRed!75, fill=untrustFill!35, dashed, line width=0.9pt, rounded corners=4pt, inner sep=10pt,
+        fit=(z2title)(planner)(dirstore)(selector)(mirror)(encoder)] (z2) {};
+  \node[draw=validGreen, fill=validFill!45, dashed, line width=0.9pt, rounded corners=4pt, inner sep=10pt,
+        fit=(z3title)(client)(cache)(verifier)] (z3) {};
+\end{scope}
+
+% --- Four 100% STRAIGHT HORIZONTAL Inter-Zone Arrows (strictly centered in wide clear gaps) ---
+\draw[arr, draw=pubBlue] (dirbuild.east) -- (dirstore.west)
+  node[midway, above=3pt, lbl, text=pubBlue, fill=white, inner sep=1.5pt, rounded corners=1pt] {Sync updates\\($D_v$)};
+
+\draw[arr, draw=pubBlue] (signer.east) -- (encoder.west)
+  node[midway, above=3pt, lbl, text=pubBlue, fill=white, inner sep=1.5pt, rounded corners=1pt] {Auth.\ checkpoint\\$(d, v_i, r_{v_i})$};
+
+\draw[arr, draw=inkDark, line width=1.05pt] (client.west) -- (planner.east)
+  node[midway, above=3pt, lbl, fill=white, inner sep=1.5pt, rounded corners=1pt] {\textbf{(1) Query} $(k_i, v_i)$ $[\lvert Q_i\rvert]$};
+
+\draw[arr, draw=pubBlue, line width=1.05pt] (encoder.east) -- (verifier.west)
+  node[midway, above=3pt, lbl, font=\scriptsize\sffamily, text=pubBlue, fill=white, inner sep=1.5pt, rounded corners=1pt] {\textbf{(3) Reply:} $a_i$, $(x, D_{v_i}[x])$,\\$(d, v_i, r_{v_i})$ $[\lvert R_i\rvert]$};
+
+% --- Bottom Summary Strip ---
+\node[
+  draw=staleGray!55,
+  fill=staleFill,
+  rounded corners=3pt,
+  line width=0.75pt,
+  text=inkDark,
+  font=\small\sffamily,
+  align=center,
+  inner sep=6pt,
+  minimum width=27.20cm
+] (footer) at (13.03, -0.58) {
+  \textbf{Objective:} minimize $T = T_{\mathrm{aux}} + \sum_{i=1}^{n}(\lvert Q_i\rvert + \lvert R_i\rvert)$ subject to $\operatorname{size}(C_i) \le B$\\[2pt]
+  \textbf{Safety:} mirror divergence ($\hat{C}_i \neq C_i$) affects proof size or triggers cold retry, never invalid acceptance.
+};
+
+\end{tikzpicture}
+\end{document}

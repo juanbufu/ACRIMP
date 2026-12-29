@@ -1,0 +1,4 @@
+workload,budget_KiB,arm,rep,initial_cache_B,status,reason
+usdc-payer,256,compact-cache,0,471545,infeasible,fixed client arrays exceed cap
+usdc-payer,256,compact-leaf,0,316691,infeasible,fixed client arrays exceed cap
+usdc-payer,256,cached-points,0,279324,infeasible,fixed client arrays exceed cap

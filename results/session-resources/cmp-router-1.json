@@ -1,0 +1,21 @@
+{
+  "arm": "cmp-router",
+  "rep": "1",
+  "server_query_ns": 1841348000,
+  "server_setup_ns": 810000,
+  "client_query_ns": 2849845000,
+  "mixed_reset_ns": 2118000,
+  "build_ns": 265276000,
+  "update_ns": 998669000,
+  "server_ns": 3106103000,
+  "mac_combined_process_peak_RSS_B": 216170496,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.14.3",
+  "queries": 66513,
+  "updates": 15290,
+  "caller_days": 160,
+  "wire_sha256": "d6eaaf0f5d0ffa13f3287c8f2d029d3287195dce14b09fe8c107e4f8b4da4dd5",
+  "roots_answers_sha256": "5907447fd2adc414c25332cecae9233fc58e3a7641a1b25984b6a7048fafe5dc",
+  "request_B": 1755990,
+  "reply_B": 19659167
+}

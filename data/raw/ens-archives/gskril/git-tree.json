@@ -1,0 +1,571 @@
+{
+  "sha": "3a1bc9149eaee9f483b579971f7b0e8f15231e65",
+  "url": "https://api.github.com/repos/gskril/ens-data/git/trees/3a1bc9149eaee9f483b579971f7b0e8f15231e65",
+  "tree": [
+    {
+      "path": ".env.example",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0956aa5ab711b96f3652c8dc87c29bc80e19190",
+      "size": 154,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/f0956aa5ab711b96f3652c8dc87c29bc80e19190"
+    },
+    {
+      "path": ".gitattributes",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24e66400ceefc13db36d6ab5b61b7981a66ed444",
+      "size": 33,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/24e66400ceefc13db36d6ab5b61b7981a66ed444"
+    },
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7aa60dc91247629fd197c6b34d59f83cf426b6c8",
+      "url": "https://api.github.com/repos/gskril/ens-data/git/trees/7aa60dc91247629fd197c6b34d59f83cf426b6c8"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4d9429574882cd2211b05058cd2858be1a36982f",
+      "url": "https://api.github.com/repos/gskril/ens-data/git/trees/4d9429574882cd2211b05058cd2858be1a36982f"
+    },
+    {
+      "path": ".github/workflows/dashboard-pages.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c8de67793f84207bf3c7078f6f6ead45992537b",
+      "size": 1409,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/7c8de67793f84207bf3c7078f6f6ead45992537b"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c8dd4537d3b47b6c2af68e9a3974334505a8d02",
+      "size": 167,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/0c8dd4537d3b47b6c2af68e9a3974334505a8d02"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c68c1c08cf48a4d57c175a766cfefd87adb02a1",
+      "size": 23100,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/6c68c1c08cf48a4d57c175a766cfefd87adb02a1"
+    },
+    {
+      "path": "dashboard",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "71a7d317c66fbb6e0f67c98277a4573451ce5f18",
+      "url": "https://api.github.com/repos/gskril/ens-data/git/trees/71a7d317c66fbb6e0f67c98277a4573451ce5f18"
+    },
+    {
+      "path": "dashboard/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b47b4c754a0a7fd7b6c387c3f90738f7f6b69a0c",
+      "size": 33,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/b47b4c754a0a7fd7b6c387c3f90738f7f6b69a0c"
+    },
+    {
+      "path": "dashboard/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f77ca4b961326df5acb86f68c16131de0b52e94e",
+      "size": 2540,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/f77ca4b961326df5acb86f68c16131de0b52e94e"
+    },
+    {
+      "path": "dashboard/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ebb1f1fce155bab30bb81e63cf51b473b4bfd29",
+      "size": 468,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/5ebb1f1fce155bab30bb81e63cf51b473b4bfd29"
+    },
+    {
+      "path": "dashboard/package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15b0b70fe593a714ab9071ce8fdadcd3e7e7c58c",
+      "size": 55640,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/15b0b70fe593a714ab9071ce8fdadcd3e7e7c58c"
+    },
+    {
+      "path": "dashboard/package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d383aedc7b789e2dbd516ef2864d37f5280063bc",
+      "size": 679,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/d383aedc7b789e2dbd516ef2864d37f5280063bc"
+    },
+    {
+      "path": "dashboard/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5aa8241da64f25e175c94e7a7528776ad216c931",
+      "url": "https://api.github.com/repos/gskril/ens-data/git/trees/5aa8241da64f25e175c94e7a7528776ad216c931"
+    },
+    {
+      "path": "dashboard/scripts/copy-data.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18d0e205bf372c1d571734425afbf4088126249e",
+      "size": 413,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/18d0e205bf372c1d571734425afbf4088126249e"
+    },
+    {
+      "path": "dashboard/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4983da2e845f2e9a57f6ec36cd25ad49ecdc0859",
+      "url": "https://api.github.com/repos/gskril/ens-data/git/trees/4983da2e845f2e9a57f6ec36cd25ad49ecdc0859"
+    },
+    {
+      "path": "dashboard/src/data.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ac49f9e4bbb39fd61cf1af6060810c97987f8c7",
+      "size": 2256,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/3ac49f9e4bbb39fd61cf1af6060810c97987f8c7"
+    },
+    {
+      "path": "dashboard/src/data.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6770cff1b3935a7fdb36e1ea80f7263f30072230",
+      "size": 2621,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/6770cff1b3935a7fdb36e1ea80f7263f30072230"
+    },
+    {
+      "path": "dashboard/src/main.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00730625db69dbe7c63b5e8300f45160e34ea63b",
+      "size": 13082,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/00730625db69dbe7c63b5e8300f45160e34ea63b"
+    },
+    {
+      "path": "dashboard/src/style.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e56bb5e05e913ba812031465e063b1f80e926e6",
+      "size": 5755,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/8e56bb5e05e913ba812031465e063b1f80e926e6"
+    },
+    {
+      "path": "dashboard/tsconfig.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e40b69329e0ec56a73ee3f9263377e808cbdc84",
+      "size": 359,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/2e40b69329e0ec56a73ee3f9263377e808cbdc84"
+    },
+    {
+      "path": "dashboard/vite.config.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e6c31f412e294d2245d33f77b979ab42d5c8c34",
+      "size": 83,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/7e6c31f412e294d2245d33f77b979ab42d5c8c34"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "91e9d2879e8c12bdf3e6016fbddfdfae6e3d01c1",
+      "url": "https://api.github.com/repos/gskril/ens-data/git/trees/91e9d2879e8c12bdf3e6016fbddfdfae6e3d01c1"
+    },
+    {
+      "path": "data/daily_activity.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9d73f118d5bcde8c4e8ae5ee33ad66e09125f64",
+      "size": 120934,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/f9d73f118d5bcde8c4e8ae5ee33ad66e09125f64"
+    },
+    {
+      "path": "data/daily_eth_usd.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "640c5a6b3f1dc471233395371b211dac4dde06b5",
+      "size": 506316,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/640c5a6b3f1dc471233395371b211dac4dde06b5"
+    },
+    {
+      "path": "data/daily_revenue.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "784e162bd242d71287083c958f9b9196efdfa5c7",
+      "size": 359865,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/784e162bd242d71287083c958f9b9196efdfa5c7"
+    },
+    {
+      "path": "data/daily_revenue_by_source.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78e13b48e35063c13786317d239d1ef276a2ba26",
+      "size": 1177494,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/78e13b48e35063c13786317d239d1ef276a2ba26"
+    },
+    {
+      "path": "data/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65647fe8bcd5616b0287858a2725530d593d1369",
+      "size": 15139,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/65647fe8bcd5616b0287858a2725530d593d1369"
+    },
+    {
+      "path": "data/name_events",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4dea29060cea8408246690c9a1e5c54667927e88",
+      "url": "https://api.github.com/repos/gskril/ens-data/git/trees/4dea29060cea8408246690c9a1e5c54667927e88"
+    },
+    {
+      "path": "data/name_events/2019.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d04f03e4d53c861969d2a4bcf1c6e70aebfbe86",
+      "size": 1799686,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/9d04f03e4d53c861969d2a4bcf1c6e70aebfbe86"
+    },
+    {
+      "path": "data/name_events/2020.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e21db7f1d032cf703dcace8d0cc084ea8647b438",
+      "size": 5329305,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/e21db7f1d032cf703dcace8d0cc084ea8647b438"
+    },
+    {
+      "path": "data/name_events/2021.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "feaa85957ee78b138054475c5983c32a9487d4da",
+      "size": 26028787,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/feaa85957ee78b138054475c5983c32a9487d4da"
+    },
+    {
+      "path": "data/name_events/2022-part1.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f20bcdc1c1400372ad4903ad105d229eae31e95",
+      "size": 99614705,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/5f20bcdc1c1400372ad4903ad105d229eae31e95"
+    },
+    {
+      "path": "data/name_events/2022-part2.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d63850865e2ab416d1ceb6dc7dcafd5554dd768",
+      "size": 44260508,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/6d63850865e2ab416d1ceb6dc7dcafd5554dd768"
+    },
+    {
+      "path": "data/name_events/2023.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1f99e4e4445010b4d1d1944611c342fc214c509",
+      "size": 44389189,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/e1f99e4e4445010b4d1d1944611c342fc214c509"
+    },
+    {
+      "path": "data/name_events/2024.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc484d2a744245c2f5eb6a7731a52c136634b6b1",
+      "size": 30091122,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/fc484d2a744245c2f5eb6a7731a52c136634b6b1"
+    },
+    {
+      "path": "data/name_events/2025.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "782f2c3a7807cd821d408287b8c50dc777666f9f",
+      "size": 27261511,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/782f2c3a7807cd821d408287b8c50dc777666f9f"
+    },
+    {
+      "path": "data/name_events/2026.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dadd7dd7e8effe53ab25a9960bf81dbcb3cf9b8b",
+      "size": 17441539,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/dadd7dd7e8effe53ab25a9960bf81dbcb3cf9b8b"
+    },
+    {
+      "path": "ens_data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8625ef4730726cbb6c78060c3f2cc49f27608d14",
+      "url": "https://api.github.com/repos/gskril/ens-data/git/trees/8625ef4730726cbb6c78060c3f2cc49f27608d14"
+    },
+    {
+      "path": "ens_data/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5a030e101600eddc382936b9345ade96b4592db",
+      "size": 64,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/c5a030e101600eddc382936b9345ade96b4592db"
+    },
+    {
+      "path": "ens_data/__main__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e28416e104515e90fca4b69cc60d0c61fd15d61",
+      "size": 30,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/4e28416e104515e90fca4b69cc60d0c61fd15d61"
+    },
+    {
+      "path": "ens_data/accounting.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab65e97582d9b66f363ab01617499df44d638aa8",
+      "size": 11053,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/ab65e97582d9b66f363ab01617499df44d638aa8"
+    },
+    {
+      "path": "ens_data/cli.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84f2bb04e3591e3e9cc6273da3bb3c7d0335ee83",
+      "size": 2132,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/84f2bb04e3591e3e9cc6273da3bb3c7d0335ee83"
+    },
+    {
+      "path": "ens_data/contracts.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc424f40b6cf3d54de22ed81cb75cf30012e064a",
+      "size": 2280,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/cc424f40b6cf3d54de22ed81cb75cf30012e064a"
+    },
+    {
+      "path": "ens_data/daily_prices.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f671cdd57a906dbe4f9ee684a54173c9413192e1",
+      "size": 14018,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/f671cdd57a906dbe4f9ee684a54173c9413192e1"
+    },
+    {
+      "path": "ens_data/oracle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9988164f22f942c999dae151088969e29617ec80",
+      "size": 5623,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/9988164f22f942c999dae151088969e29617ec80"
+    },
+    {
+      "path": "ens_data/pipeline.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da00e6c54cbfaa5e7586d90e1b77b21fe4d7c97f",
+      "size": 37008,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/da00e6c54cbfaa5e7586d90e1b77b21fe4d7c97f"
+    },
+    {
+      "path": "ens_data/warm_empty.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e563bd7be3f996f2db7a332207deca8cd7439530",
+      "size": 2502,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/e563bd7be3f996f2db7a332207deca8cd7439530"
+    },
+    {
+      "path": "pyproject.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe212efc404a66f992163b6363512546e0790041",
+      "size": 538,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/fe212efc404a66f992163b6363512546e0790041"
+    },
+    {
+      "path": "research",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f43110e322512352a2c89ae75be32a3468a72483",
+      "url": "https://api.github.com/repos/gskril/ens-data/git/trees/f43110e322512352a2c89ae75be32a3468a72483"
+    },
+    {
+      "path": "research/alchemy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4d5be928b5d04471b5dc3ad982201165818947a",
+      "size": 2735,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/c4d5be928b5d04471b5dc3ad982201165818947a"
+    },
+    {
+      "path": "research/contract-accounting.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ad0174f4e29a59d309df7bb846553ac7e6e07ae",
+      "size": 9249,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/1ad0174f4e29a59d309df7bb846553ac7e6e07ae"
+    },
+    {
+      "path": "research/final-validation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c57441e5eb3a5e7c81c231b31929471968a376ab",
+      "size": 1446,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/c57441e5eb3a5e7c81c231b31929471968a376ab"
+    },
+    {
+      "path": "research/validation-2026-09-22.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a6e98f1f0c0232984a687eebf8423d7b87fef1a",
+      "size": 3403,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/3a6e98f1f0c0232984a687eebf8423d7b87fef1a"
+    },
+    {
+      "path": "research/validation-2026-09-27.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0ec03c5fbf5510bc15d634ef276afa48740d8bf",
+      "size": 3403,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/c0ec03c5fbf5510bc15d634ef276afa48740d8bf"
+    },
+    {
+      "path": "research/validation-2026-10-10.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd4299909e72a27ab0a188a27711422632323a09",
+      "size": 3412,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/dd4299909e72a27ab0a188a27711422632323a09"
+    },
+    {
+      "path": "research/validation-2026-10-12.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "430dc44bbff44fa4ad112f53dae3b669b411fb92",
+      "size": 3412,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/430dc44bbff44fa4ad112f53dae3b669b411fb92"
+    },
+    {
+      "path": "research/validation-2026-10-19.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "805ebde94304a29c4c9fccc4b2f7ef51beca499c",
+      "size": 3933,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/805ebde94304a29c4c9fccc4b2f7ef51beca499c"
+    },
+    {
+      "path": "research/validation-2026-10-26.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72cbab761ceaac99d556df48c9a56f6e9615498d",
+      "size": 3656,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/72cbab761ceaac99d556df48c9a56f6e9615498d"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "340dccb3aa6be4630ddace10e3c3b7570e14aed3",
+      "url": "https://api.github.com/repos/gskril/ens-data/git/trees/340dccb3aa6be4630ddace10e3c3b7570e14aed3"
+    },
+    {
+      "path": "scripts/package_release.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "247faad3f252963c1b554e033126d4b88402b8cb",
+      "size": 5452,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/247faad3f252963c1b554e033126d4b88402b8cb"
+    },
+    {
+      "path": "tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1ed27b94a4c4f86844b6350ee745e198023178e4",
+      "url": "https://api.github.com/repos/gskril/ens-data/git/trees/1ed27b94a4c4f86844b6350ee745e198023178e4"
+    },
+    {
+      "path": "tests/fixtures",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "91ebc7206cccc36bd17f0e6f1cef2a6ab67a6143",
+      "url": "https://api.github.com/repos/gskril/ens-data/git/trees/91ebc7206cccc36bd17f0e6f1cef2a6ab67a6143"
+    },
+    {
+      "path": "tests/fixtures/bulk-renewal-traces.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cc00931d6d36e9f5e1fc713bca0c3eb8c372fc9",
+      "size": 31468,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/0cc00931d6d36e9f5e1fc713bca0c3eb8c372fc9"
+    },
+    {
+      "path": "tests/fixtures/wrapped-refund.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd1a5297d41349c4a6278e5671d869a871fd5868",
+      "size": 13472,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/fd1a5297d41349c4a6278e5671d869a871fd5868"
+    },
+    {
+      "path": "tests/test_accounting.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d483c1dfd3a57822f883a630a3dac5dd5613d515",
+      "size": 8429,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/d483c1dfd3a57822f883a630a3dac5dd5613d515"
+    },
+    {
+      "path": "tests/test_daily_prices.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1084b0bf6183fa06947e7d007c9a121a31430d8b",
+      "size": 2856,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/1084b0bf6183fa06947e7d007c9a121a31430d8b"
+    },
+    {
+      "path": "tests/test_export.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99c7173adf26367f01b19e23172c90b8ebfd2740",
+      "size": 6465,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/99c7173adf26367f01b19e23172c90b8ebfd2740"
+    },
+    {
+      "path": "tests/test_history.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53fc9845f6b485e04a8c8138cd69f55496dc28a2",
+      "size": 3981,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/53fc9845f6b485e04a8c8138cd69f55496dc28a2"
+    },
+    {
+      "path": "tests/test_oracle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c19358af829a896342f70fbb595c8a930090014",
+      "size": 1349,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/5c19358af829a896342f70fbb595c8a930090014"
+    },
+    {
+      "path": "tests/test_update.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8d58cb9d79dcde17c3037f250594ecc079010e5",
+      "size": 5175,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/e8d58cb9d79dcde17c3037f250594ecc079010e5"
+    },
+    {
+      "path": "uv.lock",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ee2637c6e3c925e9ac2e888f8413c67c20964aa",
+      "size": 168526,
+      "url": "https://api.github.com/repos/gskril/ens-data/git/blobs/8ee2637c6e3c925e9ac2e888f8413c67c20964aa"
+    }
+  ],
+  "truncated": false
+}

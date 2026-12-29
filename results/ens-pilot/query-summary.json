@@ -1,0 +1,63 @@
+{
+  "block_range": [
+    18010000,
+    18060000
+  ],
+  "covered_blocks": 50000,
+  "planned_block_range": [
+    18010000,
+    18060000
+  ],
+  "window_complete": true,
+  "included_queries": 39,
+  "included_writes": 5838,
+  "direct_callers": 1,
+  "callers_with_2plus": 1,
+  "return_queries_after_first": 38,
+  "same_caller_distinct_tx_after_first": 38,
+  "callers_returning_in_a_later_tx": 1,
+  "distinct_read_keys": 37,
+  "read_values": {
+    "nonzero": 39
+  },
+  "same_caller_same_key_queries_after_first": 2,
+  "queries_per_caller": {
+    "0xa3b31028893c20beaa882d1508fe423aca4a70e5": 39
+  },
+  "write_changes": {
+    "unknown_previous": 5684,
+    "confirmed_changed": 150,
+    "confirmed_unchanged": 4
+  },
+  "write_notifications": {
+    "AddressChanged": 5838,
+    "AddrChanged": 5838,
+    "duplicate_ETH_notifications": 5838,
+    "other_topics": 6831,
+    "AddressChanged_non_ETH": 130
+  },
+  "excluded_read_frames": [],
+  "address_read_checks": {
+    "first_in_window_without_prior_observation": 32,
+    "matched_previous_observation": 7
+  },
+  "transactions_with_queries": 39,
+  "outer_entrypoints_on_accepted_query_txs": [
+    {
+      "target": "0xa3b31028893c20beaa882d1508fe423aca4a70e5",
+      "selector": "0x49905b6d",
+      "transactions": 39
+    }
+  ],
+  "distinct_written_keys": 5684,
+  "first_returned": [
+    18010000,
+    "0xc2c296878b4c1fff6b98f0477bfdc01286d0f5aaca60a18d89853510f17afd15",
+    "2023-08-28T01:56:11+00:00"
+  ],
+  "last_returned": [
+    18059999,
+    "0x0e37db08e9cd0c730e2a6fe3bab37b93d85fb575f03056d11f253b238bd88d3f",
+    "2023-09-04T02:00:59+00:00"
+  ]
+}

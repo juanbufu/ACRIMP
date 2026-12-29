@@ -1,0 +1,740 @@
+[
+  {
+    "rep": 0,
+    "arm": "compact-deep",
+    "input_sha256": "331f517fb771791bea2f820c8ace908845f40bf0927f1fb427e3bf97677afb3e",
+    "answer_sha256": "e5a86a633590844d5da1f1edb2865254cab97ceaef094756000f68cbf1a44a63",
+    "position_roots": "511c36de7fc6b4a98d9053fe7926ae5118c348a21f5f09a82dfdb76289283934",
+    "initial_root": "ca8276332dce41ca3da775e5f4c3fe5732393345dd3044251fc4baf7bcebcaae",
+    "final_root": "9eaa7ad8f4d5b346c65ac71807fe37053a36d1273abeafad305fc914dc4afe85",
+    "writes": 8559,
+    "build_ns": 336493000,
+    "update_ns": 722726000,
+    "publisher_setup_ns": 0,
+    "publisher_update_ns": 0,
+    "shared_issued_B": 0,
+    "shared_patch_B": 0,
+    "days": [
+      {
+        "group": "others",
+        "day": 1,
+        "setup_ns": 1095000,
+        "query_ns": 588236000,
+        "peak_B": 316691,
+        "request_B": 232565,
+        "reply_B": 3284768,
+        "queries": 6336,
+        "keys": 6697
+      },
+      {
+        "group": "others",
+        "day": 2,
+        "query_ns": 672492000,
+        "peak_B": 316691,
+        "request_B": 252203,
+        "reply_B": 3451532,
+        "queries": 7069,
+        "keys": 7173,
+        "setup_ns": 362000
+      },
+      {
+        "group": "others",
+        "day": 3,
+        "query_ns": 424264000,
+        "peak_B": 316691,
+        "request_B": 172912,
+        "reply_B": 2376666,
+        "queries": 4852,
+        "keys": 4938,
+        "setup_ns": 198000
+      },
+      {
+        "group": "target",
+        "day": 1,
+        "setup_ns": 41000,
+        "query_ns": 197499000,
+        "peak_B": 316691,
+        "request_B": 121231,
+        "reply_B": 624994,
+        "queries": 6360,
+        "keys": 6360
+      },
+      {
+        "group": "target",
+        "day": 2,
+        "query_ns": 245145000,
+        "peak_B": 316691,
+        "request_B": 134910,
+        "reply_B": 705005,
+        "queries": 7088,
+        "keys": 7088
+      },
+      {
+        "group": "target",
+        "day": 3,
+        "query_ns": 153165000,
+        "peak_B": 316691,
+        "request_B": 91898,
+        "reply_B": 481714,
+        "queries": 4826,
+        "keys": 4826
+      }
+    ]
+  },
+  {
+    "rep": 0,
+    "arm": "compact-leaf",
+    "input_sha256": "331f517fb771791bea2f820c8ace908845f40bf0927f1fb427e3bf97677afb3e",
+    "answer_sha256": "e5a86a633590844d5da1f1edb2865254cab97ceaef094756000f68cbf1a44a63",
+    "position_roots": "511c36de7fc6b4a98d9053fe7926ae5118c348a21f5f09a82dfdb76289283934",
+    "initial_root": "ca8276332dce41ca3da775e5f4c3fe5732393345dd3044251fc4baf7bcebcaae",
+    "final_root": "9eaa7ad8f4d5b346c65ac71807fe37053a36d1273abeafad305fc914dc4afe85",
+    "writes": 8559,
+    "build_ns": 356440000,
+    "update_ns": 741269000,
+    "publisher_setup_ns": 0,
+    "publisher_update_ns": 0,
+    "shared_issued_B": 0,
+    "shared_patch_B": 0,
+    "days": [
+      {
+        "group": "others",
+        "day": 1,
+        "setup_ns": 1004000,
+        "query_ns": 603668000,
+        "peak_B": 316691,
+        "request_B": 232565,
+        "reply_B": 3286970,
+        "queries": 6336,
+        "keys": 6697
+      },
+      {
+        "group": "others",
+        "day": 2,
+        "query_ns": 669497000,
+        "peak_B": 316691,
+        "request_B": 252203,
+        "reply_B": 3451861,
+        "queries": 7069,
+        "keys": 7173,
+        "setup_ns": 367000
+      },
+      {
+        "group": "others",
+        "day": 3,
+        "query_ns": 465689000,
+        "peak_B": 316691,
+        "request_B": 172912,
+        "reply_B": 2376836,
+        "queries": 4852,
+        "keys": 4938,
+        "setup_ns": 215000
+      },
+      {
+        "group": "target",
+        "day": 1,
+        "setup_ns": 37000,
+        "query_ns": 205115000,
+        "peak_B": 316691,
+        "request_B": 121231,
+        "reply_B": 655510,
+        "queries": 6360,
+        "keys": 6360
+      },
+      {
+        "group": "target",
+        "day": 2,
+        "query_ns": 239117000,
+        "peak_B": 316691,
+        "request_B": 134910,
+        "reply_B": 737913,
+        "queries": 7088,
+        "keys": 7088
+      },
+      {
+        "group": "target",
+        "day": 3,
+        "query_ns": 165760000,
+        "peak_B": 316691,
+        "request_B": 91898,
+        "reply_B": 505053,
+        "queries": 4826,
+        "keys": 4826
+      }
+    ]
+  },
+  {
+    "rep": 0,
+    "arm": "pickle-demand",
+    "input_sha256": "331f517fb771791bea2f820c8ace908845f40bf0927f1fb427e3bf97677afb3e",
+    "answer_sha256": "e5a86a633590844d5da1f1edb2865254cab97ceaef094756000f68cbf1a44a63",
+    "position_roots": "511c36de7fc6b4a98d9053fe7926ae5118c348a21f5f09a82dfdb76289283934",
+    "initial_root": "ca8276332dce41ca3da775e5f4c3fe5732393345dd3044251fc4baf7bcebcaae",
+    "final_root": "9eaa7ad8f4d5b346c65ac71807fe37053a36d1273abeafad305fc914dc4afe85",
+    "writes": 8559,
+    "build_ns": 349733000,
+    "update_ns": 780329000,
+    "publisher_setup_ns": 4000,
+    "publisher_update_ns": 28107000,
+    "shared_issued_B": 1472416,
+    "shared_patch_B": 1301056,
+    "days": [
+      {
+        "group": "others",
+        "day": 1,
+        "setup_ns": 895000,
+        "query_ns": 681603000,
+        "peak_B": 316691,
+        "request_B": 232565,
+        "reply_B": 3583560,
+        "queries": 6336,
+        "keys": 6697
+      },
+      {
+        "group": "others",
+        "day": 2,
+        "query_ns": 767061000,
+        "peak_B": 316691,
+        "request_B": 252203,
+        "reply_B": 3782869,
+        "queries": 7069,
+        "keys": 7173,
+        "setup_ns": 340000
+      },
+      {
+        "group": "others",
+        "day": 3,
+        "query_ns": 596224000,
+        "peak_B": 316691,
+        "request_B": 172912,
+        "reply_B": 2599139,
+        "queries": 4852,
+        "keys": 4938,
+        "setup_ns": 286000
+      },
+      {
+        "group": "target",
+        "day": 1,
+        "setup_ns": 39000,
+        "query_ns": 213342000,
+        "peak_B": 316691,
+        "request_B": 121231,
+        "reply_B": 655787,
+        "queries": 6360,
+        "keys": 6360
+      },
+      {
+        "group": "target",
+        "day": 2,
+        "query_ns": 250088000,
+        "peak_B": 316691,
+        "request_B": 134910,
+        "reply_B": 738212,
+        "queries": 7088,
+        "keys": 7088
+      },
+      {
+        "group": "target",
+        "day": 3,
+        "query_ns": 194962000,
+        "peak_B": 316691,
+        "request_B": 91898,
+        "reply_B": 505243,
+        "queries": 4826,
+        "keys": 4826
+      }
+    ]
+  },
+  {
+    "rep": 1,
+    "arm": "compact-leaf",
+    "input_sha256": "331f517fb771791bea2f820c8ace908845f40bf0927f1fb427e3bf97677afb3e",
+    "answer_sha256": "e5a86a633590844d5da1f1edb2865254cab97ceaef094756000f68cbf1a44a63",
+    "position_roots": "511c36de7fc6b4a98d9053fe7926ae5118c348a21f5f09a82dfdb76289283934",
+    "initial_root": "ca8276332dce41ca3da775e5f4c3fe5732393345dd3044251fc4baf7bcebcaae",
+    "final_root": "9eaa7ad8f4d5b346c65ac71807fe37053a36d1273abeafad305fc914dc4afe85",
+    "writes": 8559,
+    "build_ns": 366538000,
+    "update_ns": 709663000,
+    "publisher_setup_ns": 0,
+    "publisher_update_ns": 0,
+    "shared_issued_B": 0,
+    "shared_patch_B": 0,
+    "days": [
+      {
+        "group": "others",
+        "day": 1,
+        "setup_ns": 886000,
+        "query_ns": 600411000,
+        "peak_B": 316691,
+        "request_B": 232565,
+        "reply_B": 3286970,
+        "queries": 6336,
+        "keys": 6697
+      },
+      {
+        "group": "others",
+        "day": 2,
+        "query_ns": 605370000,
+        "peak_B": 316691,
+        "request_B": 252203,
+        "reply_B": 3451861,
+        "queries": 7069,
+        "keys": 7173,
+        "setup_ns": 278000
+      },
+      {
+        "group": "others",
+        "day": 3,
+        "query_ns": 428289000,
+        "peak_B": 316691,
+        "request_B": 172912,
+        "reply_B": 2376836,
+        "queries": 4852,
+        "keys": 4938,
+        "setup_ns": 219000
+      },
+      {
+        "group": "target",
+        "day": 1,
+        "setup_ns": 37000,
+        "query_ns": 200796000,
+        "peak_B": 316691,
+        "request_B": 121231,
+        "reply_B": 655510,
+        "queries": 6360,
+        "keys": 6360
+      },
+      {
+        "group": "target",
+        "day": 2,
+        "query_ns": 217824000,
+        "peak_B": 316691,
+        "request_B": 134910,
+        "reply_B": 737913,
+        "queries": 7088,
+        "keys": 7088
+      },
+      {
+        "group": "target",
+        "day": 3,
+        "query_ns": 152756000,
+        "peak_B": 316691,
+        "request_B": 91898,
+        "reply_B": 505053,
+        "queries": 4826,
+        "keys": 4826
+      }
+    ]
+  },
+  {
+    "rep": 1,
+    "arm": "pickle-demand",
+    "input_sha256": "331f517fb771791bea2f820c8ace908845f40bf0927f1fb427e3bf97677afb3e",
+    "answer_sha256": "e5a86a633590844d5da1f1edb2865254cab97ceaef094756000f68cbf1a44a63",
+    "position_roots": "511c36de7fc6b4a98d9053fe7926ae5118c348a21f5f09a82dfdb76289283934",
+    "initial_root": "ca8276332dce41ca3da775e5f4c3fe5732393345dd3044251fc4baf7bcebcaae",
+    "final_root": "9eaa7ad8f4d5b346c65ac71807fe37053a36d1273abeafad305fc914dc4afe85",
+    "writes": 8559,
+    "build_ns": 355495000,
+    "update_ns": 694294000,
+    "publisher_setup_ns": 4000,
+    "publisher_update_ns": 24337000,
+    "shared_issued_B": 1472416,
+    "shared_patch_B": 1301056,
+    "days": [
+      {
+        "group": "others",
+        "day": 1,
+        "setup_ns": 816000,
+        "query_ns": 625523000,
+        "peak_B": 316691,
+        "request_B": 232565,
+        "reply_B": 3583560,
+        "queries": 6336,
+        "keys": 6697
+      },
+      {
+        "group": "others",
+        "day": 2,
+        "query_ns": 676826000,
+        "peak_B": 316691,
+        "request_B": 252203,
+        "reply_B": 3782869,
+        "queries": 7069,
+        "keys": 7173,
+        "setup_ns": 292000
+      },
+      {
+        "group": "others",
+        "day": 3,
+        "query_ns": 475408000,
+        "peak_B": 316691,
+        "request_B": 172912,
+        "reply_B": 2599139,
+        "queries": 4852,
+        "keys": 4938,
+        "setup_ns": 262000
+      },
+      {
+        "group": "target",
+        "day": 1,
+        "setup_ns": 35000,
+        "query_ns": 193751000,
+        "peak_B": 316691,
+        "request_B": 121231,
+        "reply_B": 655787,
+        "queries": 6360,
+        "keys": 6360
+      },
+      {
+        "group": "target",
+        "day": 2,
+        "query_ns": 220976000,
+        "peak_B": 316691,
+        "request_B": 134910,
+        "reply_B": 738212,
+        "queries": 7088,
+        "keys": 7088
+      },
+      {
+        "group": "target",
+        "day": 3,
+        "query_ns": 153668000,
+        "peak_B": 316691,
+        "request_B": 91898,
+        "reply_B": 505243,
+        "queries": 4826,
+        "keys": 4826
+      }
+    ]
+  },
+  {
+    "rep": 1,
+    "arm": "compact-deep",
+    "input_sha256": "331f517fb771791bea2f820c8ace908845f40bf0927f1fb427e3bf97677afb3e",
+    "answer_sha256": "e5a86a633590844d5da1f1edb2865254cab97ceaef094756000f68cbf1a44a63",
+    "position_roots": "511c36de7fc6b4a98d9053fe7926ae5118c348a21f5f09a82dfdb76289283934",
+    "initial_root": "ca8276332dce41ca3da775e5f4c3fe5732393345dd3044251fc4baf7bcebcaae",
+    "final_root": "9eaa7ad8f4d5b346c65ac71807fe37053a36d1273abeafad305fc914dc4afe85",
+    "writes": 8559,
+    "build_ns": 354518000,
+    "update_ns": 700723000,
+    "publisher_setup_ns": 0,
+    "publisher_update_ns": 0,
+    "shared_issued_B": 0,
+    "shared_patch_B": 0,
+    "days": [
+      {
+        "group": "others",
+        "day": 1,
+        "setup_ns": 938000,
+        "query_ns": 571426000,
+        "peak_B": 316691,
+        "request_B": 232565,
+        "reply_B": 3284768,
+        "queries": 6336,
+        "keys": 6697
+      },
+      {
+        "group": "others",
+        "day": 2,
+        "query_ns": 607865000,
+        "peak_B": 316691,
+        "request_B": 252203,
+        "reply_B": 3451532,
+        "queries": 7069,
+        "keys": 7173,
+        "setup_ns": 375000
+      },
+      {
+        "group": "others",
+        "day": 3,
+        "query_ns": 417742000,
+        "peak_B": 316691,
+        "request_B": 172912,
+        "reply_B": 2376666,
+        "queries": 4852,
+        "keys": 4938,
+        "setup_ns": 216000
+      },
+      {
+        "group": "target",
+        "day": 1,
+        "setup_ns": 33000,
+        "query_ns": 192496000,
+        "peak_B": 316691,
+        "request_B": 121231,
+        "reply_B": 624994,
+        "queries": 6360,
+        "keys": 6360
+      },
+      {
+        "group": "target",
+        "day": 2,
+        "query_ns": 221832000,
+        "peak_B": 316691,
+        "request_B": 134910,
+        "reply_B": 705005,
+        "queries": 7088,
+        "keys": 7088
+      },
+      {
+        "group": "target",
+        "day": 3,
+        "query_ns": 150792000,
+        "peak_B": 316691,
+        "request_B": 91898,
+        "reply_B": 481714,
+        "queries": 4826,
+        "keys": 4826
+      }
+    ]
+  },
+  {
+    "rep": 2,
+    "arm": "pickle-demand",
+    "input_sha256": "331f517fb771791bea2f820c8ace908845f40bf0927f1fb427e3bf97677afb3e",
+    "answer_sha256": "e5a86a633590844d5da1f1edb2865254cab97ceaef094756000f68cbf1a44a63",
+    "position_roots": "511c36de7fc6b4a98d9053fe7926ae5118c348a21f5f09a82dfdb76289283934",
+    "initial_root": "ca8276332dce41ca3da775e5f4c3fe5732393345dd3044251fc4baf7bcebcaae",
+    "final_root": "9eaa7ad8f4d5b346c65ac71807fe37053a36d1273abeafad305fc914dc4afe85",
+    "writes": 8559,
+    "build_ns": 352542000,
+    "update_ns": 698347000,
+    "publisher_setup_ns": 3000,
+    "publisher_update_ns": 24278000,
+    "shared_issued_B": 1472416,
+    "shared_patch_B": 1301056,
+    "days": [
+      {
+        "group": "others",
+        "day": 1,
+        "setup_ns": 826000,
+        "query_ns": 625738000,
+        "peak_B": 316691,
+        "request_B": 232565,
+        "reply_B": 3583560,
+        "queries": 6336,
+        "keys": 6697
+      },
+      {
+        "group": "others",
+        "day": 2,
+        "query_ns": 694866000,
+        "peak_B": 316691,
+        "request_B": 252203,
+        "reply_B": 3782869,
+        "queries": 7069,
+        "keys": 7173,
+        "setup_ns": 367000
+      },
+      {
+        "group": "others",
+        "day": 3,
+        "query_ns": 473804000,
+        "peak_B": 316691,
+        "request_B": 172912,
+        "reply_B": 2599139,
+        "queries": 4852,
+        "keys": 4938,
+        "setup_ns": 235000
+      },
+      {
+        "group": "target",
+        "day": 1,
+        "setup_ns": 60000,
+        "query_ns": 194065000,
+        "peak_B": 316691,
+        "request_B": 121231,
+        "reply_B": 655787,
+        "queries": 6360,
+        "keys": 6360
+      },
+      {
+        "group": "target",
+        "day": 2,
+        "query_ns": 227638000,
+        "peak_B": 316691,
+        "request_B": 134910,
+        "reply_B": 738212,
+        "queries": 7088,
+        "keys": 7088
+      },
+      {
+        "group": "target",
+        "day": 3,
+        "query_ns": 154069000,
+        "peak_B": 316691,
+        "request_B": 91898,
+        "reply_B": 505243,
+        "queries": 4826,
+        "keys": 4826
+      }
+    ]
+  },
+  {
+    "rep": 2,
+    "arm": "compact-deep",
+    "input_sha256": "331f517fb771791bea2f820c8ace908845f40bf0927f1fb427e3bf97677afb3e",
+    "answer_sha256": "e5a86a633590844d5da1f1edb2865254cab97ceaef094756000f68cbf1a44a63",
+    "position_roots": "511c36de7fc6b4a98d9053fe7926ae5118c348a21f5f09a82dfdb76289283934",
+    "initial_root": "ca8276332dce41ca3da775e5f4c3fe5732393345dd3044251fc4baf7bcebcaae",
+    "final_root": "9eaa7ad8f4d5b346c65ac71807fe37053a36d1273abeafad305fc914dc4afe85",
+    "writes": 8559,
+    "build_ns": 361922000,
+    "update_ns": 721352000,
+    "publisher_setup_ns": 0,
+    "publisher_update_ns": 0,
+    "shared_issued_B": 0,
+    "shared_patch_B": 0,
+    "days": [
+      {
+        "group": "others",
+        "day": 1,
+        "setup_ns": 861000,
+        "query_ns": 629239000,
+        "peak_B": 316691,
+        "request_B": 232565,
+        "reply_B": 3284768,
+        "queries": 6336,
+        "keys": 6697
+      },
+      {
+        "group": "others",
+        "day": 2,
+        "query_ns": 605533000,
+        "peak_B": 316691,
+        "request_B": 252203,
+        "reply_B": 3451532,
+        "queries": 7069,
+        "keys": 7173,
+        "setup_ns": 270000
+      },
+      {
+        "group": "others",
+        "day": 3,
+        "query_ns": 412550000,
+        "peak_B": 316691,
+        "request_B": 172912,
+        "reply_B": 2376666,
+        "queries": 4852,
+        "keys": 4938,
+        "setup_ns": 224000
+      },
+      {
+        "group": "target",
+        "day": 1,
+        "setup_ns": 82000,
+        "query_ns": 207709000,
+        "peak_B": 316691,
+        "request_B": 121231,
+        "reply_B": 624994,
+        "queries": 6360,
+        "keys": 6360
+      },
+      {
+        "group": "target",
+        "day": 2,
+        "query_ns": 221702000,
+        "peak_B": 316691,
+        "request_B": 134910,
+        "reply_B": 705005,
+        "queries": 7088,
+        "keys": 7088
+      },
+      {
+        "group": "target",
+        "day": 3,
+        "query_ns": 150385000,
+        "peak_B": 316691,
+        "request_B": 91898,
+        "reply_B": 481714,
+        "queries": 4826,
+        "keys": 4826
+      }
+    ]
+  },
+  {
+    "rep": 2,
+    "arm": "compact-leaf",
+    "input_sha256": "331f517fb771791bea2f820c8ace908845f40bf0927f1fb427e3bf97677afb3e",
+    "answer_sha256": "e5a86a633590844d5da1f1edb2865254cab97ceaef094756000f68cbf1a44a63",
+    "position_roots": "511c36de7fc6b4a98d9053fe7926ae5118c348a21f5f09a82dfdb76289283934",
+    "initial_root": "ca8276332dce41ca3da775e5f4c3fe5732393345dd3044251fc4baf7bcebcaae",
+    "final_root": "9eaa7ad8f4d5b346c65ac71807fe37053a36d1273abeafad305fc914dc4afe85",
+    "writes": 8559,
+    "build_ns": 357804000,
+    "update_ns": 703393000,
+    "publisher_setup_ns": 0,
+    "publisher_update_ns": 0,
+    "shared_issued_B": 0,
+    "shared_patch_B": 0,
+    "days": [
+      {
+        "group": "others",
+        "day": 1,
+        "setup_ns": 884000,
+        "query_ns": 581496000,
+        "peak_B": 316691,
+        "request_B": 232565,
+        "reply_B": 3286970,
+        "queries": 6336,
+        "keys": 6697
+      },
+      {
+        "group": "others",
+        "day": 2,
+        "query_ns": 603360000,
+        "peak_B": 316691,
+        "request_B": 252203,
+        "reply_B": 3451861,
+        "queries": 7069,
+        "keys": 7173,
+        "setup_ns": 266000
+      },
+      {
+        "group": "others",
+        "day": 3,
+        "query_ns": 413041000,
+        "peak_B": 316691,
+        "request_B": 172912,
+        "reply_B": 2376836,
+        "queries": 4852,
+        "keys": 4938,
+        "setup_ns": 190000
+      },
+      {
+        "group": "target",
+        "day": 1,
+        "setup_ns": 33000,
+        "query_ns": 196973000,
+        "peak_B": 316691,
+        "request_B": 121231,
+        "reply_B": 655510,
+        "queries": 6360,
+        "keys": 6360
+      },
+      {
+        "group": "target",
+        "day": 2,
+        "query_ns": 218792000,
+        "peak_B": 316691,
+        "request_B": 134910,
+        "reply_B": 737913,
+        "queries": 7088,
+        "keys": 7088
+      },
+      {
+        "group": "target",
+        "day": 3,
+        "query_ns": 148351000,
+        "peak_B": 316691,
+        "request_B": 91898,
+        "reply_B": 505053,
+        "queries": 4826,
+        "keys": 4826
+      }
+    ]
+  }
+]

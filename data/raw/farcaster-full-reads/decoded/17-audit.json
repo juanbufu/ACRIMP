@@ -1,0 +1,26 @@
+{
+  "frame_counts": {
+    "idOf": 254,
+    "verifyFidSignature": 128,
+    "register": 60,
+    "TRANSFER_TYPEHASH": 4,
+    "nonces": 4,
+    "hashTypedDataV4": 4,
+    "changeRecoveryAddressFor": 1,
+    "recover": 4
+  },
+  "reverts": {},
+  "direct_getter_output_checks": 254,
+  "positive_signature_checks": 128,
+  "day": 17,
+  "query_count": 447,
+  "key_reads": 451,
+  "counts_by_size": {
+    "1": 443,
+    "2": 4
+  },
+  "writes": 64,
+  "frames": 459,
+  "txs": 141,
+  "end_keys": 196323
+}

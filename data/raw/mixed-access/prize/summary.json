@@ -1,0 +1,114 @@
+{
+  "boundary": {
+    "wire": 184545,
+    "cpu_ms": 43.655,
+    "online_ms": 32.388,
+    "setup_ms": 11.144,
+    "actions": {
+      "empty": 76,
+      "boundary": 27
+    }
+  },
+  "p16": {
+    "wire": 186461,
+    "cpu_ms": 42.728,
+    "online_ms": 31.697,
+    "setup_ms": 11.129,
+    "actions": {
+      "empty": 76,
+      "p16": 27
+    }
+  },
+  "p24": {
+    "wire": 187141,
+    "cpu_ms": 43.122,
+    "online_ms": 31.961,
+    "setup_ms": 11.166,
+    "actions": {
+      "empty": 76,
+      "p24": 27
+    }
+  },
+  "p32": {
+    "wire": 187824,
+    "cpu_ms": 43.563,
+    "online_ms": 32.327,
+    "setup_ms": 11.26,
+    "actions": {
+      "empty": 76,
+      "p32": 27
+    }
+  },
+  "bloom8": {
+    "wire": 185812,
+    "cpu_ms": 50.128,
+    "online_ms": 39.356,
+    "setup_ms": 11.48,
+    "actions": {
+      "empty": 76,
+      "bloom8": 27
+    }
+  },
+  "bloom12": {
+    "wire": 186160,
+    "cpu_ms": 50.502,
+    "online_ms": 39.347,
+    "setup_ms": 11.329,
+    "actions": {
+      "empty": 76,
+      "bloom12": 27
+    }
+  },
+  "bloom16": {
+    "wire": 186486,
+    "cpu_ms": 50.584,
+    "online_ms": 39.563,
+    "setup_ms": 11.081,
+    "actions": {
+      "empty": 76,
+      "bloom16": 27
+    }
+  },
+  "exact": {
+    "wire": 198403,
+    "cpu_ms": 43.08,
+    "online_ms": 31.752,
+    "setup_ms": 11.212,
+    "actions": {
+      "empty": 76,
+      "exact": 27
+    }
+  },
+  "history": {
+    "wire": 186765,
+    "cpu_ms": 43.604,
+    "online_ms": 32.434,
+    "setup_ms": 11.17,
+    "actions": {
+      "empty": 76,
+      "p16": 12,
+      "p32": 9,
+      "p24": 6
+    }
+  },
+  "threshold": {
+    "wire": 187141,
+    "cpu_ms": 42.92,
+    "online_ms": 31.815,
+    "setup_ms": 11.151,
+    "actions": {
+      "empty": 76,
+      "p24": 27
+    }
+  },
+  "whole-vault": {
+    "wire": 143029,
+    "cpu_ms": 32.298,
+    "online_ms": 20.883,
+    "setup_ms": 11.253,
+    "actions": {
+      "empty": 76,
+      "whole-vault": 27
+    }
+  }
+}

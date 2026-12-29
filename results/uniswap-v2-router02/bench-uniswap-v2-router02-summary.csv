@@ -1,0 +1,11 @@
+group,arm,queries,request_B,reply_B,bytes,peak_B
+all,compact-deep,9127,195292,1104211,1299503,304403
+first,compact-deep,1,36,575,611,304403
+repeat,compact-deep,208,3952,16136,20088,304403
+switch,compact-deep,8918,191304,1087500,1278804,304403
+other,compact-deep,0,0,0,0,0
+all,compact-leaf,9127,195292,1104211,1299503,304403
+first,compact-leaf,1,36,575,611,304403
+repeat,compact-leaf,208,3952,16136,20088,304403
+switch,compact-leaf,8918,191304,1087500,1278804,304403
+other,compact-leaf,0,0,0,0,0

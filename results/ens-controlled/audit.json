@@ -1,0 +1,102 @@
+{
+  "verified_runs": 375,
+  "total_query_verifications": 192000,
+  "total_writes_replayed": 2189250,
+  "roots_consistent": true,
+  "query_exposure": [
+    {
+      "rate": 0,
+      "mean_distinct_keys": 490.2,
+      "mean_absent_queries": 234.4
+    },
+    {
+      "rate": 25,
+      "mean_distinct_keys": 373.4,
+      "mean_absent_queries": 230.6
+    },
+    {
+      "rate": 50,
+      "mean_distinct_keys": 254.2,
+      "mean_absent_queries": 238.4
+    },
+    {
+      "rate": 75,
+      "mean_distinct_keys": 132.4,
+      "mean_absent_queries": 244.2
+    },
+    {
+      "rate": 100,
+      "mean_distinct_keys": 8,
+      "mean_absent_queries": 240.6
+    }
+  ],
+  "methods": {
+    "proofcache": {
+      "queries_per_25_scenarios": 12800,
+      "queries_served_from_snapshot": 0,
+      "peak_persistent_client_B": 337427
+    },
+    "compact-router": {
+      "queries_per_25_scenarios": 12800,
+      "queries_served_from_snapshot": 0,
+      "peak_persistent_client_B": 337427
+    },
+    "leaf-router": {
+      "queries_per_25_scenarios": 12800,
+      "queries_served_from_snapshot": 0,
+      "peak_persistent_client_B": 337427
+    },
+    "pickle-demand": {
+      "queries_per_25_scenarios": 12800,
+      "queries_served_from_snapshot": 0,
+      "peak_persistent_client_B": 337171
+    },
+    "snapshot": {
+      "queries_per_25_scenarios": 12800,
+      "queries_served_from_snapshot": 12800,
+      "peak_persistent_client_B": 404502
+    }
+  },
+  "paired_wire": [
+    {
+      "rate": 0,
+      "request_extra_B": 512,
+      "reply_extra_B": 13743.600000000035,
+      "request_B": 34767,
+      "reply_B": 290404.4,
+      "vs_snapshot_saved_pct": 91.06112070197815
+    },
+    {
+      "rate": 25,
+      "request_extra_B": 512.0,
+      "reply_extra_B": 13017.199999999983,
+      "request_B": 28622.4,
+      "reply_B": 273583.6,
+      "vs_snapshot_saved_pct": 91.69243372222161
+    },
+    {
+      "rate": 50,
+      "request_extra_B": 512,
+      "reply_extra_B": 12166.0,
+      "request_B": 22468,
+      "reply_B": 256032.4,
+      "vs_snapshot_saved_pct": 92.34409465269454
+    },
+    {
+      "rate": 75,
+      "request_extra_B": 512,
+      "reply_extra_B": 11172.400000000023,
+      "request_B": 16294,
+      "reply_B": 236393.2,
+      "vs_snapshot_saved_pct": 93.05369297252125
+    },
+    {
+      "rate": 100,
+      "request_extra_B": 512,
+      "reply_extra_B": 6244.0,
+      "request_B": 10120,
+      "reply_B": 172581.6,
+      "vs_snapshot_saved_pct": 94.97757936289763
+    }
+  ]
+}

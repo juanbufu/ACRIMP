@@ -1,0 +1,61 @@
+{
+  "archive_bytes": 4293864679,
+  "source_commit": "9c28c5d34dc13942a27a9ab91b649a07cf717e95",
+  "parts": 6,
+  "verified_members": 2938,
+  "member_categories": {
+    "data/events.csv.gz": 1,
+    "data/journal.sqlite": 1,
+    "data/raw/base_logs": 373,
+    "data/raw/blocks": 73,
+    "data/raw/daily_price_logs": 21,
+    "data/raw/daily_prices": 2,
+    "data/raw/logs": 710,
+    "data/raw/oracle": 98,
+    "data/raw/oracle_logs": 95,
+    "data/raw/timestamps": 1211,
+    "data/raw/traces": 353
+  },
+  "data_events": 5320687,
+  "headers": [
+    "date",
+    "timestamp",
+    "block_number",
+    "transaction_hash",
+    "log_index",
+    "controller",
+    "controller_name",
+    "kind",
+    "name",
+    "name_bytes_hex",
+    "labelhash",
+    "expires",
+    "duration_seconds",
+    "base_wei",
+    "premium_wei",
+    "revenue_wei",
+    "reported_cost_wei",
+    "correction_wei",
+    "refund_wei",
+    "call_value_wei",
+    "trace_address",
+    "accounting_method",
+    "oracle_round_id",
+    "eth_usd_answer",
+    "referrer"
+  ],
+  "from_block": 7000000,
+  "to_block": 26280235,
+  "window_event_classes": {
+    "registration": 6787,
+    "renewal": 6917
+  },
+  "window_registration_or_renewal_distinct_namehashes": 13530,
+  "window_namehashes_in_proofcache_directory": 5071,
+  "window_events_matching_directory": {
+    "registration": 4984,
+    "renewal": 107
+  },
+  "unique_transactions_with_both_registration_activity_and_real_writes": 4919,
+  "unique_transactions_with_both_registration_activity_and_real_reads": 0
+}

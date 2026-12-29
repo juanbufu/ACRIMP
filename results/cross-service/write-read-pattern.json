@@ -1,0 +1,12 @@
+{
+  "farcaster": {
+    "read_pairs": 15149,
+    "write_between": 6939,
+    "read_previously_written_key": 17
+  },
+  "ubi-ext": {
+    "read_pairs": 6941,
+    "write_between": 500,
+    "read_previously_written_key": 495
+  }
+}

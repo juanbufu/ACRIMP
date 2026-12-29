@@ -1,0 +1,18 @@
+{
+  "source_url": "https://github.com/hop-protocol/hop-airdrop/blob/9551fceaa2d0460cefe16bf9eedbbd80b2b1845b/src/data/finalDistribution.csv",
+  "sha256": "186189d8ac873eb686b64fc91f630fa453c90341a22c32b45f32da7e30d6d028",
+  "bytes": 13435870,
+  "rows": 145329,
+  "fields": [
+    "address",
+    "lpTokens",
+    "hopUserTokens",
+    "earlyMultiplier",
+    "volumeMultiplier",
+    "totalTokens"
+  ],
+  "unique_addresses": 145329,
+  "amount_unit": "integer base units (1e-18 HOP)",
+  "validated": "unique lowercase addresses and lpTokens + hopUserTokens = totalTokens for every row",
+  "license_note": "Local research copy only; no dataset redistribution or remote publishing performed."
+}

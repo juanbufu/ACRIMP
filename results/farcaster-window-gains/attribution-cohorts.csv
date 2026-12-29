@@ -1,0 +1,7 @@
+status,direct,sends,nodes,used_nodes,never_direct,never_same_epoch_at_end,upfront_leaf_minus_deep_B
+extra,False,169,217,0,217,0,-1002
+extra,True,62,86,66,20,0,-342
+tie,False,4120,4125,0,4125,19,0
+tie,True,1198,1203,1198,5,0,0
+saving,False,54,62,0,62,2,2698
+saving,True,33,41,37,4,0,2088

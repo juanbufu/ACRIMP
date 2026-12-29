@@ -1,0 +1,5 @@
+stage,events,operation_count
+index_build,1,851532
+index_writes,14246,48654442
+publisher_HMAC_per_arm,60634,60634
+client_HMAC_per_arm,60634,60634

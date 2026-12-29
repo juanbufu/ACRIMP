@@ -1,0 +1,17 @@
+{
+  "blocks": [
+    23479244,
+    24136052
+  ],
+  "queries": 20354,
+  "payment_txs": 552,
+  "direct_callers": 1,
+  "payers": 137,
+  "repeated_recipient_legs_within_payment": 347,
+  "positive_reads": 2,
+  "admin_events": 126,
+  "changed_events": 88,
+  "initial": 250,
+  "final": 330,
+  "failed_payment_txs": 3
+}

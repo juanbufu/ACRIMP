@@ -1,0 +1,29 @@
+{
+  "frame_counts": {
+    "idOf": 1937,
+    "verifyFidSignature": 974,
+    "register": 969,
+    "custodyOf": 5,
+    "changeRecoveryAddressFor": 2,
+    "transferFor": 2,
+    "changeRecoveryAddress": 2,
+    "transfer": 2,
+    "TRANSFER_TYPEHASH": 11,
+    "nonces": 11,
+    "hashTypedDataV4": 11
+  },
+  "reverts": {},
+  "direct_getter_output_checks": 1937,
+  "positive_signature_checks": 974,
+  "day": 53,
+  "query_count": 3888,
+  "key_reads": 3892,
+  "counts_by_size": {
+    "1": 3884,
+    "2": 4
+  },
+  "writes": 973,
+  "frames": 3926,
+  "txs": 1032,
+  "end_keys": 214634
+}

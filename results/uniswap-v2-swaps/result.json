@@ -1,0 +1,177 @@
+{
+  "workload": {
+    "source_url": "https://aws-public-blockchain.s3.us-east-2.amazonaws.com/v1.0/eth/logs/date=2025-06-01/part-00000-b650fcbd-aaea-4b65-bc44-bcf4e43cd597-c000.snappy.parquet",
+    "source_sha256": "e15e2a38c290ae65629753ed3621444b0f2975cc5d9bc7a08c4b94db27e29877",
+    "factory": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
+    "creation_ordinals": [
+      427413,
+      427738
+    ],
+    "pools": 326,
+    "pools_with_sync": 321,
+    "syncs": 45274,
+    "all_map_updates": 45600,
+    "multipool_transactions_with_swaps": 140
+  },
+  "method": "Local proofs, snapshot disabled, 1 MiB per direct swap caller; one UTC day, cold start.",
+  "definition": "A query is the two old uint112 pool reserves read inside a successful swap and inferred from contract code/events. The day-born pool cohort and verifier sessions are experimental.",
+  "pair_source": "https://github.com/Uniswap/v2-core/blob/master/contracts/UniswapV2Pair.sol",
+  "strict_excluded_queries": 288,
+  "strict": {
+    "input_sha256": "3cdd684e2aafc1b081c7014272f611fc4e67ed1b1be3f10dbe42581b54a156b3",
+    "queries": 44065,
+    "clients": 129,
+    "answer_sha256": "6aafb83a0d7276faa4cacc29bbd5c54d19f3a5f1e1e6040349c5e95d5c077ebb",
+    "position_roots_sha256": "3fe2e97ac9242bd012d76981abeeb9a1d7fb401bdc1a55f17e6efd3f1fff3e6f",
+    "peak_verifier_cache_B": [
+      313619,
+      313619
+    ],
+    "groups": {
+      "all": {
+        "queries": 44065,
+        "acrimp_B": 11721665,
+        "strong_leaf_B": 11738775,
+        "saved_B": 17110,
+        "cached_compact_B": 10689708,
+        "acrimp_extra_vs_compact_B": 1031957,
+        "acrimp_extra_vs_compact_pct": 9.6537
+      },
+      "switch": {
+        "queries": 23295,
+        "acrimp_B": 7089655,
+        "strong_leaf_B": 7111850,
+        "saved_B": 22195,
+        "cached_compact_B": 6607110,
+        "acrimp_extra_vs_compact_B": 482545,
+        "acrimp_extra_vs_compact_pct": 7.3034
+      },
+      "repeat": {
+        "queries": 20641,
+        "acrimp_B": 4556691,
+        "strong_leaf_B": 4551606,
+        "saved_B": -5085,
+        "cached_compact_B": 4010762,
+        "acrimp_extra_vs_compact_B": 545929,
+        "acrimp_extra_vs_compact_pct": 13.6116
+      },
+      "first": {
+        "queries": 129,
+        "acrimp_B": 75319,
+        "strong_leaf_B": 75319,
+        "saved_B": 0,
+        "cached_compact_B": 71836,
+        "acrimp_extra_vs_compact_B": 3483,
+        "acrimp_extra_vs_compact_pct": 4.8485
+      }
+    },
+    "cached_compact_configuration": {
+      "implementation": "screening/binding_workloads/compact_audit.py, setup/exchange with arm=batch-cache",
+      "scope": "Local cached compact multiproof, same ordered pages, caller-isolated 1 MiB cache, cold start, snapshot disabled for all arms. Traffic includes requests and replies.",
+      "request_B": 824212,
+      "reply_B": 9865496,
+      "peak_verifier_cache_B": 313619,
+      "wire_sizes_sha256": "910577d2f411e2278e00bc300d92676f916dac8ad41f3be9440611d1e5bbc393"
+    },
+    "mechanism_accounting": {
+      "groups": {
+        "all": {
+          "queries": 44065,
+          "acrimp_B": 11721665,
+          "strong_leaf_B": 11738775,
+          "payload_saved_B": 32288,
+          "metadata_saved_B": -15178,
+          "transmitted_digest_difference": 1009,
+          "gross_saved_B": 34672,
+          "gross_extra_B": 17562,
+          "cheaper": 1081,
+          "dearer": 3412,
+          "equal": 39572
+        },
+        "first": {
+          "queries": 129,
+          "acrimp_B": 75319,
+          "strong_leaf_B": 75319,
+          "payload_saved_B": 0,
+          "metadata_saved_B": 0,
+          "transmitted_digest_difference": 0,
+          "gross_saved_B": 0,
+          "gross_extra_B": 0,
+          "cheaper": 0,
+          "dearer": 0,
+          "equal": 129
+        },
+        "repeat": {
+          "queries": 20641,
+          "acrimp_B": 4556691,
+          "strong_leaf_B": 4551606,
+          "payload_saved_B": 0,
+          "metadata_saved_B": -5085,
+          "transmitted_digest_difference": 0,
+          "gross_saved_B": 47,
+          "gross_extra_B": 5132,
+          "cheaper": 33,
+          "dearer": 1203,
+          "equal": 19405
+        },
+        "switch": {
+          "queries": 23295,
+          "acrimp_B": 7089655,
+          "strong_leaf_B": 7111850,
+          "payload_saved_B": 32288,
+          "metadata_saved_B": -10093,
+          "transmitted_digest_difference": 1009,
+          "gross_saved_B": 34625,
+          "gross_extra_B": 12430,
+          "cheaper": 1048,
+          "dearer": 2209,
+          "equal": 20038
+        }
+      },
+      "selected_internal_descendants": 12413,
+      "first_direct_reuses": 474,
+      "queries_with_first_direct_reuse": 466,
+      "selections_without_direct_reuse": 11939,
+      "first_reuses_on_switch": 474,
+      "first_reuses_on_different_pool": 474,
+      "leaf_already_had_at_first_direct": 0
+    }
+  },
+  "event_order_sensitivity": {
+    "input_sha256": "a47ec21d1b65abd2af20c95bfdd92589b59bde2e744d12b7d732c7c68d3bb5d8",
+    "queries": 44353,
+    "clients": 129,
+    "answer_sha256": "aee6cbdffd44b997955eb4dea119bffd2647ff2663fb39cee697b6e3102b07ea",
+    "position_roots_sha256": "b06150781f146b719cf5e1574e7225159b28d1774c9e236cd7a69603a7b47a3e",
+    "peak_verifier_cache_B": [
+      313619,
+      313619
+    ],
+    "groups": {
+      "all": {
+        "queries": 44353,
+        "acrimp_B": 11805561,
+        "strong_leaf_B": 11822417,
+        "saved_B": 16856
+      },
+      "switch": {
+        "queries": 23562,
+        "acrimp_B": 7167326,
+        "strong_leaf_B": 7189291,
+        "saved_B": 21965
+      },
+      "repeat": {
+        "queries": 20662,
+        "acrimp_B": 4562916,
+        "strong_leaf_B": 4557807,
+        "saved_B": -5109
+      },
+      "first": {
+        "queries": 129,
+        "acrimp_B": 75319,
+        "strong_leaf_B": 75319,
+        "saved_B": 0
+      }
+    }
+  }
+}

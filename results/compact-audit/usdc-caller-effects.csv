@@ -1,0 +1,5 @@
+workload,effect,baseline,method,baseline_B,method_B,net_saved_B,saved_pct,request_saved_B,reply_saved_B,wins,losses,ties,paired_extra_cpu_s
+usdc-caller,batch sharing,paths,batch,10294688,10294688,0,0.0,0,0,0,0,20354,-0.022948
+usdc-caller,cold cache protocol,batch,batch-cache-cold,10294688,10355750,-61062,-0.593141,0,-61062,0,20354,0,
+usdc-caller,cross-query history,batch-cache-cold,batch-cache,10355750,3037904,7317846,70.664568,29087,7288759,20353,0,1,
+usdc-caller,frozen local algorithm,batch-cache,compact-deep,3037904,3504649,-466745,-15.364047,-20354,-446391,106,20248,0,0.047533

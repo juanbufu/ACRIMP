@@ -1,0 +1,21 @@
+{
+  "chain": 10,
+  "registry": "0x00000000fc6c5f01fc30151999387bb99a9f489b",
+  "rpc": "https://mainnet.optimism.io",
+  "ranges": 432,
+  "bounds": [
+    {
+      "number": "0x6ad835a",
+      "timestamp": "0x654ee06d",
+      "hash": "0x0cae0185c22857f62e0955d89b43fd08976828ee35dffc1aba8bbe47ec72d1a2",
+      "stateRoot": "0x68171de3dbbdf8f4b58747ef29973ddbde52538b6d0d4332a3e6274679c7a651"
+    },
+    {
+      "number": "0x6e8d6d9",
+      "timestamp": "0x65c5876b",
+      "hash": "0x8c256b387a59ff94bae2dfc1030ebd17797cd1c1db8f6bca2f4073f4d5b35bd9",
+      "stateRoot": "0x094fae77c5becb7b010c4d0d89653cc6e2ba6965f633052c48c44b81b07d74f7"
+    }
+  ],
+  "query": "eth_getLogs with single address and no topic filters; disjoint inclusive ranges; split on limit or 10000 logs"
+}

@@ -1,0 +1,25 @@
+{
+  "frame_counts": {
+    "register": 3695,
+    "idOf": 7564,
+    "verifyFidSignature": 3784,
+    "changeRecoveryAddressFor": 7,
+    "TRANSFER_TYPEHASH": 6,
+    "nonces": 6,
+    "hashTypedDataV4": 6,
+    "custodyOf": 6
+  },
+  "reverts": {},
+  "direct_getter_output_checks": 7564,
+  "positive_signature_checks": 3784,
+  "day": 27,
+  "query_count": 15050,
+  "key_reads": 15050,
+  "counts_by_size": {
+    "1": 15050
+  },
+  "writes": 3695,
+  "frames": 15074,
+  "txs": 3801,
+  "end_keys": 201990
+}

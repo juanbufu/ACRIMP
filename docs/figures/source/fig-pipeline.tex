@@ -1,0 +1,227 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+
+% Strictly unified 3-color academic palette matching Figures 1 and 2
+% (Blue = Sent/Computed/Reconstructed, Green = Valid Cache, Slate = Stale/Structure)
+\definecolor{pubBlue}{RGB}{29,78,216}
+\definecolor{pubFill}{RGB}{239,246,255}
+\definecolor{validGreen}{RGB}{21,128,61}
+\definecolor{validFill}{RGB}{236,253,245}
+\definecolor{staleGray}{RGB}{100,116,139}
+\definecolor{staleFill}{RGB}{241,245,249}
+\definecolor{inkDark}{RGB}{15,23,42}
+\definecolor{borderSlate}{RGB}{203,213,225}
+
+\begin{document}
+\begin{tikzpicture}[
+  font=\footnotesize\sffamily,
+  >=Stealth,
+  tnode/.style={
+    circle,
+    minimum size=0.76cm,
+    inner sep=0pt,
+    font=\scriptsize\bfseries\sffamily,
+    line width=0.95pt
+  },
+  valid/.style={tnode, draw=validGreen, fill=validFill, text=validGreen},
+  stale/.style={tnode, draw=staleGray, fill=staleFill, dashed, text=staleGray},
+  sent/.style={tnode, draw=pubBlue, fill=pubBlue, text=white, line width=1.05pt},
+  reconst/.style={tnode, draw=pubBlue, fill=pubFill, text=pubBlue, line width=1.0pt},
+  tedge/.style={line width=0.85pt, draw=staleGray!75},
+  foldedge/.style={->, dashed, line width=0.95pt, draw=pubBlue},
+  descendedge/.style={->, line width=1.15pt, draw=pubBlue},
+  panelbox/.style={
+    draw=borderSlate,
+    fill=white,
+    rounded corners=4pt,
+    line width=0.9pt
+  },
+  subbox/.style={
+    draw=borderSlate,
+    fill=staleFill!35,
+    rounded corners=3pt,
+    line width=0.75pt
+  },
+  pill/.style={
+    font=\scriptsize\sffamily,
+    rounded corners=2.5pt,
+    inner xsep=4pt,
+    inner ysep=2.4pt,
+    align=center
+  }
+]
+
+% =========================================================================
+% TOP LEGEND STRIP (width = 18.90 cm)
+% =========================================================================
+\draw[draw=borderSlate, fill=staleFill!45, rounded corners=3pt, line width=0.8pt]
+  (0, 7.16) rectangle (18.90, 7.78);
+
+\node[valid, minimum size=0.36cm, label={[right=3pt, text=inkDark, font=\scriptsize\sffamily]east:Cached (valid $C_i$)}]
+  at (0.75, 7.47) {};
+\node[stale, minimum size=0.36cm, label={[right=3pt, text=inkDark, font=\scriptsize\sffamily]east:Cached (stale $\hat{C}_i \neq D_v$)}]
+  at (4.05, 7.47) {};
+\node[sent, minimum size=0.36cm, label={[right=3pt, text=inkDark, font=\scriptsize\sffamily]east:Sent digest (32 B)}]
+  at (8.10, 7.47) {};
+\node[reconst, minimum size=0.36cm, label={[right=3pt, text=inkDark, font=\scriptsize\sffamily]east:Reconstructed locally}]
+  at (11.55, 7.47) {};
+\draw[foldedge] (15.40, 7.47) -- (16.05, 7.47);
+\node[anchor=west, text=inkDark, font=\scriptsize\sffamily] at (16.12, 7.47) {Local hash fold};
+
+% =========================================================================
+% LEFT PANEL (a): Server-Side Descent & Stopping Rules (Sec. 4.2)
+% =========================================================================
+\draw[panelbox] (0, 0) rectangle (9.95, 6.90);
+\node[font=\small\bfseries\sffamily, text=inkDark] at (4.975, 6.58)
+  {(a) Server-Side Descent \& Stopping Rules};
+
+% Three decision sub-boxes side by side:
+% Box 1: [0.22, 3.19] center 1.705
+% Box 2: [3.49, 6.46] center 4.975
+% Box 3: [6.76, 9.73] center 8.245
+\draw[subbox] (0.22, 2.95) rectangle (3.19, 6.24);
+\draw[subbox] (3.49, 2.95) rectangle (6.46, 6.24);
+\draw[subbox] (6.76, 2.95) rectangle (9.73, 6.24);
+
+% --- Case 1 ---
+\node[font=\scriptsize\bfseries\sffamily, text=inkDark] at (1.705, 5.98)
+  {Case 1: $\ell = 1,\, r = 0$};
+\node[font=\scriptsize\sffamily, text=staleGray] at (1.705, 5.70)
+  {Left valid, right stale};
+
+\node[stale] (c1p) at (1.705, 5.05) {$x$};
+\node[valid] (c1l) at (0.965, 4.00) {$2x$};
+\node[stale] (c1r) at (2.445, 4.00) {$2x\!+\!1$};
+\draw[tedge] (c1p) -- (c1l);
+\draw[descendedge] (c1p) -- (c1r);
+
+\node[pill, fill=pubFill, draw=pubBlue!70, text=pubBlue, minimum width=2.55cm]
+  at (1.705, 3.26) {Descend right:\; $x \leftarrow 2x\!+\!1$};
+
+% --- Case 2 ---
+\node[font=\scriptsize\bfseries\sffamily, text=inkDark] at (4.975, 5.98)
+  {Case 2: $\ell = 0,\, r = 1$};
+\node[font=\scriptsize\sffamily, text=staleGray] at (4.975, 5.70)
+  {Left stale, right valid};
+
+\node[stale] (c2p) at (4.975, 5.05) {$x$};
+\node[stale] (c2l) at (4.235, 4.00) {$2x$};
+\node[valid] (c2r) at (5.715, 4.00) {$2x\!+\!1$};
+\draw[descendedge] (c2p) -- (c2l);
+\draw[tedge] (c2p) -- (c2r);
+
+\node[pill, fill=pubFill, draw=pubBlue!70, text=pubBlue, minimum width=2.55cm]
+  at (4.975, 3.26) {Descend left:\; $x \leftarrow 2x$};
+
+% --- Case 3 ---
+\node[font=\scriptsize\bfseries\sffamily, text=inkDark] at (8.245, 5.98)
+  {Case 3: $\ell = r$ or leaf};
+\node[font=\fontsize{6.1}{7.4}\selectfont\sffamily, text=staleGray] at (8.245, 5.70)
+  {Both valid, both stale, or leaf};
+
+\node[sent] (c3p) at (8.245, 5.05) {$x$};
+\node[stale] (c3l) at (7.505, 4.00) {$2x$};
+\node[stale] (c3r) at (8.985, 4.00) {$2x\!+\!1$};
+\draw[tedge] (c3p) -- (c3l);
+\draw[tedge] (c3p) -- (c3r);
+% Clean stop bar across parent->child gap
+\draw[draw=pubBlue, line width=1.15pt] (7.68, 4.52) -- (8.81, 4.52);
+
+\node[pill, fill=pubBlue, text=white, font=\scriptsize\bfseries\sffamily, minimum width=2.55cm]
+  (stopPill) at (8.245, 3.26) {Stop \& emit $(x, D_v[x])$};
+
+% --- Straight routing to Wire Serialization (vertical connectors >= 0.45 cm) ---
+\draw[->, draw=pubBlue, line width=0.95pt] (8.245, 2.95) -- (8.245, 2.50);
+
+\draw[draw=borderSlate, fill=pubFill!60, rounded corners=2.5pt, line width=0.75pt]
+  (0.22, 2.08) rectangle (9.73, 2.50);
+\node[font=\scriptsize\bfseries\sffamily, text=inkDark] at (4.975, 2.29)
+  {Cost-Minimizing Wire Serializer (for emitted branches $u \in \mathcal{F}_i$)};
+
+\draw[->, draw=pubBlue, line width=0.95pt] (2.52, 2.08) -- (2.52, 1.62);
+\draw[->, draw=pubBlue, line width=0.95pt] (7.43, 2.08) -- (7.43, 1.62);
+
+% Left encoding card: Frontier Bitmap
+\draw[draw=pubBlue!55, fill=pubFill!40, rounded corners=3pt, line width=0.8pt]
+  (0.22, 0.22) rectangle (4.82, 1.62);
+\node[font=\scriptsize\bfseries\sffamily, text=pubBlue] at (2.52, 1.35)
+  {Frontier Bitmap \;($\text{all } x = u\text{ \& shorter}$)};
+\node[font=\scriptsize\sffamily, text=inkDark, align=center] at (2.52, 0.74)
+  {All stops on $u$ and bitmap wins\\1-B tag + bitmap + 32-B digests};
+
+% Right encoding card: Explicit Positions
+\draw[draw=pubBlue!55, fill=pubFill!40, rounded corners=3pt, line width=0.8pt]
+  (5.13, 0.22) rectangle (9.73, 1.62);
+\node[font=\scriptsize\bfseries\sffamily, text=pubBlue] at (7.43, 1.35)
+  {Explicit Positions \;($\text{descended or shorter}$)};
+\node[font=\scriptsize\sffamily, text=inkDark, align=center] at (7.43, 0.74)
+  {2-B node IDs (or 1-B leaf index)\\1-B tag + IDs + 32-B digests};
+
+% =========================================================================
+% RIGHT PANEL (b): Verifier-Side Ordered Reconstruction
+% =========================================================================
+\draw[panelbox] (10.25, 0) rectangle (18.90, 6.90);
+\node[font=\small\bfseries\sffamily, text=inkDark] at (14.575, 6.58)
+  {(b) Verifier-Side Ordered Reconstruction};
+
+% Top Verified Admission Box
+\draw[draw=validGreen!70, fill=validFill!65, rounded corners=3pt, line width=0.85pt]
+  (10.50, 5.44) rectangle (18.65, 6.24);
+\node[font=\scriptsize\bfseries\sffamily, text=validGreen] at (14.575, 5.98)
+  {Root Check \& Verified Cache Admission};
+\node[font=\scriptsize\sffamily, text=inkDark] at (14.575, 5.66)
+  {Verify checkpoint $(d, v, r_v)$; admit verified $z_0 = D_v[u]$ into $C_{i+1}$};
+
+% Reconstruction Tree Coordinates (well clear of all borders and labels)
+\node[reconst] (x0) at (14.10, 4.40) {$x_0$};
+\node[anchor=east, font=\scriptsize\sffamily, text=pubBlue] at (13.62, 4.40) {$u = x_0$};
+
+\node[valid]   (s0) at (12.25, 2.98) {$s_0$};
+\node[anchor=north, font=\scriptsize\sffamily, text=validGreen] at (12.25, 2.58) {cached $C_i[s_0]$};
+
+\node[reconst] (x1) at (15.95, 2.98) {$x_1$};
+
+\node[sent]    (x2) at (14.45, 1.56) {$x_2$};
+\node[anchor=north, font=\scriptsize\sffamily, text=pubBlue] at (14.45, 1.15) {sent $(x_2, z_2)$};
+
+\node[valid]   (s1) at (17.45, 1.56) {$s_1$};
+\node[anchor=north, font=\scriptsize\sffamily, text=validGreen] at (17.45, 1.15) {cached $C_i[s_1]$};
+
+% Structural tree edges
+\draw[tedge] (x0) -- (s0);
+\draw[tedge] (x0) -- (x1);
+\draw[tedge] (x1) -- (x2);
+\draw[tedge] (x1) -- (s1);
+
+% Symmetric upward dashed blue Local hash fold arcs (drawn over structure)
+\draw[foldedge] (x2) to[bend left=20] (x1);
+\draw[foldedge] (s1) to[bend right=20] (x1);
+\draw[foldedge] (s0) to[bend left=20] (x0);
+\draw[foldedge] (x1) to[bend right=20] (x0);
+
+% Straight arrow from x0 up into Verified Cache Admission box (~0.69 cm long)
+\draw[->, draw=validGreen, line width=1.05pt] (x0.north) -- (14.10, 5.44);
+\node[anchor=west, font=\scriptsize\sffamily, text=validGreen] at (14.19, 5.10)
+  {valid $z_0 = D_v[u]$};
+
+% Ordered-Hash Formula Pills (explicitly aligned inside panel margins, clear of fold arcs)
+\node[pill, fill=pubFill, draw=pubBlue!65, text=inkDark, anchor=west]
+  at (10.48, 1.56)
+  {\textbf{Step 1} ($x_2 = 2x_1$, left):\\
+   $z_1 = H(\,z_2,\; C_i[s_1]\,)$};
+
+\node[pill, fill=pubFill, draw=pubBlue!65, text=inkDark, anchor=east]
+  at (18.65, 4.40)
+  {\textbf{Step 2} ($x_1 = 2x_0\!+\!1$, right):\\
+   $z_0 = H(\,C_i[s_0],\; z_1\,)$};
+
+% Bottom Order-Sensitivity Rule Bar
+\draw[draw=borderSlate, fill=staleFill!45, rounded corners=2.5pt, line width=0.75pt]
+  (10.50, 0.22) rectangle (18.65, 0.66);
+\node[font=\scriptsize\sffamily, text=inkDark] at (14.575, 0.44)
+  {Order invariant: $H(\text{left}, \text{right}) \neq H(\text{right}, \text{left})$; uses only local $C_i$ siblings.};
+
+\end{tikzpicture}
+\end{document}

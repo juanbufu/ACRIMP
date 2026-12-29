@@ -1,0 +1,13 @@
+{
+  "parse_s": 0.20195845910347998,
+  "initial_records": 340994,
+  "full_job_wall_s": 67.84099304210395,
+  "cpu_medians_s": {
+    "paths": 3.177214,
+    "batch": 3.094733,
+    "batch-cache": 3.388578,
+    "compact-frontier": 3.527556,
+    "compact-deep": 3.527983,
+    "batch-cache-cold": 4.714283
+  }
+}

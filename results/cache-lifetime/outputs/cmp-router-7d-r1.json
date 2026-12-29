@@ -1,0 +1,855 @@
+{
+ "arm": "cmp-router",
+ "ttl": 7,
+ "rep": 1,
+ "build_ns": 219809000,
+ "setup_ns": 51000,
+ "reset_ns": 517000,
+ "update_ns": 916317000,
+ "total_ns": 5645510000,
+ "purges": 4,
+ "closed_sessions": 28,
+ "peak_B": 316947,
+ "full": 0,
+ "writes": 15290,
+ "root": "1e4caeab6bbe453fc8a06d9a47279aec6ecc4f2c41a0a93ab419ebcaa76eb0e7",
+ "roots_answers_sha256": "5907447fd2adc414c25332cecae9233fc58e3a7641a1b25984b6a7048fafe5dc",
+ "wire_sha256": "9d29132ced5be33be5420ff788a5ed01845ab8efb9c41e348d19dfbd76f03ae4",
+ "publisher_patch_B": 0,
+ "publisher_issued_B": 0,
+ "stats": {
+  "all": {
+   "queries": 66513,
+   "cold": 35,
+   "request_B": 1746874,
+   "reply_B": 19175939,
+   "query_ns": 4508816000
+  },
+  "first": {
+   "queries": 11,
+   "cold": 11,
+   "request_B": 505,
+   "reply_B": 10740,
+   "query_ns": 2036000
+  },
+  "day00": {
+   "queries": 1808,
+   "cold": 5,
+   "request_B": 44614,
+   "reply_B": 460281,
+   "query_ns": 102211000
+  },
+  "day00-first": {
+   "queries": 5,
+   "cold": 5,
+   "request_B": 175,
+   "reply_B": 3335,
+   "query_ns": 644000
+  },
+  "switch": {
+   "queries": 35654,
+   "cold": 17,
+   "request_B": 1183613,
+   "reply_B": 16097806,
+   "query_ns": 3517989000
+  },
+  "day00-switch": {
+   "queries": 1170,
+   "cold": 0,
+   "request_B": 33045,
+   "reply_B": 405984,
+   "query_ns": 90111000
+  },
+  "repeat": {
+   "queries": 30609,
+   "cold": 3,
+   "request_B": 551013,
+   "reply_B": 2832515,
+   "query_ns": 952060000
+  },
+  "day00-repeat": {
+   "queries": 633,
+   "cold": 0,
+   "request_B": 11394,
+   "reply_B": 50962,
+   "query_ns": 11456000
+  },
+  "day01": {
+   "queries": 472,
+   "cold": 1,
+   "request_B": 12969,
+   "reply_B": 157228,
+   "query_ns": 30894000
+  },
+  "day01-switch": {
+   "queries": 264,
+   "cold": 0,
+   "request_B": 8033,
+   "reply_B": 106172,
+   "query_ns": 21912000
+  },
+  "day01-repeat": {
+   "queries": 170,
+   "cold": 0,
+   "request_B": 3060,
+   "reply_B": 14608,
+   "query_ns": 3689000
+  },
+  "multi": {
+   "queries": 239,
+   "cold": 4,
+   "request_B": 11743,
+   "reply_B": 234878,
+   "query_ns": 36731000
+  },
+  "day01-multi": {
+   "queries": 37,
+   "cold": 0,
+   "request_B": 1821,
+   "reply_B": 35306,
+   "query_ns": 5110000
+  },
+  "day01-first": {
+   "queries": 1,
+   "cold": 1,
+   "request_B": 55,
+   "reply_B": 1142,
+   "query_ns": 183000
+  },
+  "day02": {
+   "queries": 530,
+   "cold": 0,
+   "request_B": 13366,
+   "reply_B": 141793,
+   "query_ns": 31120000
+  },
+  "day02-switch": {
+   "queries": 326,
+   "cold": 0,
+   "request_B": 9472,
+   "reply_B": 117846,
+   "query_ns": 25931000
+  },
+  "day02-repeat": {
+   "queries": 198,
+   "cold": 0,
+   "request_B": 3564,
+   "reply_B": 16668,
+   "query_ns": 4075000
+  },
+  "day02-multi": {
+   "queries": 6,
+   "cold": 0,
+   "request_B": 330,
+   "reply_B": 7279,
+   "query_ns": 1114000
+  },
+  "day03": {
+   "queries": 769,
+   "cold": 0,
+   "request_B": 20841,
+   "reply_B": 261716,
+   "query_ns": 50966000
+  },
+  "day03-multi": {
+   "queries": 22,
+   "cold": 0,
+   "request_B": 850,
+   "reply_B": 16282,
+   "query_ns": 2737000
+  },
+  "day03-switch": {
+   "queries": 513,
+   "cold": 0,
+   "request_B": 15779,
+   "reply_B": 225180,
+   "query_ns": 43339000
+  },
+  "day03-repeat": {
+   "queries": 234,
+   "cold": 0,
+   "request_B": 4212,
+   "reply_B": 20254,
+   "query_ns": 4890000
+  },
+  "day04": {
+   "queries": 1007,
+   "cold": 1,
+   "request_B": 29247,
+   "reply_B": 403847,
+   "query_ns": 86099000
+  },
+  "day04-switch": {
+   "queries": 752,
+   "cold": 0,
+   "request_B": 24620,
+   "reply_B": 380235,
+   "query_ns": 78344000
+  },
+  "day04-repeat": {
+   "queries": 254,
+   "cold": 0,
+   "request_B": 4572,
+   "reply_B": 22372,
+   "query_ns": 7375000
+  },
+  "day04-first": {
+   "queries": 1,
+   "cold": 1,
+   "request_B": 55,
+   "reply_B": 1240,
+   "query_ns": 380000
+  },
+  "day05": {
+   "queries": 2035,
+   "cold": 0,
+   "request_B": 52544,
+   "reply_B": 572616,
+   "query_ns": 137099000
+  },
+  "day05-switch": {
+   "queries": 1128,
+   "cold": 0,
+   "request_B": 35196,
+   "reply_B": 462720,
+   "query_ns": 107570000
+  },
+  "day05-repeat": {
+   "queries": 878,
+   "cold": 0,
+   "request_B": 15804,
+   "reply_B": 78068,
+   "query_ns": 25164000
+  },
+  "day05-multi": {
+   "queries": 29,
+   "cold": 0,
+   "request_B": 1544,
+   "reply_B": 31828,
+   "query_ns": 4365000
+  },
+  "day06": {
+   "queries": 594,
+   "cold": 0,
+   "request_B": 14954,
+   "reply_B": 157884,
+   "query_ns": 37128000
+  },
+  "day06-switch": {
+   "queries": 358,
+   "cold": 0,
+   "request_B": 10575,
+   "reply_B": 134141,
+   "query_ns": 31638000
+  },
+  "day06-repeat": {
+   "queries": 232,
+   "cold": 0,
+   "request_B": 4176,
+   "reply_B": 19376,
+   "query_ns": 4842000
+  },
+  "day06-multi": {
+   "queries": 4,
+   "cold": 0,
+   "request_B": 203,
+   "reply_B": 4367,
+   "query_ns": 648000
+  },
+  "day07": {
+   "queries": 432,
+   "cold": 5,
+   "request_B": 11080,
+   "reply_B": 129595,
+   "query_ns": 26440000
+  },
+  "day07-switch": {
+   "queries": 266,
+   "cold": 5,
+   "request_B": 8035,
+   "reply_B": 113840,
+   "query_ns": 22395000
+  },
+  "day07-repeat": {
+   "queries": 162,
+   "cold": 0,
+   "request_B": 2916,
+   "reply_B": 13550,
+   "query_ns": 3582000
+  },
+  "day07-multi": {
+   "queries": 4,
+   "cold": 0,
+   "request_B": 129,
+   "reply_B": 2205,
+   "query_ns": 463000
+  },
+  "day08": {
+   "queries": 355,
+   "cold": 0,
+   "request_B": 9042,
+   "reply_B": 99301,
+   "query_ns": 22653000
+  },
+  "day08-switch": {
+   "queries": 224,
+   "cold": 0,
+   "request_B": 6684,
+   "reply_B": 88505,
+   "query_ns": 19774000
+  },
+  "day08-repeat": {
+   "queries": 131,
+   "cold": 0,
+   "request_B": 2358,
+   "reply_B": 10796,
+   "query_ns": 2879000
+  },
+  "day09": {
+   "queries": 327,
+   "cold": 1,
+   "request_B": 8358,
+   "reply_B": 92854,
+   "query_ns": 23709000
+  },
+  "day09-switch": {
+   "queries": 188,
+   "cold": 0,
+   "request_B": 5594,
+   "reply_B": 73094,
+   "query_ns": 18381000
+  },
+  "day09-repeat": {
+   "queries": 127,
+   "cold": 0,
+   "request_B": 2286,
+   "reply_B": 10648,
+   "query_ns": 3085000
+  },
+  "day09-multi": {
+   "queries": 12,
+   "cold": 1,
+   "request_B": 478,
+   "reply_B": 9112,
+   "query_ns": 2243000
+  },
+  "day10": {
+   "queries": 552,
+   "cold": 0,
+   "request_B": 14007,
+   "reply_B": 151993,
+   "query_ns": 34521000
+  },
+  "day10-switch": {
+   "queries": 317,
+   "cold": 0,
+   "request_B": 9259,
+   "reply_B": 117588,
+   "query_ns": 27335000
+  },
+  "day10-repeat": {
+   "queries": 221,
+   "cold": 0,
+   "request_B": 3978,
+   "reply_B": 18554,
+   "query_ns": 4883000
+  },
+  "day10-multi": {
+   "queries": 14,
+   "cold": 0,
+   "request_B": 770,
+   "reply_B": 15851,
+   "query_ns": 2303000
+  },
+  "day11": {
+   "queries": 549,
+   "cold": 3,
+   "request_B": 13705,
+   "reply_B": 144297,
+   "query_ns": 37845000
+  },
+  "day11-switch": {
+   "queries": 330,
+   "cold": 0,
+   "request_B": 9595,
+   "reply_B": 120366,
+   "query_ns": 31096000
+  },
+  "day11-repeat": {
+   "queries": 212,
+   "cold": 0,
+   "request_B": 3816,
+   "reply_B": 17824,
+   "query_ns": 5205000
+  },
+  "day11-multi": {
+   "queries": 4,
+   "cold": 0,
+   "request_B": 129,
+   "reply_B": 2291,
+   "query_ns": 943000
+  },
+  "day11-first": {
+   "queries": 3,
+   "cold": 3,
+   "request_B": 165,
+   "reply_B": 3816,
+   "query_ns": 601000
+  },
+  "day12": {
+   "queries": 381,
+   "cold": 0,
+   "request_B": 9668,
+   "reply_B": 106601,
+   "query_ns": 25818000
+  },
+  "day12-repeat": {
+   "queries": 129,
+   "cold": 0,
+   "request_B": 2322,
+   "reply_B": 10870,
+   "query_ns": 2937000
+  },
+  "day12-switch": {
+   "queries": 249,
+   "cold": 0,
+   "request_B": 7270,
+   "reply_B": 94550,
+   "query_ns": 22567000
+  },
+  "day12-multi": {
+   "queries": 3,
+   "cold": 0,
+   "request_B": 76,
+   "reply_B": 1181,
+   "query_ns": 314000
+  },
+  "day13": {
+   "queries": 365,
+   "cold": 0,
+   "request_B": 9035,
+   "reply_B": 89775,
+   "query_ns": 23761000
+  },
+  "day13-multi": {
+   "queries": 1,
+   "cold": 0,
+   "request_B": 35,
+   "reply_B": 662,
+   "query_ns": 97000
+  },
+  "day13-repeat": {
+   "queries": 136,
+   "cold": 0,
+   "request_B": 2448,
+   "reply_B": 11186,
+   "query_ns": 3022000
+  },
+  "day13-switch": {
+   "queries": 228,
+   "cold": 0,
+   "request_B": 6552,
+   "reply_B": 77927,
+   "query_ns": 20642000
+  },
+  "day14": {
+   "queries": 428,
+   "cold": 5,
+   "request_B": 11138,
+   "reply_B": 135866,
+   "query_ns": 25449000
+  },
+  "day14-switch": {
+   "queries": 271,
+   "cold": 4,
+   "request_B": 8295,
+   "reply_B": 122397,
+   "query_ns": 22422000
+  },
+  "day14-repeat": {
+   "queries": 157,
+   "cold": 1,
+   "request_B": 2843,
+   "reply_B": 13469,
+   "query_ns": 3027000
+  },
+  "day15": {
+   "queries": 561,
+   "cold": 0,
+   "request_B": 14858,
+   "reply_B": 172747,
+   "query_ns": 35194000
+  },
+  "day15-switch": {
+   "queries": 336,
+   "cold": 0,
+   "request_B": 10808,
+   "reply_B": 153309,
+   "query_ns": 29752000
+  },
+  "day15-repeat": {
+   "queries": 225,
+   "cold": 0,
+   "request_B": 4050,
+   "reply_B": 19438,
+   "query_ns": 5442000
+  },
+  "day16": {
+   "queries": 407,
+   "cold": 1,
+   "request_B": 11327,
+   "reply_B": 140398,
+   "query_ns": 27968000
+  },
+  "day16-switch": {
+   "queries": 220,
+   "cold": 0,
+   "request_B": 6663,
+   "reply_B": 89903,
+   "query_ns": 18760000
+  },
+  "day16-repeat": {
+   "queries": 149,
+   "cold": 0,
+   "request_B": 2682,
+   "reply_B": 12422,
+   "query_ns": 2921000
+  },
+  "day16-multi": {
+   "queries": 38,
+   "cold": 1,
+   "request_B": 1982,
+   "reply_B": 38073,
+   "query_ns": 6287000
+  },
+  "day17": {
+   "queries": 447,
+   "cold": 0,
+   "request_B": 11135,
+   "reply_B": 116629,
+   "query_ns": 26274000
+  },
+  "day17-switch": {
+   "queries": 269,
+   "cold": 0,
+   "request_B": 7800,
+   "reply_B": 97749,
+   "query_ns": 22213000
+  },
+  "day17-repeat": {
+   "queries": 174,
+   "cold": 0,
+   "request_B": 3132,
+   "reply_B": 14420,
+   "query_ns": 3406000
+  },
+  "day17-multi": {
+   "queries": 4,
+   "cold": 0,
+   "request_B": 203,
+   "reply_B": 4460,
+   "query_ns": 655000
+  },
+  "day18": {
+   "queries": 505,
+   "cold": 0,
+   "request_B": 12712,
+   "reply_B": 135901,
+   "query_ns": 32416000
+  },
+  "day18-switch": {
+   "queries": 308,
+   "cold": 0,
+   "request_B": 8944,
+   "reply_B": 113163,
+   "query_ns": 26630000
+  },
+  "day18-repeat": {
+   "queries": 191,
+   "cold": 0,
+   "request_B": 3438,
+   "reply_B": 16086,
+   "query_ns": 4459000
+  },
+  "day18-multi": {
+   "queries": 6,
+   "cold": 0,
+   "request_B": 330,
+   "reply_B": 6652,
+   "query_ns": 1327000
+  },
+  "day19": {
+   "queries": 421,
+   "cold": 0,
+   "request_B": 10502,
+   "reply_B": 110064,
+   "query_ns": 26563000
+  },
+  "day19-switch": {
+   "queries": 261,
+   "cold": 0,
+   "request_B": 7622,
+   "reply_B": 96598,
+   "query_ns": 22934000
+  },
+  "day19-repeat": {
+   "queries": 160,
+   "cold": 0,
+   "request_B": 2880,
+   "reply_B": 13466,
+   "query_ns": 3629000
+  },
+  "day20": {
+   "queries": 369,
+   "cold": 0,
+   "request_B": 8903,
+   "reply_B": 87862,
+   "query_ns": 21068000
+  },
+  "day20-switch": {
+   "queries": 232,
+   "cold": 0,
+   "request_B": 6437,
+   "reply_B": 76462,
+   "query_ns": 18334000
+  },
+  "day20-repeat": {
+   "queries": 137,
+   "cold": 0,
+   "request_B": 2466,
+   "reply_B": 11400,
+   "query_ns": 2734000
+  },
+  "day21": {
+   "queries": 429,
+   "cold": 4,
+   "request_B": 11343,
+   "reply_B": 138182,
+   "query_ns": 27514000
+  },
+  "day21-switch": {
+   "queries": 251,
+   "cold": 3,
+   "request_B": 8122,
+   "reply_B": 121914,
+   "query_ns": 22573000
+  },
+  "day21-repeat": {
+   "queries": 178,
+   "cold": 1,
+   "request_B": 3221,
+   "reply_B": 16268,
+   "query_ns": 4941000
+  },
+  "day22": {
+   "queries": 802,
+   "cold": 2,
+   "request_B": 20991,
+   "reply_B": 240424,
+   "query_ns": 49245000
+  },
+  "day22-switch": {
+   "queries": 441,
+   "cold": 1,
+   "request_B": 14160,
+   "reply_B": 198618,
+   "query_ns": 38317000
+  },
+  "day22-repeat": {
+   "queries": 352,
+   "cold": 0,
+   "request_B": 6336,
+   "reply_B": 31638,
+   "query_ns": 9494000
+  },
+  "day22-multi": {
+   "queries": 9,
+   "cold": 1,
+   "request_B": 495,
+   "reply_B": 10168,
+   "query_ns": 1434000
+  },
+  "day23": {
+   "queries": 887,
+   "cold": 0,
+   "request_B": 22630,
+   "reply_B": 237717,
+   "query_ns": 51275000
+  },
+  "day23-switch": {
+   "queries": 498,
+   "cold": 0,
+   "request_B": 14999,
+   "reply_B": 188263,
+   "query_ns": 41482000
+  },
+  "day23-repeat": {
+   "queries": 372,
+   "cold": 0,
+   "request_B": 6696,
+   "reply_B": 30983,
+   "query_ns": 7408000
+  },
+  "day23-multi": {
+   "queries": 17,
+   "cold": 0,
+   "request_B": 935,
+   "reply_B": 18471,
+   "query_ns": 2385000
+  },
+  "day24": {
+   "queries": 715,
+   "cold": 0,
+   "request_B": 17541,
+   "reply_B": 177169,
+   "query_ns": 38368000
+  },
+  "day24-switch": {
+   "queries": 413,
+   "cold": 0,
+   "request_B": 11769,
+   "reply_B": 142360,
+   "query_ns": 31800000
+  },
+  "day24-repeat": {
+   "queries": 290,
+   "cold": 0,
+   "request_B": 5220,
+   "reply_B": 23453,
+   "query_ns": 4992000
+  },
+  "day24-multi": {
+   "queries": 12,
+   "cold": 0,
+   "request_B": 552,
+   "reply_B": 11356,
+   "query_ns": 1576000
+  },
+  "day25": {
+   "queries": 1218,
+   "cold": 0,
+   "request_B": 31087,
+   "reply_B": 326490,
+   "query_ns": 72462000
+  },
+  "day25-switch": {
+   "queries": 719,
+   "cold": 0,
+   "request_B": 22105,
+   "reply_B": 282540,
+   "query_ns": 59813000
+  },
+  "day25-repeat": {
+   "queries": 499,
+   "cold": 0,
+   "request_B": 8982,
+   "reply_B": 43950,
+   "query_ns": 12649000
+  },
+  "day26": {
+   "queries": 4972,
+   "cold": 0,
+   "request_B": 130749,
+   "reply_B": 1420339,
+   "query_ns": 315078000
+  },
+  "day26-switch": {
+   "queries": 2653,
+   "cold": 0,
+   "request_B": 88469,
+   "reply_B": 1188366,
+   "query_ns": 242767000
+  },
+  "day26-repeat": {
+   "queries": 2303,
+   "cold": 0,
+   "request_B": 41454,
+   "reply_B": 213912,
+   "query_ns": 69798000
+  },
+  "day26-multi": {
+   "queries": 16,
+   "cold": 0,
+   "request_B": 826,
+   "reply_B": 18061,
+   "query_ns": 2513000
+  },
+  "day27": {
+   "queries": 15050,
+   "cold": 0,
+   "request_B": 398196,
+   "reply_B": 4338215,
+   "query_ns": 1104858000
+  },
+  "day27-switch": {
+   "queries": 7648,
+   "cold": 0,
+   "request_B": 264960,
+   "reply_B": 3636929,
+   "query_ns": 832788000
+  },
+  "day27-repeat": {
+   "queries": 7402,
+   "cold": 0,
+   "request_B": 133236,
+   "reply_B": 701286,
+   "query_ns": 272070000
+  },
+  "day28": {
+   "queries": 17788,
+   "cold": 7,
+   "request_B": 470504,
+   "reply_B": 5162478,
+   "query_ns": 1144142000
+  },
+  "day28-switch": {
+   "queries": 9061,
+   "cold": 4,
+   "request_B": 313327,
+   "reply_B": 4333844,
+   "query_ns": 861591000
+  },
+  "day28-repeat": {
+   "queries": 8725,
+   "cold": 1,
+   "request_B": 157067,
+   "reply_B": 826154,
+   "query_ns": 282106000
+  },
+  "day28-multi": {
+   "queries": 1,
+   "cold": 1,
+   "request_B": 55,
+   "reply_B": 1273,
+   "query_ns": 217000
+  },
+  "day28-first": {
+   "queries": 1,
+   "cold": 1,
+   "request_B": 55,
+   "reply_B": 1207,
+   "query_ns": 228000
+  },
+  "day29": {
+   "queries": 11338,
+   "cold": 0,
+   "request_B": 299828,
+   "reply_B": 3265677,
+   "query_ns": 840678000
+  },
+  "day29-switch": {
+   "queries": 5760,
+   "cold": 0,
+   "request_B": 199424,
+   "reply_B": 2737243,
+   "query_ns": 664778000
+  },
+  "day29-repeat": {
+   "queries": 5578,
+   "cold": 0,
+   "request_B": 100404,
+   "reply_B": 528434,
+   "query_ns": 175900000
+  }
+ }
+}

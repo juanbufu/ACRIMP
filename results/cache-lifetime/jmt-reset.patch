@@ -1,0 +1,77 @@
+--- a/src/main.rs
++++ b/src/main.rs
+@@ -214,7 +214,7 @@
+ fn main() -> Result<()> {
+     let args: Vec<_> = std::env::args().collect();
+     ensure!(
+-        args.len() == 6,
++        args.len() == 10,
+         "usage: <tsv> <farcaster|usdc> <caller|payer> <raw|cache> <budget_B>"
+     );
+     let (initial, events) = load(&args[1])?;
+@@ -253,6 +253,16 @@
+     let (mut req, mut rep, mut update_ns, mut server_ns, mut client_ns, mut setup_ns) =
+         (0, 0, 0, 0, 0, 0);
+     let (mut n, mut keys, mut present, mut peak) = (0, 0, 0, 0);
++    let anchor: u32 = args[6].parse()?;
++    let interval: u32 = args[7].parse()?;
++    let mut prior = HashMap::<Addr, Vec<Addr>>::new();
++    let mut epoch = 0;
++    let mut dropped_hits = 0;
++    let mut dropped_refs = 0;
++    let mut details = std::io::BufWriter::new(File::create(&args[8])?);
++    use std::io::Write;
++    writeln!(details,"ordinal,block,day,category,request_B,reply_B,query_cpu_ns")?;
++    let detailed = args[9] == "rows";
+     for e in events {
+         match e {
+             Event::Write(w) => {
+@@ -273,6 +283,18 @@
+                 } else {
+                     q.payer
+                 };
++                let block = u32::from_be_bytes(q.pos[..4].try_into()?);
++                ensure!(block >= anchor);
++                let e = if interval == 0 {0} else {(block-anchor)/interval};
++                if e != epoch {
++                    for (_, s) in sessions.drain() {
++                        let s: Session = s;
++                        dropped_hits += s.server.hits;
++                        dropped_refs += s.server.references;
++                        peak = peak.max(s.client.reserved());
++                    }
++                    epoch = e;
++                }
+                 let s = if arm == "cache" {
+                     Some(sessions.entry(id).or_insert_with(|| Session {
+                         client: Cache::new(budget),
+@@ -281,8 +303,17 @@
+                 } else {
+                     None
+                 };
+-                setup_ns += ticks() - start;
++                let setup_elapsed = ticks() - start; setup_ns += setup_elapsed;
+                 let p = query(&q, &tree, version, root, domain, s)?;
++                let cat = match prior.insert(id,q.keys.clone()) {
++                    None => "first",
++                    Some(x) if x.len()!=1 || q.keys.len()!=1 => "multi-transition",
++                    Some(x) if x==q.keys => "repeat",
++                    _ => "switch"
++                };
++                if detailed {
++                    writeln!(details,"{},{block},{},{cat},{},{},{}",n+1,(block-anchor)/43200,p.req.len(),p.reply.len(),p.server_ns+p.client_ns+setup_elapsed)?;
++                }
+                 req += p.req.len();
+                 rep += p.reply.len();
+                 server_ns += p.server_ns;
+@@ -303,8 +334,8 @@
+         }
+     }
+     let mut dims = (0, 0);
+-    let mut hits = 0;
+-    let mut refs = 0;
++    let mut hits = dropped_hits;
++    let mut refs = dropped_refs;
+     for s in sessions.values() {
+         peak = peak.max(s.client.reserved());
+         dims = s.client.dimensions();

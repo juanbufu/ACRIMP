@@ -1,0 +1,67 @@
+{
+  "source": "https://optimism.drpc.org",
+  "method": "debug_traceTransaction/callTracer",
+  "sampling": "first transaction introducing each selector/error combination, ordered window",
+  "transactions": [
+    {
+      "tx": "0xf1b284d5c0450efbd647b304cab55a2bc3b7f225b157f2121d24361743978b0c",
+      "registry_frames": 3,
+      "selectors": [
+        "0xd94fe832",
+        "0xd94fe832",
+        "0x32faac70"
+      ]
+    },
+    {
+      "tx": "0x252d2c2d4ea4ff57513642734a54b9b152acaeef258eb0bab5ed9d12862b9f00",
+      "registry_frames": 4,
+      "selectors": [
+        "0xaa677354",
+        "0xd94fe832",
+        "0xd94fe832",
+        "0x32faac70"
+      ]
+    },
+    {
+      "tx": "0x97d96ffbeadad6338426e8fd512ce07c5e1af4cc7baa06a933d235ba3e6b9842",
+      "registry_frames": 1,
+      "selectors": [
+        "0x9cbef8dc"
+      ]
+    },
+    {
+      "tx": "0xf5d9da8266df42faab313a4eeae2e842c5db69c33b745458c0cee8a5d4d66420",
+      "registry_frames": 1,
+      "selectors": [
+        "0x2a42ede3"
+      ]
+    },
+    {
+      "tx": "0xf1e66888eea727ad8cd2005d63c9049badca0a85bd5b83de9f217efed8e63b57",
+      "registry_frames": 5,
+      "selectors": [
+        "0xd94fe832",
+        "0x00bf26f4",
+        "0x7ecebe00",
+        "0x4980f288",
+        "0x32faac70"
+      ]
+    },
+    {
+      "tx": "0x6b5ac042028d5996dd6505d23a767c06b3ae628ffc6aa3ed265b93ab7b15d500",
+      "registry_frames": 3,
+      "selectors": [
+        "0x16f72842",
+        "0xf1f0b224",
+        "0xbe45fd62"
+      ]
+    },
+    {
+      "tx": "0x29173f98c5bb1254e66c9a2bfc1fbb40ec6b0ba33550f6a772f33eda42ea9ad9",
+      "registry_frames": 1,
+      "selectors": [
+        "0x2a42ede3"
+      ]
+    }
+  ]
+}

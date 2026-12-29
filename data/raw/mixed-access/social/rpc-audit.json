@@ -1,0 +1,18 @@
+{
+  "chain_id": 10,
+  "registry": "0x00000000fc6c5f01fc30151999387bb99a9f489b",
+  "first_block": 111816351,
+  "last_block": 111895494,
+  "register_sig": "0xf2e19a901b0748d8b08e428d0468896a039ac751ec4fec49b44b7b9c28097e45",
+  "calls": 259,
+  "register_logs": 51622,
+  "other_prelaunch_logs": 8,
+  "other_prelaunch_topics": {
+    "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0": 3,
+    "0xd8ad954fe808212ab9ed7139873e40807dff7995fe36e3d6cdeb8fa00fcebf10": 1,
+    "0x62e78cea01bee320cd4e420270b5ea74000d11b0c9f74754ebdbfc544b05a258": 1,
+    "0x306b123921c19a8629c68977f4dfea9ef9d5a6dedfafcd0d4a70ac6c9b763ac2": 2,
+    "0x38d16b8cac22d99fc7c124b9cd0de2d3fa1faef420bfe791d8c362d765e22700": 1
+  },
+  "other_logs_during_run": 0
+}

@@ -1,0 +1,57 @@
+{
+  "first_header": {
+    "number": 11000000,
+    "hash": "0x4d5e647b2d8d3a3c8c1561ebb88734bc5fc3c2941016f810cf218738c0ecd99e",
+    "parentHash": "0x1cb6a590440a9ed02e8762ac35faa04ec30cdbcaff0b276fa1ab5e2339033a6a",
+    "timestamp": 1601957824
+  },
+  "last_header": {
+    "number": 11009999,
+    "hash": "0xd8772a17b4e2e0d90a7050e7a3999537f83f9ab2cb78f57abd1f893922899aff",
+    "parentHash": "0x429361ace8cf136f1e6bcdbdaa94d6bf0982e6a07aa0ae2e891b25c7ca94e1c6",
+    "timestamp": 1602092541
+  },
+  "event_coverage": [
+    1,
+    13693
+  ],
+  "initial_pairs": 13371,
+  "final_pairs": 13693,
+  "committed_create_calls": 322,
+  "checked_distinct_pair_keys": 13700,
+  "prefix_collisions": 0,
+  "distinct_read_targets": 1066,
+  "call_counts": {
+    "Q_observed": 10269,
+    "Q_all_same_tokens": 0,
+    "Q_all_zero_token": 0,
+    "W_observed": 339,
+    "W_all_same_tokens": 0,
+    "W_all_zero_token": 0,
+    "Q_uncommitted": 1142,
+    "Q_uncommitted_own_error": 1,
+    "Q_uncommitted_nonzero": 1124,
+    "Q_uncommitted_zero": 17,
+    "W_uncommitted": 17,
+    "W_uncommitted_own_error": 17,
+    "W_uncommitted_no_address_return": 17,
+    "Q_uncommitted_no_address_return": 1,
+    "Q_present": 8815,
+    "Q_same_tokens": 0,
+    "Q_zero_token": 0,
+    "Q_absent": 312,
+    "Q_before_creation_same_tx_same_pair": 312
+  },
+  "query_strata": {
+    "first": 1,
+    "switch": 8918,
+    "repeat": 208
+  },
+  "queries": 9127,
+  "input_sha256": "d2d74a18b926c6e085814e7d2fc0980005e1e4416f94b0f14271ec869fbc2d2d",
+  "position_order": "block, transactionIndex, 0-based ordinal among committed observed factory operations in the transaction (sorted by full traceAddress)",
+  "calls_source": "https://portal.sqd.dev/datasets/ethereum-mainnet/stream",
+  "event_source": "https://crypto-clickhouse.clickhouse.com/?user=crypto",
+  "factory_source": "https://github.com/Uniswap/v2-core/blob/master/contracts/UniswapV2Factory.sol",
+  "router_source": "https://github.com/Uniswap/v2-periphery/blob/master/contracts/UniswapV2Router02.sol"
+}

@@ -1,0 +1,33 @@
+{
+  "source_sha256": "6cbff34772c0219386f64069e5892717fd949a33b7d279797108a99d2ef5b791",
+  "schedules_sha256": "be5aa386ff4dddb4d19520e2c2fc044517bb195c40feca42b42f9e4570e2062d",
+  "protocol_sha256": "6a7187ccb686b70f771f9dbdbd9da8d65eaf1594ce1dfb50faf4a67a152be47d",
+  "code_sha256": "bd946a402bff5c04da19bc9d5e9cfb5107547a7c5b4844838f9924dd9f5eb013",
+  "python": "3.14.3 (main, Feb  3 2026, 15:32:20) [Clang 17.0.0 (clang-1700.6.3.2)]",
+  "machine": "arm64",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "repetitions": 3,
+  "per_client_bytes": 1048576,
+  "seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "rate_percent": [
+    0,
+    25,
+    50,
+    75,
+    100
+  ],
+  "arms": [
+    "proofcache",
+    "compact-router",
+    "leaf-router",
+    "pickle-demand",
+    "snapshot"
+  ],
+  "processor": "Apple M5"
+}

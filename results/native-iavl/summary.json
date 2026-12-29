@@ -1,0 +1,32 @@
+{
+  "trace_sha256": "49909775315c0acefcee8d00363e7b3b91e6379fa6f834d07dedc9cfe5f2b687",
+  "answers_sha256": "f8c3a041b47c881092d3ad40d8a79fbaf4aee7d677452e07d11ff7473838b641",
+  "queries": 66513,
+  "key_reads": 66734,
+  "write_groups": 15290,
+  "crimp_B": 20932667,
+  "iavl_B": 29245300,
+  "saved_B": 8312633,
+  "saved_percent": 28.423825366811077,
+  "crimp_median_cpu_s": 4.799953,
+  "iavl_median_cpu_s": 2.198905,
+  "cpu_deltas_s": [
+    2.772404,
+    2.600744,
+    2.527817
+  ],
+  "median_paired_cpu_delta_s": 2.600744,
+  "iavl_wire_sha256": "bda10dbd48d1da4dbfc61ae6f93b31556176d785e8eeb8c31a22c29847750fdd",
+  "crimp_wire_sha256": "c0e1d3f35a60768703912f07151ac65903800c1bf88e7ebb286306bda5a07d9b",
+  "host": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.14.3",
+  "go": "go version go1.25.6 darwin/arm64",
+  "GOMAXPROCS": 1,
+  "source_sha256": {
+    "screening/native_iavl/go.mod": "699db66a2fe8a426a532551adb05bbc5e80c3fcc1e0c6579561b2f7c7026b2d1",
+    "screening/native_iavl/go.sum": "f0d0b12398a5fcd894bddfab4fd12cc054b79ee516e4abe99e27ab2ed27a63dd",
+    "screening/native_iavl/main.go": "354fa65bb0cb42f17f9732860c101ceec3eeda818e8a6f21c455183d434e82fe",
+    "screening/native_iavl/transport.go": "6ba21108eec42d3435213694251c81d037885a4c66ea43b56c65995aaf9eefcd",
+    "screening/native_iavl/transport_test.go": "4b6fe698328112766966ce098fb9d3f39bcaff4d65acc16c9c174440985a725f"
+  }
+}

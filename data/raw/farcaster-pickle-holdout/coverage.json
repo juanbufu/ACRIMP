@@ -1,0 +1,132 @@
+{
+  "chain": 10,
+  "registry": "0x00000000fc6c5f01fc30151999387bb99a9f489b",
+  "first": 115922650,
+  "end_exclusive": 116052250,
+  "start_time_utc": "2024-02-09T02:01:17Z",
+  "end_time_utc": "2024-02-12T02:01:17Z",
+  "primary": "https://mainnet.optimism.io",
+  "initial_members": 326989,
+  "final_members": 340994,
+  "previous_end_hash": "0x8c256b387a59ff94bae2dfc1030ebd17797cd1c1db8f6bca2f4073f4d5b35bd9",
+  "ranges": [
+    [
+      115922650,
+      115928649
+    ],
+    [
+      115928650,
+      115934649
+    ],
+    [
+      115934650,
+      115940649
+    ],
+    [
+      115940650,
+      115946649
+    ],
+    [
+      115946650,
+      115952649
+    ],
+    [
+      115952650,
+      115958649
+    ],
+    [
+      115958650,
+      115964649
+    ],
+    [
+      115964650,
+      115970649
+    ],
+    [
+      115970650,
+      115976649
+    ],
+    [
+      115976650,
+      115982649
+    ],
+    [
+      115982650,
+      115988649
+    ],
+    [
+      115988650,
+      115994649
+    ],
+    [
+      115994650,
+      116000649
+    ],
+    [
+      116000650,
+      116006649
+    ],
+    [
+      116006650,
+      116012649
+    ],
+    [
+      116012650,
+      116018649
+    ],
+    [
+      116018650,
+      116024649
+    ],
+    [
+      116024650,
+      116030649
+    ],
+    [
+      116030650,
+      116036649
+    ],
+    [
+      116036650,
+      116042649
+    ],
+    [
+      116042650,
+      116048649
+    ],
+    [
+      116048650,
+      116052249
+    ]
+  ],
+  "logs": 14584,
+  "writes": 14236,
+  "counts": {
+    "register": 14005,
+    "transfer": 56,
+    "recover": 175
+  },
+  "boundaries": [
+    {
+      "number": "0x6e8d6da",
+      "hash": "0xdf55c7c60f34beabbc4be6a3c5e535b24588a35b8cc2a54f9088844472787ac6",
+      "parentHash": "0x8c256b387a59ff94bae2dfc1030ebd17797cd1c1db8f6bca2f4073f4d5b35bd9",
+      "stateRoot": "0xa4c582ebed92ae203de34211805e19c707bcda9517a0f2191811a1bcd019c2d8",
+      "timestamp": "0x65c5876d"
+    },
+    {
+      "number": "0x6ead119",
+      "hash": "0x30eed93c60ac8fe52e92b23739223d30730c5917b5b347bae5c5008288424a88",
+      "parentHash": "0xa3dd03e5c4e426e63e7edefec1e208c2c12205d963f7243cc3bd762efdf963b5",
+      "stateRoot": "0xe464b86f8337a22a2c43ef41a4b3b2c06b021e93a82e5165d1aa51ee6cb78963",
+      "timestamp": "0x65c97beb"
+    },
+    {
+      "number": "0x6ead11a",
+      "hash": "0xe4bb73df44d8e312302c39c78e8f9d8abfa23f8cb266c35e64a0cdd0214f8848",
+      "parentHash": "0x30eed93c60ac8fe52e92b23739223d30730c5917b5b347bae5c5008288424a88",
+      "stateRoot": "0xcd2e006cd4873a3da2f5d4c4f1ab02c4300ac1d58cd2e4537950486c5ac505d8",
+      "timestamp": "0x65c97bed"
+    }
+  ]
+}

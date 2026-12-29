@@ -1,0 +1,39 @@
+{
+  "utc": "2026-11-11T09:40:25.301723+00:00",
+  "base_commit": "dc94e813fada046e48c48e6e183b9ac81475bf82",
+  "python": "3.14.3 (main, Feb  3 2026, 15:32:20) [Clang 17.0.0 (clang-1700.6.3.2)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "hash_seed": "0",
+  "order": [
+    [
+      "kim-ancestor",
+      "kim-ancestor-side"
+    ],
+    [
+      "kim-ancestor-side",
+      "kim-ancestor"
+    ],
+    [
+      "kim-ancestor",
+      "kim-ancestor-side"
+    ]
+  ],
+  "input_sha256": "49909775315c0acefcee8d00363e7b3b91e6379fa6f834d07dedc9cfe5f2b687",
+  "sources_sha256": {
+    "results/kim-ancestor/PROTOCOL.md": "0b3cb917a097c683a2d560d5d8242ba7ef2bac9bcaa373fea8c4ae111287914d",
+    "results/kim-ancestor/replay.py": "13771b3d5f0059a019528d3e8af6f18bbff980204a84c1966a01ffdc404c6db4",
+    "results/kim-ancestor/summarize.py": "740de08550b2f31f46940982d235248f65fcf72a7682c6cfd211311703696146",
+    "results/kim-ancestor/diagnose.py": "367f6edb20326c02d8b07e5b68dd78a9a8eb02759ea46883d0c8fe522f4e1689",
+    "screening/binding_workloads/kim_ancestor.py": "bc5907d88fc1aee8c9f6e673f160b61d9925a1628cbe3379a378aff883be19b9",
+    "results/cache-lifetime/replay.py": "5131ffa6b763786abcdb9f8ddd2ec21afa7e5e3856fab4f53a92260190b778a1",
+    "results/cache-lifetime/data-manifest.json": "f257c451759b88a2e5e35ad60d102e38ec40e33b9d6ea229e66ba48df08ed34e",
+    "screening/binding_workloads/fresh72_replay.py": "25ba7d7511b8f350987cee5f9dd32e13d9733d571b614a788c36757aa572df9d",
+    "screening/binding_workloads/page4k_index.py": "504f49dc14bfd3116f5d49e9d91bdf3ba14c24ede15ca554f44194a28b7505b6",
+    "screening/binding_workloads/adaptive_directory.py": "f9d1bc2843c11e47e94153e4ebc845489c467be9e1514e877e2dc29fa4e12246",
+    "screening/daily_binding/auth.py": "4fd3b49dc823333474de50138749e802f3eb383b03b803855ad2d65c06002f4a",
+    "screening/daily_binding/replay.py": "cbef2631a922521d489acdbcd1b1e6eebe9679a83b634419cced96efb18393ac",
+    "screening/binding_workloads/policies.py": "43f9a0fddc0d65ac37e449063ce25383bbdb5a45f4feccb642361e7ca41ef031",
+    "screening/binding_workloads/rival.py": "820f8c370dea500a1dff3f03563eae215a8f508b019f3526d3aed648d1fef09d"
+  }
+}

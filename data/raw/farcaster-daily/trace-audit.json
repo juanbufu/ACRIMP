@@ -1,0 +1,34 @@
+{
+  "frame_counts": {
+    "idOf": 1129,
+    "verifyFidSignature": 569,
+    "register": 274,
+    "changeRecoveryAddressFor": 5,
+    "recover": 26,
+    "TRANSFER_TYPEHASH": 14,
+    "nonces": 14,
+    "hashTypedDataV4": 14,
+    "transferFor": 3,
+    "changeRecoveryAddress": 3,
+    "transfer": 3
+  },
+  "reverts": {
+    "recover:InvalidSignature": 16
+  },
+  "direct_getter_output_checks": 1129,
+  "positive_signature_checks": 569,
+  "unique_transactions": 659,
+  "rows": 2012,
+  "questions": 2044,
+  "log_entries": 308,
+  "total_frames": 2054,
+  "positive_keys": 1738,
+  "updates": 290,
+  "distinct_queries": 485,
+  "initial_keys": 193791,
+  "final_keys": 194065,
+  "blocks": [
+    111905050,
+    112034649
+  ]
+}

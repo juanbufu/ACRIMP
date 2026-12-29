@@ -1,0 +1,40 @@
+{
+  "repository": "https://github.com/steliosk98/CryptoWhaleWatcher",
+  "head": "77320b5861798fe9d39d019f2edc82e1e76d3064",
+  "examined": 499,
+  "success": 497,
+  "excluded": {
+    "non_automated_or_seed": 1,
+    "partial": 1
+  },
+  "counts": {
+    "11": 3,
+    "12": 494
+  },
+  "earliest": {
+    "occurred_at": "2026-06-26T08:31:47.879Z",
+    "commit": "6585ebf6c62bcf223ba0a279c433d6ef62a61473",
+    "roster": "e0c81cd1b1569cb81f90850c8f015960e112d0295950a52ee49da2597d3f6d39",
+    "q": 11,
+    "returned_nonzero": 11,
+    "rpc_source": "public JSON-RPC (ethereum-rpc.publicnode.com)"
+  },
+  "latest": {
+    "occurred_at": "2026-11-05T23:27:39.681Z",
+    "commit": "77320b5861798fe9d39d019f2edc82e1e76d3064",
+    "roster": "8bf5142f12fec0ca3511e953f083bf3e4baaef37035245d8a0860789b02ea77f",
+    "q": 12,
+    "returned_nonzero": 12,
+    "rpc_source": "public JSON-RPC (ethereum-rpc.publicnode.com)"
+  },
+  "observed_changes": [
+    {
+      "occurred_at": "2026-06-26T09:09:28.058Z",
+      "commit": "37e2112d69d853333f27242de789a3b9bc9e5559",
+      "roster": "8bf5142f12fec0ca3511e953f083bf3e4baaef37035245d8a0860789b02ea77f",
+      "q": 12,
+      "returned_nonzero": 12,
+      "rpc_source": "public JSON-RPC (ethereum-rpc.publicnode.com)"
+    }
+  ]
+}

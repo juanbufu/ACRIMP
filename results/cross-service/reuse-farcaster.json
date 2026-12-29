@@ -1,0 +1,91 @@
+{
+  "scenario": "farcaster",
+  "selected_internal_nodes": 4663,
+  "direct_reuse_before_invalidation": 714,
+  "direct_reuse_across_different_keys": 714,
+  "directly_reusing_queries": 394,
+  "first_reuse_by_stratum": {
+    "switch": 714
+  },
+  "by_group": {
+    "all": {
+      "queries": 15150,
+      "deep_B": 1811937,
+      "leaf_B": 1866164,
+      "gross_saved_B": 54701,
+      "gross_extra_B": 474,
+      "wins": 984,
+      "losses": 194,
+      "ties": 13972
+    },
+    "first": {
+      "queries": 1,
+      "deep_B": 657,
+      "leaf_B": 657,
+      "gross_saved_B": 0,
+      "gross_extra_B": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 1
+    },
+    "other": {
+      "queries": 7575,
+      "deep_B": 727200,
+      "leaf_B": 727200,
+      "gross_saved_B": 0,
+      "gross_extra_B": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 7575
+    },
+    "repeat": {
+      "queries": 6356,
+      "deep_B": 871240,
+      "leaf_B": 871275,
+      "gross_saved_B": 383,
+      "gross_extra_B": 348,
+      "wins": 383,
+      "losses": 165,
+      "ties": 5808
+    },
+    "switch": {
+      "queries": 1218,
+      "deep_B": 212840,
+      "leaf_B": 267032,
+      "gross_saved_B": 54318,
+      "gross_extra_B": 126,
+      "wins": 601,
+      "losses": 29,
+      "ties": 588
+    }
+  },
+  "examples": [
+    {
+      "selected_query": 31,
+      "reused_query": 45,
+      "node": 12,
+      "first_position": "06eccce60000000400000002",
+      "reused_position": "06eccda70000000900000001",
+      "different_keys": true,
+      "later_group": "switch"
+    },
+    {
+      "selected_query": 41,
+      "reused_query": 45,
+      "node": 7,
+      "first_position": "06eccd3c0000000800000002",
+      "reused_position": "06eccda70000000900000001",
+      "different_keys": true,
+      "later_group": "switch"
+    },
+    {
+      "selected_query": 59,
+      "reused_query": 65,
+      "node": 7,
+      "first_position": "06ecced00000000300000002",
+      "reused_position": "06eccee10000000300000001",
+      "different_keys": true,
+      "later_group": "switch"
+    }
+  ]
+}

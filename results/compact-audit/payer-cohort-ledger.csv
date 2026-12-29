@@ -1,0 +1,5 @@
+group,payers,queries,pc_B,cmp_B,delta_B
+both: pc earlier,47,19239,2285920,2285032,888
+both: same,1,139,27609,27365,244
+neither,87,919,297257,282100,15157
+pc only,2,57,25338,14784,10554

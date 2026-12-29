@@ -1,0 +1,38 @@
+{
+  "sha": "b852c1ff9b754724b37735e2769f4e03f59e074f",
+  "url": "https://api.github.com/repos/pragseclab/ens-dropcatching/git/trees/b852c1ff9b754724b37735e2769f4e03f59e074f",
+  "tree": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a090d629c37bdbb520edf7a946ce37112ec7d850",
+      "size": 2470,
+      "url": "https://api.github.com/repos/pragseclab/ens-dropcatching/git/blobs/a090d629c37bdbb520edf7a946ce37112ec7d850"
+    },
+    {
+      "path": "all-ens-domains",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f2b73800539f0b70d020950ab6a6663e624b786a",
+      "url": "https://api.github.com/repos/pragseclab/ens-dropcatching/git/trees/f2b73800539f0b70d020950ab6a6663e624b786a"
+    },
+    {
+      "path": "all-ens-domains/domains.tar.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "135ba6c055a2bb70c305360833d8947264305328",
+      "size": 22902033,
+      "url": "https://api.github.com/repos/pragseclab/ens-dropcatching/git/blobs/135ba6c055a2bb70c305360833d8947264305328"
+    },
+    {
+      "path": "get-ens-domains.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0bce98604af01c1e63fbb26013a9fafdac2183a0",
+      "size": 6314,
+      "url": "https://api.github.com/repos/pragseclab/ens-dropcatching/git/blobs/0bce98604af01c1e63fbb26013a9fafdac2183a0"
+    }
+  ],
+  "truncated": false
+}

@@ -1,0 +1,33 @@
+{
+  "days": 42,
+  "row_groups": 91,
+  "projected_bytes_including_footers": 3272291157,
+  "full_object_bytes": 21706033716,
+  "constrained": 450,
+  "verified": 450,
+  "min_bound": 5158,
+  "unknown_head": 0,
+  "action_certification": {
+    "q": 10,
+    "threshold": 5120,
+    "exact_enumeration": [
+      5120,
+      6759
+    ],
+    "min_enumerated_score_margin": 403.5193447273373,
+    "interval_proof": {
+      "covered_integer_N": [
+        6760,
+        1461501637330902918203684832716283019655932542976
+      ],
+      "bands": 458,
+      "min_separation_score_bytes": 5.381318179629488,
+      "analytic": "boundary",
+      "sticky": "boundary",
+      "threshold": "boundary",
+      "fixed_boundary": "boundary",
+      "wire_delta_against_threshold": 0,
+      "wire_delta_against_fixed_boundary": 0
+    }
+  }
+}

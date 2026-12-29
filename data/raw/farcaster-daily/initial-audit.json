@@ -1,0 +1,126 @@
+{
+  "chain": 10,
+  "contract": "0x00000000fc6c5f01fc30151999387bb99a9f489b",
+  "initial_block": 111905049,
+  "block_hash": "0xe2f9bedc6d1fa5b8d2b547731e7e907fd8c12e9cfaf7bf7010169264e24d4d2c",
+  "native_state_root": "0x71d793bd19d533d8e706f8f448be5721562fb8489e9475832dd1565be175eed2",
+  "keys": 193791,
+  "source": "Canonical registry logs from deployment through block end, inclusive. Historical eth_call is an absence/presence spot-check, not an independently verified state proof.",
+  "source_spans": [
+    {
+      "start": 111816351,
+      "end": 111897736,
+      "files": "../mixed-access/social/events/*.json.gz"
+    },
+    {
+      "start": 111897737,
+      "end": 111905049,
+      "file": "initial-tail-logs.json.gz"
+    }
+  ],
+  "event_counts": {
+    "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0": 3,
+    "0xd8ad954fe808212ab9ed7139873e40807dff7995fe36e3d6cdeb8fa00fcebf10": 1,
+    "0x62e78cea01bee320cd4e420270b5ea74000d11b0c9f74754ebdbfc544b05a258": 1,
+    "0x306b123921c19a8629c68977f4dfea9ef9d5a6dedfafcd0d4a70ac6c9b763ac2": 2,
+    "0x38d16b8cac22d99fc7c124b9cd0de2d3fa1faef420bfe791d8c362d765e22700": 1,
+    "0xf2e19a901b0748d8b08e428d0468896a039ac751ec4fec49b44b7b9c28097e45": 193793,
+    "0x8b4b4c6da5b89da518fb865149e01ad2863b48861a8b952e11645f663959fa70": 2,
+    "0x562044dce594b5c0ac495e6cf3717dbef4dcc96bf978ff452457bfccd68a4eed": 1,
+    "0xe4a25c0c2cbe89d6ad8b64c61a7dbdd20d1f781f6023f1ab94ebb7fe0aef6ab8": 1,
+    "0x5db9ee0a495bf2e6ff9c91a7834c1ba4fdd244a5e8aa4e537bd38aeae4b073aa": 1
+  },
+  "tail_counts": {
+    "0xf2e19a901b0748d8b08e428d0468896a039ac751ec4fec49b44b7b9c28097e45": 5867,
+    "0x8b4b4c6da5b89da518fb865149e01ad2863b48861a8b952e11645f663959fa70": 2,
+    "0x562044dce594b5c0ac495e6cf3717dbef4dcc96bf978ff452457bfccd68a4eed": 1,
+    "0xe4a25c0c2cbe89d6ad8b64c61a7dbdd20d1f781f6023f1ab94ebb7fe0aef6ab8": 1,
+    "0x5db9ee0a495bf2e6ff9c91a7834c1ba4fdd244a5e8aa4e537bd38aeae4b073aa": 1
+  },
+  "reset_keys": [
+    "0x7eaa08a58df3d851c6ea21abeadbcf1550cc385a",
+    "0x6bf5fb95985aa7bfaa66b47b18b92ca264d9b6c1"
+  ],
+  "historical_checks": [
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "fid": 0
+    },
+    {
+      "address": "0x0000a03bd917214b70d9bf83d7d643d86b499eb5",
+      "fid": 156539
+    },
+    {
+      "address": "0x10012473b78d1e67a9d3c1a130885545453b4e3c",
+      "fid": 174822
+    },
+    {
+      "address": "0x202351a7875749a683f6ac45edd932784100a80c",
+      "fid": 131760
+    },
+    {
+      "address": "0x30495eb8cc951dcc06ea046c666e92ad00c06038",
+      "fid": 93192
+    },
+    {
+      "address": "0x405883743ff2a56ead577b5dd1fa070b9891e85b",
+      "fid": 141754
+    },
+    {
+      "address": "0x506ad9310ce4ee0b4026f8bd611b712f98db361e",
+      "fid": 171728
+    },
+    {
+      "address": "0x605178f3758eb8435621a374fbc9a43c5b4fc700",
+      "fid": 117654
+    },
+    {
+      "address": "0x6bf5fb95985aa7bfaa66b47b18b92ca264d9b6c1",
+      "fid": 20714
+    },
+    {
+      "address": "0x7069e375a5bf6bd01850177a93411395e32bb59b",
+      "fid": 183463
+    },
+    {
+      "address": "0x7eaa08a58df3d851c6ea21abeadbcf1550cc385a",
+      "fid": 20671
+    },
+    {
+      "address": "0x8063024bb6ecdc70309ebb392563fbe0bf00ca77",
+      "fid": 63611
+    },
+    {
+      "address": "0x904c5132f0dfff0560e58de167ac4d3b3232c293",
+      "fid": 108694
+    },
+    {
+      "address": "0xa028149edbd7f9497fd9d9a971ad0935b0ba1c1e",
+      "fid": 38751
+    },
+    {
+      "address": "0xaffafcc8f80aa495447f124c22978f666205bbc7",
+      "fid": 81998
+    },
+    {
+      "address": "0xbff4d985a97f87b0f413f74fb31cbb04659cae84",
+      "fid": 17651
+    },
+    {
+      "address": "0xd00baf5463146ea51ae5aaf07076f6133e20d934",
+      "fid": 119780
+    },
+    {
+      "address": "0xe0049c79d00fff0c4523003415ca43fc9e2a44ac",
+      "fid": 144504
+    },
+    {
+      "address": "0xf0196617470d25683907413b326a63eb6184165b",
+      "fid": 44567
+    },
+    {
+      "address": "0xffff5f667c6e33231acb80b600438baaa13a4b0c",
+      "fid": 147421
+    }
+  ]
+}

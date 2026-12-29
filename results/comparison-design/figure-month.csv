@@ -1,0 +1,11 @@
+group,method,queries,request_B,reply_B,traffic_B,acrimp_saves_B,acrimp_saves_pct,ledger_within_results
+Proposed method,ACRIMP,66513,1822724,19109943,20932667,0,,cache-lifetime/outputs/proofcache-1d-queries.csv.gz
+Native trees + project transport cache,Hexary MPT,66513,2265862,83264541,85530403,64597736,75.526051,month-mpt/mpt-queries.csv.gz
+Native trees + project transport cache,JMT,66513,1756041,34823278,36579319,15646652,42.774585,cache-lifetime/jmt-queries-1d.csv.gz
+Native trees + project transport cache,IAVL / ICS-23,66513,1755939,27489361,29245300,8312633,28.423825,native-iavl/iavl-queries.csv.gz
+Research mechanisms adapted to this replay,V²FS page-cache port,66513,1677177,52728229,54405406,33472739,61.524656,system-factors/extended-ledgers/compact-cache-1d-queries.csv.gz
+Research mechanisms adapted to this replay,Kim ancestor port,66513,1822724,29614098,31436822,10504155,33.41354,kim-ancestor/outputs/pair-1/kim-ancestor-1d-queries.csv.gz
+Research mechanisms adapted to this replay,Strengthened Miller port,66513,1822724,20993569,22816293,1883626,8.255618,cache-lifetime/outputs/miller-both-side-1d-queries.csv.gz
+Research mechanisms adapted to this replay,On-demand PICKLE port,66513,1822724,20516863,22339587,1406920,6.297878,cache-lifetime/outputs/pickle-demand-1d-queries.csv.gz
+Project engineering controls,Cached point proofs,66513,1822724,24423034,26245758,5313091,20.243618,system-factors/extended-ledgers/cached-points-1d-queries.csv.gz
+Project engineering controls,Cached compact proofs,66513,1755990,19659167,21415157,482490,2.25303,cache-lifetime/outputs/cmp-router-1d-queries.csv.gz

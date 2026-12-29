@@ -1,0 +1,17 @@
+reset_days,category,queries,first_client_query_since_clear
+0,first,11,11
+0,switch,35654,0
+0,repeat,30609,0
+0,multi-transition,239,0
+1,first,11,11
+1,switch,35654,120
+1,repeat,30609,12
+1,multi-transition,239,17
+3,first,11,11
+3,switch,35654,38
+3,repeat,30609,6
+3,multi-transition,239,9
+7,first,11,11
+7,switch,35654,17
+7,repeat,30609,3
+7,multi-transition,239,4

@@ -1,0 +1,92 @@
+{
+ "arm": "authentikit-retrieve",
+ "ttl": 1,
+ "rep": 3,
+ "purges": 29,
+ "writes": 15290,
+ "peak_B": 354314,
+ "full": 0,
+ "root": "5e4bc67f58a5020cb8244b6a6fbc2a7ba2c1f1e0204c7fcc6440aa4ba0a7ee08",
+ "roots_answers_sha256": "203059a00984d024f92872c3bbf085467c81b6de236e314774d4a06d5d7b4605",
+ "read_answers_sha256": "f8c3a041b47c881092d3ad40d8a79fbaf4aee7d677452e07d11ff7473838b641",
+ "wire_sha256": "e50a9caa4b3dbb0c06095e0d3447c7a2fcb7490872d5df7321f8d1dcc603f711",
+ "total_ns": 6060114000,
+ "parent_measured_ns": 5242555000,
+ "child_reaped_ns": 817559000,
+ "child_measured_ns": 816511665,
+ "child_author_command_ns": 490189000,
+ "phase_ns": {
+  "setup": {
+   "parent": 6029000,
+   "child": 0
+  },
+  "build": {
+   "parent": 238859000,
+   "child": 2058458
+  },
+  "query": {
+   "parent": 4071822000,
+   "child": 688169212
+  },
+  "update": {
+   "parent": 923638000,
+   "child": 126283995
+  },
+  "reset": {
+   "parent": 2207000,
+   "child": 0
+  }
+ },
+ "stats": {
+  "all": {
+   "queries": 66513,
+   "cold": 160,
+   "request_B": 1822724,
+   "reply_B": 20520544,
+   "query_ns": 4759991212,
+   "parent_ns": 4071822000,
+   "child_ns": 688169212
+  },
+  "first": {
+   "queries": 11,
+   "cold": 11,
+   "request_B": 522,
+   "reply_B": 11316,
+   "query_ns": 2342917,
+   "parent_ns": 2103000,
+   "child_ns": 239917
+  },
+  "switch": {
+   "queries": 35654,
+   "cold": 120,
+   "request_B": 1227954,
+   "reply_B": 17364392,
+   "query_ns": 3594238978,
+   "parent_ns": 3088067000,
+   "child_ns": 506171978
+  },
+  "repeat": {
+   "queries": 30609,
+   "cold": 12,
+   "request_B": 581775,
+   "reply_B": 2889485,
+   "query_ns": 1124430435,
+   "parent_ns": 947914000,
+   "child_ns": 176516435
+  },
+  "multi": {
+   "queries": 239,
+   "cold": 17,
+   "request_B": 12473,
+   "reply_B": 255351,
+   "query_ns": 38978882,
+   "parent_ns": 33738000,
+   "child_ns": 5240882
+  }
+ },
+ "raw_author_objects_B": 17853114,
+ "encoded_top_payload_B": 3120523,
+ "native_cache_capacity_B": 0,
+ "native_cache_peak_B": 0,
+ "native_evicted_entries": 0
+}

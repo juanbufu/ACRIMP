@@ -1,0 +1,22 @@
+{
+  "original_repository_commit": "dc94e813fada046e48c48e6e183b9ac81475bf82",
+  "python": "Python 3.14.3 (main, Feb  3 2026, 15:32:20) [Clang 17.0.0 (clang-1700.6.3.2)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "trace_sha256": "49909775315c0acefcee8d00363e7b3b91e6379fa6f834d07dedc9cfe5f2b687",
+  "sha256": {
+    "results/session-recovery/PROTOCOL.md": "99b705067b899467b49068ca71dc68ae8036c399f8c2cf804a3068e8203f3dd9",
+    "results/session-recovery/replay.py": "e29fc9fc2ca12315ddbd14b20eedba1af92ec297a571643aa66f05410da62086",
+    "results/session-recovery/summarize.py": "7e3f734061c87ae42eefeb891e35207b82172eaf6d273220c46223264f923731",
+    "screening/binding_workloads/adaptive_directory.py": "f9d1bc2843c11e47e94153e4ebc845489c467be9e1514e877e2dc29fa4e12246",
+    "screening/binding_workloads/adaptive_fused.py": "f8edfe8d84027dac274c862f49f727de405cf93550550bc16311d48560a1f148",
+    "screening/binding_workloads/compact_audit.py": "744992d76df9bc80cb9656812acdd92e8547b635e3fd0243c0ae5b5e9a25a793",
+    "screening/binding_workloads/fresh72_replay.py": "25ba7d7511b8f350987cee5f9dd32e13d9733d571b614a788c36757aa572df9d",
+    "screening/binding_workloads/hybrid_engine.py": "2eabc8a508a3e855a262d85332bee9368475d5dd3df83cd2a60026de3f35f37b",
+    "screening/binding_workloads/hybrid_farcaster4k.py": "97b8586cb4c09b96f1aad2accc44d59e0bd96274d50c652863ffd07d22260d8a",
+    "screening/binding_workloads/page4k_index.py": "504f49dc14bfd3116f5d49e9d91bdf3ba14c24ede15ca554f44194a28b7505b6",
+    "screening/binding_workloads/paper_pickle_bench.py": "e96684bb5b89b87bdd557bef36a53c293f65564b759b4b6161fc7ed3b5ac14c0",
+    "screening/binding_workloads/rival.py": "820f8c370dea500a1dff3f03563eae215a8f508b019f3526d3aed648d1fef09d",
+    "screening/daily_binding/auth.py": "4fd3b49dc823333474de50138749e802f3eb383b03b803855ad2d65c06002f4a",
+    "screening/daily_binding/replay.py": "cbef2631a922521d489acdbcd1b1e6eebe9679a83b634419cced96efb18393ac"
+  }
+}

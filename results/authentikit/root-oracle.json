@@ -1,0 +1,9 @@
+{
+  "input_sha256": "49909775315c0acefcee8d00363e7b3b91e6379fa6f834d07dedc9cfe5f2b687",
+  "queries": 66513,
+  "updates": 15290,
+  "initial_native_root": "ed25a0208147cb5711073f43159f7b30361266fd0149bd00e5beddacc6214f19",
+  "final_native_root": "5e4bc67f58a5020cb8244b6a6fbc2a7ba2c1f1e0204c7fcc6440aa4ba0a7ee08",
+  "native_roots_answers_sha256": "203059a00984d024f92872c3bbf085467c81b6de236e314774d4a06d5d7b4605",
+  "read_answers_sha256": "f8c3a041b47c881092d3ad40d8a79fbaf4aee7d677452e07d11ff7473838b641"
+}

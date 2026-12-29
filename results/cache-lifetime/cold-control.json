@@ -1,0 +1,37 @@
+{
+  "queries": 66513,
+  "writes": 15290,
+  "initial_members": 194065,
+  "input_sha256": "49909775315c0acefcee8d00363e7b3b91e6379fa6f834d07dedc9cfe5f2b687",
+  "roots_answers_sha256": "5907447fd2adc414c25332cecae9233fc58e3a7641a1b25984b6a7048fafe5dc",
+  "traffic": {
+    "compact-deep": {
+      "request_B": 2399109,
+      "reply_B": 45932033,
+      "wire_B": 48331142
+    },
+    "compact-leaf": {
+      "request_B": 2399109,
+      "reply_B": 45932033,
+      "wire_B": 48331142
+    },
+    "compact-frontier": {
+      "request_B": 2399109,
+      "reply_B": 45932033,
+      "wire_B": 48331142
+    }
+  },
+  "paired_per_query_vs_deep": {
+    "compact-leaf": {
+      "equal_request_and_reply_sizes": 66513
+    },
+    "compact-frontier": {
+      "equal_request_and_reply_sizes": 66513
+    }
+  },
+  "per_query_size_sha256": {
+    "compact-deep": "6652993b9db34dc7d27d20a486e1324d715ac9999394286f3c7fbb2e2533ebd7",
+    "compact-leaf": "6652993b9db34dc7d27d20a486e1324d715ac9999394286f3c7fbb2e2533ebd7",
+    "compact-frontier": "6652993b9db34dc7d27d20a486e1324d715ac9999394286f3c7fbb2e2533ebd7"
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "source_release": "https://github.com/gskril/ens-data/releases/tag/snapshot-2026-10-26",
+  "archive_member": "data/events.csv.gz",
+  "archive_member_sha256": "c100c8da4fbbeaa70dbed794a1040fdaad4886ac757670196171300474cd9d0c",
+  "build_source_commit": "9c28c5d34dc13942a27a9ab91b649a07cf717e95",
+  "previous_blocks": [
+    18010000,
+    18060000
+  ],
+  "holdout_blocks_half_open": [
+    18060000,
+    18110000
+  ],
+  "real_event_columns": [
+    "block_number",
+    "log_index",
+    "transaction_hash",
+    "timestamp",
+    "kind",
+    "labelhash",
+    "expires"
+  ],
+  "target": "latest archived .eth controller registration or renewal expiry, or zero for no earlier archived event",
+  "key_encoding": "20 zero bytes (experimental field namespace), then raw .eth labelhash; wire swaps the two",
+  "value_encoding": "recorded Unix-seconds expiry as a 20-byte unsigned integer",
+  "sample_scope": "all labels updated in the holdout; initial value from pre-holdout archive history",
+  "selected_keys": 14703,
+  "prior_nonzero": 10059,
+  "final_nonzero": 14703,
+  "writes": 14902,
+  "changes": 14902,
+  "event_kinds": {
+    "registration": 6851,
+    "renewal": 8051
+  },
+  "write_transactions": 8612,
+  "blocks_with_writes": 7739,
+  "first_event_block": 18060007,
+  "last_event_block": 18109992,
+  "first_event_time": "1693792955",
+  "last_event_time": "1694397599",
+  "real_bundle_sha256": "90b19b5d441571c4b8328e9c24093ca181f3531b0220a14809f7547074b9728d",
+  "simulation": "all reads synthetic, eight independent clients, recent history size eight",
+  "previous_generator_check": "all archived schedules byte-for-byte match",
+  "schedules_sha256": "7450da3e3e4a4f0e128c97f8f0be0cc3a45f830d888f23f8d78239bb8c9d9e3e",
+  "seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "rates_percent": [
+    0,
+    25,
+    50,
+    75,
+    100
+  ],
+  "reads_per_scenario": 512,
+  "read_columns": [
+    "completed_source_writes",
+    "client_id",
+    "sorted_key_index"
+  ],
+  "scenarios": [
+    {
+      "seed": 101,
+      "rate_percent": 0,
+      "realized_recent_repeats": 0,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 502,
+      "distinct_client_key_pairs": 512,
+      "zero_value_queries": 82,
+      "query_sequence_sha256": "98dab600af70cac6296ca976580d284059b7e05bf37d61adc9e9d8c52b6f3ed5"
+    },
+    {
+      "seed": 101,
+      "rate_percent": 25,
+      "realized_recent_repeats": 126,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 383,
+      "distinct_client_key_pairs": 386,
+      "zero_value_queries": 87,
+      "query_sequence_sha256": "10f02ea26fcd75dbcd4379e7d2689f6e8bba6264ba9c1e9eddc03ae13f812aa6"
+    },
+    {
+      "seed": 101,
+      "rate_percent": 50,
+      "realized_recent_repeats": 252,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 260,
+      "distinct_client_key_pairs": 260,
+      "zero_value_queries": 75,
+      "query_sequence_sha256": "98cf119ab02b594c85b4c66b993c9dad69ced8fe6b8362ad080702ebc9838b82"
+    },
+    {
+      "seed": 101,
+      "rate_percent": 75,
+      "realized_recent_repeats": 378,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 134,
+      "distinct_client_key_pairs": 134,
+      "zero_value_queries": 63,
+      "query_sequence_sha256": "fb4f7205eaad984e9581f9166a143451e7030a04bda4ed9c0ebcf196a45a7d85"
+    },
+    {
+      "seed": 101,
+      "rate_percent": 100,
+      "realized_recent_repeats": 504,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 8,
+      "distinct_client_key_pairs": 8,
+      "zero_value_queries": 14,
+      "query_sequence_sha256": "8b7905444b2615c23ff06e7e92eab5140fee09de7ce737a47e0a55a20b84e2f3"
+    },
+    {
+      "seed": 202,
+      "rate_percent": 0,
+      "realized_recent_repeats": 0,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 509,
+      "distinct_client_key_pairs": 510,
+      "zero_value_queries": 62,
+      "query_sequence_sha256": "b194f1b43255e3d7480f374a63ef260185c6ee56d6b7152096deb6da3f056427"
+    },
+    {
+      "seed": 202,
+      "rate_percent": 25,
+      "realized_recent_repeats": 126,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 382,
+      "distinct_client_key_pairs": 385,
+      "zero_value_queries": 60,
+      "query_sequence_sha256": "61de6b94bb79f0bdcbe4449aefbddf67d11aa01bb7e2f485a335d7f5ee49df21"
+    },
+    {
+      "seed": 202,
+      "rate_percent": 50,
+      "realized_recent_repeats": 252,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 256,
+      "distinct_client_key_pairs": 260,
+      "zero_value_queries": 56,
+      "query_sequence_sha256": "0a8683b2cae24d302c5db21ab4aeda25e950c3f592a0afcc42290f32e3895c41"
+    },
+    {
+      "seed": 202,
+      "rate_percent": 75,
+      "realized_recent_repeats": 378,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 133,
+      "distinct_client_key_pairs": 134,
+      "zero_value_queries": 60,
+      "query_sequence_sha256": "edffa35ba427a75c281c599610e9e03b17fd3d9899c3bec1b6b5919f4d29b35f"
+    },
+    {
+      "seed": 202,
+      "rate_percent": 100,
+      "realized_recent_repeats": 504,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 8,
+      "distinct_client_key_pairs": 8,
+      "zero_value_queries": 8,
+      "query_sequence_sha256": "708bb4ee11ef8507e2dcf5cfbc45d164c9c6b56db21fe65afe5cb23d947ba523"
+    },
+    {
+      "seed": 303,
+      "rate_percent": 0,
+      "realized_recent_repeats": 0,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 505,
+      "distinct_client_key_pairs": 512,
+      "zero_value_queries": 63,
+      "query_sequence_sha256": "add3836993160e625e13794fd3b038ee1f57fa6fe132027d592deaa804cfb256"
+    },
+    {
+      "seed": 303,
+      "rate_percent": 25,
+      "realized_recent_repeats": 126,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 379,
+      "distinct_client_key_pairs": 386,
+      "zero_value_queries": 53,
+      "query_sequence_sha256": "1ee21f06f4edfc99550c82c8e8e48299699dfbbcb68792cff654359869af7fe0"
+    },
+    {
+      "seed": 303,
+      "rate_percent": 50,
+      "realized_recent_repeats": 252,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 260,
+      "distinct_client_key_pairs": 260,
+      "zero_value_queries": 43,
+      "query_sequence_sha256": "751582df31c75504c6ddfcb6d8f2b1cf53efdcb7d7086438b6ca58278489009c"
+    },
+    {
+      "seed": 303,
+      "rate_percent": 75,
+      "realized_recent_repeats": 378,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 134,
+      "distinct_client_key_pairs": 134,
+      "zero_value_queries": 54,
+      "query_sequence_sha256": "8e1b4c4a4742aa61435ea437cfd3491c05c41c163c23e374e3e467548b720d4e"
+    },
+    {
+      "seed": 303,
+      "rate_percent": 100,
+      "realized_recent_repeats": 504,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 8,
+      "distinct_client_key_pairs": 8,
+      "zero_value_queries": 42,
+      "query_sequence_sha256": "2c50f127e0058d5cff3103317cd0f4748e5ddae19f0f0ae2e994b2d93f410c76"
+    },
+    {
+      "seed": 404,
+      "rate_percent": 0,
+      "realized_recent_repeats": 0,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 508,
+      "distinct_client_key_pairs": 512,
+      "zero_value_queries": 71,
+      "query_sequence_sha256": "4f895f72b779618102b58ad08ce03deb5634941b6cdef62fe9d1cb248e9d971b"
+    },
+    {
+      "seed": 404,
+      "rate_percent": 25,
+      "realized_recent_repeats": 126,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 383,
+      "distinct_client_key_pairs": 386,
+      "zero_value_queries": 70,
+      "query_sequence_sha256": "2cb0f07aa23559c88f24adc1e660997fe2f7d4204307eb537fcae51fbe58228c"
+    },
+    {
+      "seed": 404,
+      "rate_percent": 50,
+      "realized_recent_repeats": 252,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 259,
+      "distinct_client_key_pairs": 260,
+      "zero_value_queries": 52,
+      "query_sequence_sha256": "5a5a271f6fa50feb39e8c61c6cba14a550d8364ebcf439a785a435d4bbcfa847"
+    },
+    {
+      "seed": 404,
+      "rate_percent": 75,
+      "realized_recent_repeats": 378,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 134,
+      "distinct_client_key_pairs": 134,
+      "zero_value_queries": 55,
+      "query_sequence_sha256": "57155c10e87cfe0632ba1ca85dafee0563a6da81f558a5f0d5aefc28f4dcfe66"
+    },
+    {
+      "seed": 404,
+      "rate_percent": 100,
+      "realized_recent_repeats": 504,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 8,
+      "distinct_client_key_pairs": 8,
+      "zero_value_queries": 30,
+      "query_sequence_sha256": "cb107d286a880fb8bad0067786351dc179d92c16b1ef0328653a011c6aa1ad61"
+    },
+    {
+      "seed": 505,
+      "rate_percent": 0,
+      "realized_recent_repeats": 0,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 504,
+      "distinct_client_key_pairs": 512,
+      "zero_value_queries": 71,
+      "query_sequence_sha256": "ea7503970e9b705e0af6d4db901e01ad8cf59903406612cb4bb0fb93fef0c2d6"
+    },
+    {
+      "seed": 505,
+      "rate_percent": 25,
+      "realized_recent_repeats": 126,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 383,
+      "distinct_client_key_pairs": 386,
+      "zero_value_queries": 71,
+      "query_sequence_sha256": "d2ab4b1fbd8d55078bc91ee89ead51c3db0c2939e1fbae1eafabfa6688497b4e"
+    },
+    {
+      "seed": 505,
+      "rate_percent": 50,
+      "realized_recent_repeats": 252,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 259,
+      "distinct_client_key_pairs": 260,
+      "zero_value_queries": 96,
+      "query_sequence_sha256": "53dcc9bb2148c41821478fee56140c23d202c17044a4fc7c98c6a656f8817aa7"
+    },
+    {
+      "seed": 505,
+      "rate_percent": 75,
+      "realized_recent_repeats": 378,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 133,
+      "distinct_client_key_pairs": 134,
+      "zero_value_queries": 70,
+      "query_sequence_sha256": "2db6d263ff1434f15238040c2368ccbec15f70f490a29acfc67182a42ba04024"
+    },
+    {
+      "seed": 505,
+      "rate_percent": 100,
+      "realized_recent_repeats": 504,
+      "eligible_queries": 504,
+      "distinct_queries_across_clients": 8,
+      "distinct_client_key_pairs": 8,
+      "zero_value_queries": 38,
+      "query_sequence_sha256": "1b9b312628aa73549f20ef9129e441d6687285ed3ad951d30334a7d3ef6616d0"
+    }
+  ]
+}

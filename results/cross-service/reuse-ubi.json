@@ -1,0 +1,41 @@
+{
+  "scenario": "ubi",
+  "selected_internal_nodes": 0,
+  "direct_reuse_before_invalidation": 0,
+  "direct_reuse_across_different_keys": 0,
+  "directly_reusing_queries": 0,
+  "first_reuse_by_stratum": {},
+  "by_group": {
+    "all": {
+      "queries": 20,
+      "deep_B": 9500,
+      "leaf_B": 9500,
+      "gross_saved_B": 0,
+      "gross_extra_B": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 20
+    },
+    "first": {
+      "queries": 1,
+      "deep_B": 656,
+      "leaf_B": 656,
+      "gross_saved_B": 0,
+      "gross_extra_B": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 1
+    },
+    "switch": {
+      "queries": 19,
+      "deep_B": 8844,
+      "leaf_B": 8844,
+      "gross_saved_B": 0,
+      "gross_extra_B": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 19
+    }
+  },
+  "examples": []
+}

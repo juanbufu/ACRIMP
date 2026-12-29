@@ -1,0 +1,9 @@
+arm,scope,queries,anchor_stops,side_replacements,queries_with_anchor,queries_with_side_replacement
+kim-ancestor,all,66513,3654,0,3652,0
+kim-ancestor,switch,35654,3635,0,3635,0
+kim-ancestor,service,33784,1649,0,1649,0
+kim-ancestor,service-switch,3590,1649,0,1649,0
+kim-ancestor-side,all,66513,2902,27560,2901,27537
+kim-ancestor-side,switch,35654,2888,27383,2888,27383
+kim-ancestor-side,service,33784,1407,1715,1407,1715
+kim-ancestor-side,service-switch,3590,1407,1708,1407,1708

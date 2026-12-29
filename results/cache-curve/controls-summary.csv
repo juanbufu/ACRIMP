@@ -1,0 +1,97 @@
+workload,budget_KiB,arm,status,reason,initial_cache_B,wire_B,peak_B,request_B,reply_B,queries,sessions,updates,fetches,page_evictions,reps,total_cpu_s,matched_archive_reads,truth_sha256
+farcaster,64,cached-points,infeasible,fixed client arrays exceed cap,279324,,,,,,,,,,,,,
+farcaster,64,compact-cache,infeasible,fixed client arrays exceed cap,471545,,,,,,,,,,,,,
+farcaster,64,compact-leaf,infeasible,fixed client arrays exceed cap,316691,,,,,,,,,,,,,
+farcaster,64,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,44996046,0,2066176,42929870,60634,25,14246,0,0,3,5.127123,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,128,cached-points,infeasible,fixed client arrays exceed cap,279324,,,,,,,,,,,,,
+farcaster,128,compact-cache,infeasible,fixed client arrays exceed cap,471545,,,,,,,,,,,,,
+farcaster,128,compact-leaf,infeasible,fixed client arrays exceed cap,316691,,,,,,,,,,,,,
+farcaster,128,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,44996046,0,2066176,42929870,60634,25,14246,0,0,3,5.127123,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,256,cached-points,infeasible,fixed client arrays exceed cap,279324,,,,,,,,,,,,,
+farcaster,256,compact-cache,infeasible,fixed client arrays exceed cap,471545,,,,,,,,,,,,,
+farcaster,256,compact-leaf,infeasible,fixed client arrays exceed cap,316691,,,,,,,,,,,,,
+farcaster,256,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,44996046,0,2066176,42929870,60634,25,14246,0,0,3,5.127123,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,384,cached-points,measured,,279324,24696354,279324,1659931,23036423,60634,25,14246,0,0,3,6.090502,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,384,compact-cache,infeasible,fixed client arrays exceed cap,471545,,,,,,,,,,,,,
+farcaster,384,compact-leaf,measured,,316691,19530739,316691,1659931,17870808,60634,25,14246,0,0,3,7.280814,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,384,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,44996046,0,2066176,42929870,60634,25,14246,0,0,3,5.127123,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,512,cached-points,measured,,279324,24696354,279324,1659931,23036423,60634,25,14246,0,0,3,5.183226,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,512,compact-cache,measured,,471545,71905286,524282,1474927,70430359,60634,25,14246,30073,29486,3,6.955549,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,512,compact-leaf,measured,,316691,19530739,316691,1659931,17870808,60634,25,14246,0,0,3,5.990573,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,512,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,44996046,0,2066176,42929870,60634,25,14246,0,0,3,5.127123,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,1024,cached-points,measured,,279324,24696354,279324,1659931,23036423,60634,25,14246,0,0,3,5.622899,60634,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,1024,compact-cache,measured,,471545,71590717,1048576,1540623,70050094,60634,25,14246,29874,26388,3,7.531192,60634,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,1024,compact-leaf,measured,,316691,19530739,316691,1659931,17870808,60634,25,14246,0,0,3,6.449823,60634,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,1024,fresh-points,measured,,0,44996046,0,2066176,42929870,60634,25,14246,0,0,3,5.127123,60634,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,4096,cached-points,measured,,279324,24696354,279324,1659931,23036423,60634,25,14246,0,0,3,4.743178,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,4096,compact-cache,measured,,471545,70934270,4194304,1878447,69055823,60634,25,14246,29358,12574,3,6.323715,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,4096,compact-leaf,measured,,316691,19530739,316691,1659931,17870808,60634,25,14246,0,0,3,5.492372,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,4096,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,44996046,0,2066176,42929870,60634,25,14246,0,0,3,5.127123,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,32768,cached-points,measured,,279324,24696354,279324,1659931,23036423,60634,25,14246,0,0,3,4.688477,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,32768,compact-cache,measured,,471545,70621737,8256406,2148079,68473658,60634,25,14246,29052,0,3,6.210591,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,32768,compact-leaf,measured,,316691,19530739,316691,1659931,17870808,60634,25,14246,0,0,3,5.436136,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+farcaster,32768,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,44996046,0,2066176,42929870,60634,25,14246,0,0,3,5.127123,0,89e28c333382d780f1730a80573e836d4fb8f19bed7ee7ab856862114ab404ec
+usdc-caller,64,cached-points,infeasible,fixed client arrays exceed cap,279324,,,,,,,,,,,,,
+usdc-caller,64,compact-cache,infeasible,fixed client arrays exceed cap,471545,,,,,,,,,,,,,
+usdc-caller,64,compact-leaf,infeasible,fixed client arrays exceed cap,316691,,,,,,,,,,,,,
+usdc-caller,64,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,11271680,0,692036,10579644,20354,1,126,0,0,3,0.93124,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,128,cached-points,infeasible,fixed client arrays exceed cap,279324,,,,,,,,,,,,,
+usdc-caller,128,compact-cache,infeasible,fixed client arrays exceed cap,471545,,,,,,,,,,,,,
+usdc-caller,128,compact-leaf,infeasible,fixed client arrays exceed cap,316691,,,,,,,,,,,,,
+usdc-caller,128,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,11271680,0,692036,10579644,20354,1,126,0,0,3,0.93124,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,256,cached-points,infeasible,fixed client arrays exceed cap,279324,,,,,,,,,,,,,
+usdc-caller,256,compact-cache,infeasible,fixed client arrays exceed cap,471545,,,,,,,,,,,,,
+usdc-caller,256,compact-leaf,infeasible,fixed client arrays exceed cap,316691,,,,,,,,,,,,,
+usdc-caller,256,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,11271680,0,692036,10579644,20354,1,126,0,0,3,0.93124,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,384,cached-points,measured,,279324,4510933,279324,703657,3807276,20354,1,126,0,0,3,1.384826,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,384,compact-cache,infeasible,fixed client arrays exceed cap,471545,,,,,,,,,,,,,
+usdc-caller,384,compact-leaf,measured,,316691,3505073,316691,703657,2801416,20354,1,126,0,0,3,1.658328,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,384,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,11271680,0,692036,10579644,20354,1,126,0,0,3,0.93124,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,512,cached-points,measured,,279324,4510933,279324,703657,3807276,20354,1,126,0,0,3,1.486651,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,512,compact-cache,measured,,471545,3229681,524288,421621,2808060,20354,1,126,11773,10287,3,0.970269,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,512,compact-leaf,measured,,316691,3505073,316691,703657,2801416,20354,1,126,0,0,3,1.747557,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,512,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,11271680,0,692036,10579644,20354,1,126,0,0,3,0.93124,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,1024,cached-points,measured,,279324,4510933,279324,703657,3807276,20354,1,126,0,0,3,1.444729,20354,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,1024,compact-cache,measured,,471545,3017124,614203,720913,2296211,20354,1,126,4058,0,3,0.736405,20354,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,1024,compact-leaf,measured,,316691,3505073,316691,703657,2801416,20354,1,126,0,0,3,1.685018,20354,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,1024,fresh-points,measured,,0,11271680,0,692036,10579644,20354,1,126,0,0,3,0.93124,20354,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,4096,cached-points,measured,,279324,4510933,279324,703657,3807276,20354,1,126,0,0,3,1.368996,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,4096,compact-cache,measured,,471545,3017124,614203,720913,2296211,20354,1,126,4058,0,3,0.675442,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,4096,compact-leaf,measured,,316691,3505073,316691,703657,2801416,20354,1,126,0,0,3,1.606745,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,4096,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,11271680,0,692036,10579644,20354,1,126,0,0,3,0.93124,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,32768,cached-points,measured,,279324,4510933,279324,703657,3807276,20354,1,126,0,0,3,1.32358,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,32768,compact-cache,measured,,471545,3017124,614203,720913,2296211,20354,1,126,4058,0,3,0.655331,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,32768,compact-leaf,measured,,316691,3505073,316691,703657,2801416,20354,1,126,0,0,3,1.555143,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-caller,32768,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,11271680,0,692036,10579644,20354,1,126,0,0,3,0.93124,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,64,cached-points,infeasible,fixed client arrays exceed cap,279324,,,,,,,,,,,,,
+usdc-payer,64,compact-cache,infeasible,fixed client arrays exceed cap,471545,,,,,,,,,,,,,
+usdc-payer,64,compact-leaf,infeasible,fixed client arrays exceed cap,316691,,,,,,,,,,,,,
+usdc-payer,64,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,11271680,0,692036,10579644,20354,137,126,0,0,3,0.918869,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,128,cached-points,infeasible,fixed client arrays exceed cap,279324,,,,,,,,,,,,,
+usdc-payer,128,compact-cache,infeasible,fixed client arrays exceed cap,471545,,,,,,,,,,,,,
+usdc-payer,128,compact-leaf,infeasible,fixed client arrays exceed cap,316691,,,,,,,,,,,,,
+usdc-payer,128,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,11271680,0,692036,10579644,20354,137,126,0,0,3,0.918869,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,256,cached-points,infeasible,fixed client arrays exceed cap,279324,,,,,,,,,,,,,
+usdc-payer,256,compact-cache,infeasible,fixed client arrays exceed cap,471545,,,,,,,,,,,,,
+usdc-payer,256,compact-leaf,infeasible,fixed client arrays exceed cap,316691,,,,,,,,,,,,,
+usdc-payer,256,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,11271680,0,692036,10579644,20354,137,126,0,0,3,0.918869,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,384,cached-points,measured,,279324,5225582,279324,668620,4556962,20354,137,126,0,0,3,1.324359,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,384,compact-cache,infeasible,fixed client arrays exceed cap,471545,,,,,,,,,,,,,
+usdc-payer,384,compact-leaf,measured,,316691,4196250,316691,668620,3527630,20354,137,126,0,0,3,1.68336,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,384,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,11271680,0,692036,10579644,20354,137,126,0,0,3,0.918869,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,512,cached-points,measured,,279324,5225582,279324,668620,4556962,20354,137,126,0,0,3,1.41894,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,512,compact-cache,measured,,471545,4138589,524288,408817,3729772,20354,137,126,13062,4941,3,1.043217,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,512,compact-leaf,measured,,316691,4196250,316691,668620,3527630,20354,137,126,0,0,3,1.775194,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,512,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,11271680,0,692036,10579644,20354,137,126,0,0,3,0.918869,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,1024,cached-points,measured,,279324,5225582,279324,668620,4556962,20354,137,126,0,0,3,1.359221,20354,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,1024,compact-cache,measured,,471545,3964218,601406,446160,3518058,20354,137,126,10308,0,3,0.919412,20354,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,1024,compact-leaf,measured,,316691,4196250,316691,668620,3527630,20354,137,126,0,0,3,1.682316,20354,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,1024,fresh-points,measured,,0,11271680,0,692036,10579644,20354,137,126,0,0,3,0.918869,20354,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,4096,cached-points,measured,,279324,5225582,279324,668620,4556962,20354,137,126,0,0,3,1.310999,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,4096,compact-cache,measured,,471545,3964218,601406,446160,3518058,20354,137,126,10308,0,3,0.857968,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,4096,compact-leaf,measured,,316691,4196250,316691,668620,3527630,20354,137,126,0,0,3,1.64402,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,4096,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,11271680,0,692036,10579644,20354,137,126,0,0,3,0.918869,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,32768,cached-points,measured,,279324,5225582,279324,668620,4556962,20354,137,126,0,0,3,1.24684,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,32768,compact-cache,measured,,471545,3964218,601406,446160,3518058,20354,137,126,10308,0,3,0.814855,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,32768,compact-leaf,measured,,316691,4196250,316691,668620,3527630,20354,137,126,0,0,3,1.558751,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa
+usdc-payer,32768,fresh-points,budget-independent,measured at 1 MiB; stateless code has no per-session stores,0,11271680,0,692036,10579644,20354,137,126,0,0,3,0.918869,0,0cb6826452029b04b4b893744e298e11262b9436cbbc41e01e458021abb9d3aa

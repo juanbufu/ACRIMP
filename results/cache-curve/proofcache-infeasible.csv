@@ -1,0 +1,4 @@
+budget_B,required_initial_B,verified_exception
+65536,316947,deep cache exceeds budget
+131072,316947,deep cache exceeds budget
+262144,316947,deep cache exceeds budget

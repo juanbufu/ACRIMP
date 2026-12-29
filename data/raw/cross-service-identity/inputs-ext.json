@@ -1,0 +1,35 @@
+{
+  "block_start": 13420000,
+  "block_end_exclusive": 13600000,
+  "start_utc": "2021-10-15T02:28:49+00:00",
+  "last_included_utc": "2021-11-12T07:31:05+00:00",
+  "initial_members": 8142,
+  "final_members": 8624,
+  "full_registry": true,
+  "all_known_submissions_end": 10184,
+  "natural_expiries": 0,
+  "archive_final_checked_addresses": 7002,
+  "distinct_query_targets": 6252,
+  "queries": 6942,
+  "parts": {
+    "first": 1,
+    "switch": 6933,
+    "repeat": 8
+  },
+  "counts": {
+    "checked_submission_slot_diffs": 3940,
+    "write_then_read_same_transaction": 492,
+    "write_groups": 503,
+    "key_writes": 516,
+    "all_ubi_registry_reads": 8643,
+    "present_reads": 6921,
+    "uncommitted_calls": 1701,
+    "uncommitted_output_true": 1697,
+    "uncommitted_output_missing": 1,
+    "uncommitted_output_false": 3
+  },
+  "first_block_hash": "0x30cfd28165d93d7477afd1bbea0b781b447fd5ccaa9d654489f66deee8c87573",
+  "last_block_hash": "0x1d230d8b48abfe870d774c846a38805cc69fc1cac30782181450d11a745589b7",
+  "read_answers_sha256": "97d9d5e629a6c9e23a0592eccc572905a8e424d42836ff08fcd9248ae275a958",
+  "uncompressed_input_sha256": "b2d71eb0755c176b3148928dc8d688e33c6853ca0da03a6113a2788fb2b6b516"
+}

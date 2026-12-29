@@ -1,0 +1,15 @@
+{
+  "from_block": 23479244,
+  "to_block": 24136052,
+  "spans": 83,
+  "events": 126,
+  "changed": 88,
+  "initial": 250,
+  "final": 330,
+  "provider_set": [
+    "https://eth.api.pocket.network",
+    "https://ethereum.public.blockpi.network/v1/rpc/public",
+    "https://mainnet.gateway.tenderly.co",
+    "https://rpc.mevblocker.io"
+  ]
+}

@@ -1,0 +1,9 @@
+ordinal1,arm,request_B,reply_B,point_B,directory_B,directory_nodes_on_wire,total_B
+3630,compact-deep,36,732,373,273,282 140 71 34 16 9 10 3,768
+3630,compact-leaf,36,718,373,259,282 140 71 34 16 9 5 3,754
+3630,pickle-demand,36,718,373,259,282 140 71 34 16 9 5 3,754
+3630,miller-both-side,36,716,373,257,3 5 9 16 34 71 140 282,752
+3636,compact-deep,19,117,0,35,22,136
+3636,compact-leaf,19,149,0,67,22 10,168
+3636,pickle-demand,19,149,0,67,22 10,168
+3636,miller-both-side,19,181,0,99,10 22 23,200

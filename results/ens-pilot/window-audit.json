@@ -1,0 +1,55 @@
+{
+  "accepted_union_keys_compared_at_end": 5716,
+  "accepted_transactions_with_reads": 39,
+  "keys_with_real_address_changes": 5684,
+  "confirmed_write_types": {
+    "set_from_zero": 5197,
+    "changed_nonzero": 520,
+    "clear_to_zero": 117,
+    "same_value": 4
+  },
+  "distinct_transaction_senders_on_reads": 37,
+  "distinct_transaction_senders_by_direct_caller": {
+    "0xa3b31028893c20beaa882d1508fe423aca4a70e5": 37
+  },
+  "independent_raw_logs_matched": 11806,
+  "sqd": {
+    "requests": 13,
+    "status_counts": {
+      "403": 1,
+      "200": 6,
+      "529": 6
+    },
+    "indicated_retry_seconds": [
+      10
+    ],
+    "minimum_next_request_gap_after_429_or_529_s": 60.250071,
+    "minimum_reported_remaining": null,
+    "advertised_limits": []
+  },
+  "archive": {
+    "requests": 56,
+    "status_counts": {
+      "200": 55,
+      "429": 1
+    },
+    "indicated_retry_seconds": [],
+    "minimum_next_request_gap_after_429_or_529_s": 60.536496,
+    "minimum_reported_remaining": 16,
+    "advertised_limits": [
+      "20"
+    ]
+  },
+  "cryptohouse": {
+    "requests": 57,
+    "status_counts": {
+      "500": 2,
+      "408": 1,
+      "200": 54
+    },
+    "indicated_retry_seconds": [],
+    "minimum_next_request_gap_after_429_or_529_s": null,
+    "minimum_reported_remaining": null,
+    "advertised_limits": []
+  }
+}

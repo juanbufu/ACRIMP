@@ -1,0 +1,5 @@
+workload,effect,baseline,method,baseline_B,method_B,net_saved_B,saved_pct,request_saved_B,reply_saved_B,wins,losses,ties,paired_extra_cpu_s
+usdc-payer,batch sharing,paths,batch,10294688,10294688,0,0.0,0,0,0,0,20354,-0.021356
+usdc-payer,cold cache protocol,batch,batch-cache-cold,10294688,10355750,-61062,-0.593141,0,-61062,0,20354,0,
+usdc-payer,cross-query history,batch-cache-cold,batch-cache,10355750,3766609,6589141,63.627849,64124,6525017,20202,0,152,
+usdc-payer,frozen local algorithm,batch-cache,compact-deep,3766609,4186993,-420384,-11.160808,-20354,-400030,539,19815,0,0.129406

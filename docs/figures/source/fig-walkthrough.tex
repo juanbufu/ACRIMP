@@ -1,0 +1,258 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+
+% Strictly unified 3-color academic palette (Blue = Sent/Computed, Green = Valid Cache, Slate = Stale/Structure)
+\definecolor{pubBlue}{RGB}{29,78,216}
+\definecolor{pubFill}{RGB}{239,246,255}
+\definecolor{validGreen}{RGB}{21,128,61}
+\definecolor{validFill}{RGB}{236,253,245}
+\definecolor{staleGray}{RGB}{100,116,139}
+\definecolor{staleFill}{RGB}{241,245,249}
+\definecolor{untrustRed}{RGB}{185,28,28}
+\definecolor{untrustFill}{RGB}{254,242,242}
+\definecolor{inkDark}{RGB}{15,23,42}
+\definecolor{borderSlate}{RGB}{203,213,225}
+
+\begin{document}
+\begin{tikzpicture}[
+  font=\footnotesize\sffamily,
+  >=Stealth,
+  tnode/.style={
+    circle,
+    minimum size=0.60cm,
+    inner sep=0pt,
+    font=\footnotesize\bfseries\sffamily,
+    line width=0.95pt
+  },
+  valid/.style={tnode, draw=validGreen, fill=validFill, text=validGreen},
+  stale/.style={tnode, draw=staleGray, fill=staleFill, dashed, text=staleGray},
+  sent/.style={tnode, draw=pubBlue, fill=pubBlue, text=white, line width=1.05pt},
+  reconst/.style={tnode, draw=pubBlue, fill=pubFill, text=pubBlue, line width=1.0pt},
+  neutral/.style={tnode, draw=borderSlate, fill=white, text=staleGray, line width=0.8pt},
+  tedge/.style={line width=0.85pt, draw=staleGray!75},
+  foldedge/.style={->, dashed, line width=0.95pt, draw=pubBlue},
+  pill/.style={
+    font=\scriptsize\sffamily,
+    rounded corners=2pt,
+    inner xsep=3pt,
+    inner ysep=1.2pt,
+    align=center
+  }
+]
+
+% ============================================================
+% 1. TOP LEGEND STRIP (5 unified items across 18.9 cm)
+% ============================================================
+\node[draw=borderSlate, fill=staleFill!60, rounded corners=3pt, minimum width=18.9cm, minimum height=0.68cm]
+  (legendbox) at (9.45, 12.25) {};
+
+\node[valid, minimum size=0.38cm, font=\tiny\bfseries] (l1) at (1.15, 12.25) {};
+\node[right=3pt of l1, font=\scriptsize\sffamily, text=inkDark] {Cached (valid)};
+
+\node[stale, minimum size=0.38cm, font=\tiny\bfseries] (l2) at (4.50, 12.25) {};
+\node[right=3pt of l2, font=\scriptsize\sffamily, text=inkDark] {Cached (stale)};
+
+\node[sent, minimum size=0.38cm, font=\tiny\bfseries] (l3) at (7.85, 12.25) {};
+\node[right=3pt of l3, font=\scriptsize\sffamily, text=inkDark] {Sent (32\,B)};
+
+\node[reconst, minimum size=0.38cm, font=\tiny\bfseries] (l4) at (10.85, 12.25) {};
+\node[right=3pt of l4, font=\scriptsize\sffamily, text=inkDark] {Computed / reconstructed};
+
+\draw[foldedge] (15.15, 12.25) -- (15.75, 12.25);
+\node[font=\scriptsize\sffamily, text=pubBlue, anchor=west] at (15.85, 12.25) {Local hash fold};
+
+% ============================================================
+% 2. COLUMN HEADERS (uniform style)
+% ============================================================
+\node[draw=borderSlate, fill=staleFill, rounded corners=2.5pt, minimum width=9.20cm, minimum height=0.56cm,
+      font=\footnotesize\bfseries\sffamily, text=inkDark]
+  at (4.60, 11.45) {Strong Simple-Leaf Control {\normalfont\scriptsize (adopts descendant only at leaf)}};
+
+\node[draw=borderSlate, fill=staleFill, rounded corners=2.5pt, minimum width=9.20cm, minimum height=0.56cm,
+      font=\footnotesize\bfseries\sffamily, text=inkDark]
+  at (14.30, 11.45) {ACRIMP (Ours) {\normalfont\scriptsize (allows stopping at an internal node)}};
+
+% ============================================================
+% SHARED SUBTREE COORDINATE & UNIFORM SKELETON MACRO
+% ============================================================
+\newcommand{\subtreeBase}[1]{%
+  \coordinate (p2)  at ($(#1)+(4.45, 4.18)$);
+  \coordinate (p5)  at ($(#1)+(4.45, 3.68)$);
+  \coordinate (p10) at ($(#1)+(2.20, 2.52)$);
+  \coordinate (p11) at ($(#1)+(6.55, 2.52)$);
+  \coordinate (p20) at ($(#1)+(1.35, 1.38)$);
+  \coordinate (p21) at ($(#1)+(3.05, 1.38)$);
+  \coordinate (p22) at ($(#1)+(5.65, 1.38)$);
+  \coordinate (p23) at ($(#1)+(7.45, 1.38)$);
+  \draw[tedge] (p5)--(p2) (p5)--(p10) (p5)--(p11) (p10)--(p20) (p10)--(p21) (p11)--(p22) (p11)--(p23);
+  \node[font=\tiny\sffamily, text=staleGray, anchor=west] at ($(p2)+(0.08,-0.10)$) {to parent 2};
+}
+
+% ============================================================
+% ROW 1: QUERY 3,630
+% ============================================================
+% --- Panel (a): Strong Simple-Leaf at Query 3,630 ---
+\coordinate (O1) at (0.0, 6.00);
+\draw[draw=borderSlate, fill=white, rounded corners=3pt, line width=0.8pt]
+  (O1) rectangle ++(9.20, 5.05);
+\node[font=\footnotesize\bfseries\sffamily, text=inkDark, anchor=west]
+  at ($(O1)+(0.22, 4.72)$) {(a) Strong Simple-Leaf at Query 3,630};
+\node[pill, fill=staleFill, text=staleGray, anchor=east]
+  at ($(O1)+(8.98, 4.72)$) {Side branch 5 required};
+
+\subtreeBase{O1}
+
+% Failed descent annotation along 5 -> 10
+\draw[->, dashed, line width=0.9pt, draw=staleGray]
+  ($(p5)+(-0.65,-0.16)$) -- ($(p10)+(-0.22,0.52)$);
+\node[text=untrustRed, font=\small\bfseries] at ($(p10)+(-0.42, 0.36)$) {$\times$};
+\node[pill, draw=untrustRed!45, fill=untrustFill!65, text=untrustRed, anchor=east]
+  at ($(p10)+(-0.40, -0.02)$) {20, 21 stale:\\no leaf path\\$\Rightarrow$ send $D[5]$};
+
+\node[sent]    (a5)  at (p5)  {5};
+\node[stale]   (a10) at (p10) {10};
+\node[valid]   (a11) at (p11) {11};
+\node[stale]   (a20) at (p20) {20};
+\node[stale]   (a21) at (p21) {21};
+\node[neutral] (a22) at (p22) {22};
+\node[neutral] (a23) at (p23) {23};
+
+\node[pill, draw=pubBlue, fill=pubFill, text=pubBlue, right=6pt of a5] {\textbf{send $D[5]$}};
+\node[pill, draw=validGreen!60, fill=validFill, text=validGreen, right=5pt of a11] {valid};
+
+\node[fill=staleFill, draw=borderSlate, rounded corners=2pt, minimum width=8.76cm, minimum height=0.52cm,
+      font=\scriptsize\sffamily, text=inkDark]
+  at ($(O1)+(4.60, 0.42)$) {Transmits $D[5]$ (754\,B total) \quad$\vert$\quad Node \textbf{10 remains stale}};
+
+% --- Panel (b): ACRIMP at Query 3,630 ---
+\coordinate (O2) at (9.70, 6.00);
+\draw[draw=borderSlate, fill=white, rounded corners=3pt, line width=0.8pt]
+  (O2) rectangle ++(9.20, 5.05);
+\node[font=\footnotesize\bfseries\sffamily, text=inkDark, anchor=west]
+  at ($(O2)+(0.22, 4.72)$) {(b) ACRIMP at Query 3,630};
+\node[pill, fill=staleFill, text=staleGray, anchor=east]
+  at ($(O2)+(8.98, 4.72)$) {Identical initial cache};
+
+\subtreeBase{O2}
+
+% Descent arrow 5 -> 10
+\draw[->, line width=0.95pt, draw=pubBlue]
+  ($(p5)+(-0.65,-0.16)$) -- ($(p10)+(-0.28,0.52)$);
+\node[pill, fill=white, fill opacity=0.92, text opacity=1, text=pubBlue, anchor=east]
+  at ($(p5)+(-1.05, -0.15)$) {11 valid: descend};
+
+\node[reconst] (b5)  at (p5)  {5};
+\node[sent]    (b10) at (p10) {10};
+\node[valid]   (b11) at (p11) {11};
+\node[stale]   (b20) at (p20) {20};
+\node[stale]   (b21) at (p21) {21};
+\node[neutral] (b22) at (p22) {22};
+\node[neutral] (b23) at (p23) {23};
+
+% Local reconstruction arrows 10, 11 -> 5 (drawn after nodes so arrowheads hit circle rim)
+\draw[foldedge] (b10) to[bend right=15] (b5);
+\draw[foldedge] (b11) to[bend left=15] (b5);
+
+\node[pill, draw=pubBlue!50, fill=pubFill, text=pubBlue, right=7pt of b5]
+  {$D[5] = H(D[10], D[11])$};
+
+\node[pill, draw=pubBlue, fill=pubFill, text=pubBlue, left=6pt of b10]
+  {\textbf{send $D[10]$}};
+
+\draw[line width=1.4pt, draw=pubBlue] ($(p10)+(-0.40,-0.40)$) -- ($(p10)+(0.40,-0.40)$);
+\node[pill, fill=pubFill!85, text=pubBlue] at ($(p10)+(0, -0.75)$) {20, 21 stale:\\stop here};
+
+\node[pill, draw=validGreen!60, fill=validFill, text=validGreen, right=5pt of b11] {valid};
+
+\node[fill=staleFill, draw=borderSlate, rounded corners=2pt, minimum width=8.76cm, minimum height=0.52cm,
+      font=\scriptsize\sffamily, text=inkDark]
+  at ($(O2)+(4.60, 0.42)$) {Transmits $D[10]$ (768\,B, $+14$\,B pos.) \quad$\vert$\quad \textbf{Retains $D[10]$ in cache}};
+
+% ============================================================
+% MIDDLE EVENT BANNER (calm unified slate-blue bar)
+% ============================================================
+\node[draw=pubBlue!35, fill=staleFill!85, rounded corners=2.5pt, minimum width=18.9cm, minimum height=0.56cm,
+      font=\scriptsize\sffamily, text=inkDark]
+  at (9.45, 5.52) {
+    \textcolor{pubBlue}{\textbf{Intervening write before Query 3,636:}} updates subtree \textbf{22} (child of 11), invalidating \textbf{11} and \textbf{5}; opposite subtree \textbf{10} remains untouched.
+  };
+
+% ============================================================
+% ROW 2: QUERY 3,636
+% ============================================================
+% --- Panel (c): Strong Simple-Leaf at Query 3,636 ---
+\coordinate (O3) at (0.0, 0.0);
+\draw[draw=borderSlate, fill=white, rounded corners=3pt, line width=0.8pt]
+  (O3) rectangle ++(9.20, 5.05);
+\node[font=\footnotesize\bfseries\sffamily, text=inkDark, anchor=west]
+  at ($(O3)+(0.22, 4.72)$) {(c) Strong Simple-Leaf at Query 3,636};
+\node[pill, fill=staleFill, text=staleGray, anchor=east]
+  at ($(O3)+(8.98, 4.72)$) {Needs siblings 22 \& 10};
+
+\subtreeBase{O3}
+
+\node[reconst] (c5)  at (p5)  {5};
+\node[sent]    (c10) at (p10) {10};
+\node[reconst] (c11) at (p11) {11};
+\node[stale]   (c20) at (p20) {20};
+\node[stale]   (c21) at (p21) {21};
+\node[sent]    (c22) at (p22) {22};
+\node[reconst] (c23) at (p23) {23};
+
+% Symmetric local hash folds matching Panel (b)
+\draw[foldedge] (c22) to[bend right=15] (c11);
+\draw[foldedge] (c23) to[bend left=15]  (c11);
+\draw[foldedge] (c10) to[bend right=15] (c5);
+\draw[foldedge] (c11) to[bend left=15]  (c5);
+
+\node[pill, draw=pubBlue, fill=pubFill, text=pubBlue, left=6pt of c10]
+  {\textbf{send $D[10]$}\\(still stale)};
+\node[pill, draw=pubBlue, fill=pubFill, text=pubBlue, left=5pt of c22]
+  {\textbf{send $D[22]$}\\(updated)};
+\node[pill, text=pubBlue, right=5pt of c23, align=left]
+  {from\\leaf 370};
+
+\node[fill=staleFill, draw=borderSlate, rounded corners=2pt, minimum width=8.76cm, minimum height=0.52cm,
+      font=\scriptsize\sffamily, text=inkDark]
+  at ($(O3)+(4.60, 0.42)$) {Must send $D[22] + D[10]$ (168\,B) \quad$\vert$\quad Pair total: \textbf{922\,B}};
+
+% --- Panel (d): ACRIMP at Query 3,636 ---
+\coordinate (O4) at (9.70, 0.0);
+\draw[draw=borderSlate, fill=white, rounded corners=3pt, line width=0.8pt]
+  (O4) rectangle ++(9.20, 5.05);
+\node[font=\footnotesize\bfseries\sffamily, text=inkDark, anchor=west]
+  at ($(O4)+(0.22, 4.72)$) {(d) ACRIMP at Query 3,636};
+\node[pill, fill=staleFill, text=staleGray, anchor=east]
+  at ($(O4)+(8.98, 4.72)$) {Reuses $D[10]$ from Q3,630};
+
+\subtreeBase{O4}
+
+\node[reconst] (d5)  at (p5)  {5};
+\node[valid]   (d10) at (p10) {10};
+\node[reconst] (d11) at (p11) {11};
+\node[stale]   (d20) at (p20) {20};
+\node[stale]   (d21) at (p21) {21};
+\node[sent]    (d22) at (p22) {22};
+\node[reconst] (d23) at (p23) {23};
+
+% Symmetric local hash folds matching Panel (b)
+\draw[foldedge] (d22) to[bend right=15] (d11);
+\draw[foldedge] (d23) to[bend left=15]  (d11);
+\draw[foldedge] (d10) to[bend right=15] (d5);
+\draw[foldedge] (d11) to[bend left=15]  (d5);
+
+\node[pill, draw=validGreen, fill=validFill, text=validGreen, left=6pt of d10]
+  {\textbf{cached, valid!}\\(reused, 0\,B)};
+\node[pill, draw=pubBlue, fill=pubFill, text=pubBlue, left=5pt of d22]
+  {\textbf{send $D[22]$}\\(updated)};
+\node[pill, text=pubBlue, right=5pt of d23, align=left]
+  {from\\leaf 370};
+
+\node[fill=staleFill, draw=borderSlate, rounded corners=2pt, minimum width=8.76cm, minimum height=0.52cm,
+      font=\scriptsize\sffamily, text=inkDark]
+  at ($(O4)+(4.60, 0.42)$) {\textbf{Sends ONLY $D[22]$} (136\,B, \textcolor{validGreen}{\textbf{$-32$\,B}}) \quad$\vert$\quad Total: \textbf{904\,B (\textcolor{validGreen}{Net $-18$\,B})}};
+
+\end{tikzpicture}
+\end{document}

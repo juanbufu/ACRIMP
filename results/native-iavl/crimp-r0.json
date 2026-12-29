@@ -1,0 +1,27 @@
+{
+  "arm": "proofcache",
+  "ttl": 1,
+  "rep": 0,
+  "build_ns": 201664000,
+  "setup_ns": 168000,
+  "reset_ns": 1701000,
+  "update_ns": 765375000,
+  "total_ns": 4917511000,
+  "purges": 29,
+  "closed_sessions": 155,
+  "peak_B": 316947,
+  "full": 0,
+  "writes": 15290,
+  "root": "1e4caeab6bbe453fc8a06d9a47279aec6ecc4f2c41a0a93ab419ebcaa76eb0e7",
+  "roots_answers_sha256": "5907447fd2adc414c25332cecae9233fc58e3a7641a1b25984b6a7048fafe5dc",
+  "wire_sha256": "c0e1d3f35a60768703912f07151ac65903800c1bf88e7ebb286306bda5a07d9b",
+  "publisher_patch_B": 0,
+  "publisher_issued_B": 0,
+  "all": {
+    "queries": 66513,
+    "cold": 160,
+    "request_B": 1822724,
+    "reply_B": 19109943,
+    "query_ns": 3948603000
+  }
+}

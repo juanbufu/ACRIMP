@@ -1,0 +1,28 @@
+{
+  "observed_actions": 48,
+  "workflow_conclusions": {
+    "cancelled": 39,
+    "failure": 2,
+    "success": 7
+  },
+  "completed_scans": 11,
+  "completed_workflow_conclusions": {
+    "cancelled": 2,
+    "failure": 2,
+    "success": 7
+  },
+  "complete_findings_zero": 2,
+  "completed_q": {
+    "1": 1,
+    "4": 2,
+    "6": 1,
+    "8": 7
+  },
+  "incomplete_scans": 37,
+  "incomplete_visible_checks": {
+    "4": 9,
+    "6": 28
+  },
+  "week_source_observed_token_fetch_lower_bound": 275,
+  "week_source_possible_token_fetch_upper_bound": 367
+}

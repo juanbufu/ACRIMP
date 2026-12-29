@@ -1,0 +1,32 @@
+{
+  "day": "2025-06-01",
+  "contract": "0x3ef3d8ba38ebe18db133cec108f4d14ce00dd9ae",
+  "source": "complete AWS mainnet daily transactions + logs, all row groups",
+  "successful_direct": 646,
+  "reverted_direct": 7,
+  "successful_claim_tx_all": 654,
+  "verified_leaves": 690,
+  "direct_entries_frequency": {
+    "1": 612,
+    "2": 27,
+    "5": 1,
+    "3": 5,
+    "4": 1
+  },
+  "direct_addresses_frequency": {
+    "1": 645,
+    "5": 1
+  },
+  "distinct_direct_users": 618,
+  "indirect_tx": 8,
+  "indirect_distinct_addrs_per_tx": {
+    "1": 8
+  },
+  "root_updates": 3,
+  "served_roots": {
+    "0x1246bf826d2a98d6a3e71aa0b2e344a7861abefd9c6ed7f36cab84281867fbac": 176,
+    "0xd95189318e9f6fe09b08c8a025dbb297e711f63cec72594c4507d5ef0a6ad11d": 238,
+    "0xbbb7374899dca0d440ff11a19ce389294c67622b146ce96edf6a4c41ff6f8e8a": 213,
+    "0x40e2bea1bc23ae70de0cf7c3c6c3d6cd2b26420f51c896e4f7f3d23176ecc05e": 19
+  }
+}

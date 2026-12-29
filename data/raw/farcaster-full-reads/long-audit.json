@@ -1,0 +1,40 @@
+{
+  "days": 90,
+  "end_keys": 326989,
+  "query_count": 577552,
+  "key_reads": 583378,
+  "writes": 138419,
+  "frames": 588623,
+  "txs": 154255,
+  "direct_getter_output_checks": 290358,
+  "positive_signature_checks": 146799,
+  "counts_by_size": {
+    "1": 571726,
+    "2": 5826
+  },
+  "reverts": {
+    "recover:HasNoId": 6,
+    "register:Unauthorized": 2,
+    "recover:out of gas": 22,
+    "acceptOwnership:0x08c379a0": 1,
+    "register:HasId": 5,
+    "recover:Unauthorized": 22,
+    "recover:HasId": 14,
+    "transfer:HasId": 1
+  },
+  "frame_counts": {
+    "register": 132983,
+    "idOf": 290358,
+    "verifyFidSignature": 146800,
+    "TRANSFER_TYPEHASH": 3618,
+    "nonces": 3618,
+    "hashTypedDataV4": 3618,
+    "changeRecoveryAddressFor": 1317,
+    "transferFor": 237,
+    "changeRecoveryAddress": 242,
+    "transfer": 272,
+    "recover": 5345,
+    "custodyOf": 214,
+    "acceptOwnership": 1
+  }
+}
